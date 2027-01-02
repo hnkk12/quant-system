@@ -1,0 +1,21 @@
+window,scope,model,qlike
+tìm,cổ phiếu,egarch,2740156535521604915953664.000000
+tìm,cổ phiếu,ewma,0.310251
+tìm,cổ phiếu,garch,0.256695
+tìm,cổ phiếu,har,0.292318
+tìm,cổ phiếu,roll252,0.314563
+tìm,chỉ số,egarch,0.296902
+tìm,chỉ số,ewma,0.330822
+tìm,chỉ số,garch,0.283320
+tìm,chỉ số,har,0.297276
+tìm,chỉ số,roll252,0.408806
+kiểm,cổ phiếu,egarch,1377802830032850340137445775952937516831816892936269732070805745958912.000000
+kiểm,cổ phiếu,ewma,0.430320
+kiểm,cổ phiếu,garch,0.413217
+kiểm,cổ phiếu,har,0.339218
+kiểm,cổ phiếu,roll252,0.526578
+kiểm,chỉ số,egarch,0.492937
+kiểm,chỉ số,ewma,0.582897
+kiểm,chỉ số,garch,0.402502
+kiểm,chỉ số,har,0.339083
+kiểm,chỉ số,roll252,1.072748

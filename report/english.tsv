@@ -1,0 +1,1385 @@
+Mua gì	What to buy
+bao nhiêu và vì sao	how much and why
+Các trang	Pages
+Giá và theo dõi	Prices & tracking
+Hằng ngày	Daily
+Bằng chứng	Evidence
+Nền tối	Dark mode
+Nền sáng	Light mode
+Dữ liệu tới #	Data through #
+Đây là công cụ tính, không phải tư vấn đầu tư cá nhân	This is a calculation tool, not personal investment advice
+Mua ## cổ phiếu# dưới đây theo đúng tỷ trọng, cân lại mỗi quý, không đòn bẩy	Buy the ## stocks# below at these exact weights, rebalance every quarter, no leverage
+# mã lớn nhất	# largest holdings
+Khả năng lỗ sau # tháng	Chance of a loss after # months
+tùy lãi trung bình là #% hay #%/năm (giả định)	depending on whether the average return is #% or #% a year (assumption)
+Đợt sập cũ nặng nhất	Worst past crash
+nếu giữ danh mục này qua #-#	if this portfolio had been held through #-#
+Độ tin cậy	Confidence
+chưa chứng minh được là hơn	not proven to be better
+Lúc nào mua:# Có thể mua theo bảng này, rồi cân lại ở kỳ #	When to buy:# You can buy from this table, then rebalance at the # date
+#% vốn	#% of capital
+dao động #%/năm	volatility #% a year
+Ô to là nhiều vốn	A bigger box means more capital
+mã cùng ngành nằm cạnh nhau	stocks in the same sector sit together
+Dao động #% ## #%/năm	Volatility #% ## #% a year
+Mã (bấm để xem giá)	Ticker (click for price)
+Tỷ trọng	Weight
+Nếu vốn #	With # capital
+Giá đóng cửa	Closing price
+Dao động năm (dự báo)	Annual volatility (forecast)
+Số phép kiểm đạt	Checks passed
+Điểm cần để ý	Points to note
+Công nghệ	Technology
+không thấy điểm yếu	no weak point found
+Truyền thông	Communication
+internet	internet
+giá dưới trung bình # ngày	price below its #-day average
+giảm sâu	deep drawdown
+biến động cao	high volatility
+Tiêu dùng không thiết yếu	Consumer discretionary
+dòng tiền âm	negative cash flow
+đắt	expensive
+P/E #	P/E #
+biên lợi nhuận hẹp lại	profit margin narrowing
+doanh thu tăng #%	revenue up #%
+Y tế	Health care
+dược	pharma
+chưa đo được	not measurable
+biên lợi nhuận	profit margin
+Tài chính	Financials
+Tiêu dùng thiết yếu	Consumer staples
+Năng lượng	Energy
+doanh thu năm trước đó giảm	revenue fell the year before
+Công nghiệp	Industrials
+đang lỗ	loss-making
+Vật liệu	Materials
+Hiện đủ # mã	Show all # tickers
+Chép danh sách mã và tỷ trọng	Copy tickers and weights
+Dao động năm là dự báo cho tháng tới, quy ra năm	Annual volatility is the forecast for next month, annualised
+Số phép kiểm đạt chỉ tính trên những phép đo được	Checks passed counts only the checks that could be measured
+"Điểm cần để ý" không làm đổi tỷ trọng	"Points to note" do not change the weights
+lý do ở bước #	the reason is in step #
+Kết luận trên đến từ đâu	Where this conclusion comes from
+Thị trường đang thế nào	How is the market doing
+Từ hơn # mã còn lại mã nào	Which of the #+ stocks remain
+Từng công ty có khỏe không	Is each company healthy
+Chia vốn	Splitting the capital
+Danh mục này có thể mất bao nhiêu	How much could this portfolio lose
+Quá khứ nói gì về cách làm này	What the past says about this method
+Làm gì tiếp	What to do next
+S&P # so trung bình # ngày	S&P # vs its #-day average
+dương là đang trong xu hướng tăng	positive means an uptrend
+So đỉnh một năm	Versus the one-year high
+Số mã trên trung bình # ngày	Stocks above their #-day average
+độ rộng của đợt tăng	breadth of the rally
+Dao động dự báo tháng tới	Forecast volatility, next month
+#%/năm	#% a year
+bình thường #%	normally #%
+tức êm hơn thường lệ	so calmer than usual
+Đã thử dùng trạng thái thị trường để ra vào (mô hình Markov hai trạng thái và trung bình # ngày, dữ liệu từ #)	We tested using the market's state to move in and out (a two-state Markov model and the #-day average, data from #)
+Cả hai giảm được mức sụt, nhưng ở #-# lãi trên mỗi phần rủi ro kém hơn cứ giữ	Both reduced the drawdown, but in #-# the return per unit of risk was worse than simply holding
+Vì vậy bước này #không# quyết định mua hay bán	So this step does #not# decide when to buy or sell
+Rút ra:# giữ đầy đủ #% cổ phiếu	Takeaway:# stay #% in stocks
+Con số dao động #%/năm cho biết tháng tới nên chuẩn bị tinh thần tới đâu, và cách dự báo này dùng tiếp ở bước #	The #% a year volatility tells you what to brace for next month, and the same forecast is used again in step #
+Có hai cách thu hẹp hơn # mã, và phép thử quyết định dùng cách nào	There are two ways to narrow down the #+ stocks, and testing decides which one is used
+Cách A	Method A
+lọc công ty tăng trưởng	filter for growing companies
+Đang trong S&P #	In the S&P #
+Có lãi # quý gần nhất	Profitable over the last # quarters
+Doanh thu tăng trên #%	Revenue up more than #%
+năm trước cũng tăng	and up the year before
+Biên lợi nhuận rộng ra	Profit margin widening
+dòng tiền dương	positive cash flow
+P/E dưới #	P/E below #
+Giá trên trung bình # ngày	Price above its #-day average
+Không có cờ rủi ro	No risk flags
+Cách B	Method B
+lấy # công ty lớn nhất	take the # largest companies
+Xếp theo vốn hóa	Ranked by market cap
+mỗi công ty một mã	one ticker per company
+Không cần đoán công ty nào sẽ thắng	No need to guess which company will win
+công ty lớn lên thì tự vào danh sách, nhỏ đi thì tự ra	companies that grow enter the list on their own, and those that shrink drop out
+Rút ra:# dùng cách B để chia vốn, vì cách A đứng một mình thua xa S&P # (số ở bước #)	Takeaway:# Method B sets the weights, because Method A on its own trails the S&P # by a wide margin (numbers in step #)
+Cách A chuyển sang bước # làm phép kiểm sức khỏe từng công ty	Method A moves to step # as a health check on each company
+# mã chưa có số cổ phiếu mới nên dùng số cũ chỉnh theo giá	# tickers have no recent share count, so the old count is used, adjusted for price
+không mã nào đủ lớn để vào danh mục	none is large enough to enter the portfolio
+Mỗi mã trong danh mục được soi qua # phép kiểm của cách A	Every stock in the portfolio goes through Method A's # checks
+cột "Số phép kiểm đạt" ở bảng đầu trang là kết quả, chỉ đếm những phép đo được (ngân hàng, bảo hiểm và vài công ty không ghi lợi nhuận hoạt động nên thiếu biên lợi nhuận)	the "Checks passed" column in the table at the top shows the result, counting only what could be measured (banks, insurers and a few companies do not report operating income, so their profit margin is missing)
+# mã vừa lớn vừa đạt đủ #	# stocks are both large and pass all #
+# mã có cờ rủi ro	# stocks carry a risk flag
+# mã đạt đủ # phép kiểm	# stocks pass all # checks
+Mã	Ticker
+Trong danh mục	In portfolio
+Doanh thu # tháng	#-month revenue
+Biên lợi nhuận đổi	Change in margin
+So TB # ngày	vs #-day average
+Giá # tháng qua	Price over # months
+không	no
+Đã thử thêm # tín hiệu khác (đà tăng phần dư, hồi quy về trung bình #, xu hướng Kalman, biến động riêng, bất ngờ lợi nhuận, tăng trưởng, biên lợi nhuận) và một mô hình gộp	We also tested # other signals (residual momentum, mean reversion #, Kalman trend, idiosyncratic volatility, earnings surprise, growth, profit margin) and one combined model
+không cái nào dự báo được lãi ổn định ở cả hai giai đoạn	none of them predicted returns reliably in both periods
+Xem #Phương pháp mới#	See #New methods#
+Rút ra:# nếu muốn tự chọn ít mã để tìm hiểu sâu, bắt đầu từ nhóm vừa lớn vừa đạt đủ #	Takeaway:# if you want to pick a few stocks to study in depth, start with those that are both large and pass all #
+Nhưng số phép kiểm #không# làm tăng giảm tỷ trọng, vì trên quá khứ nó không dự báo được lãi	But the number of checks passed does #not# raise or lower the weight, because in the past it did not predict returns
+Tỷ trọng theo vốn hóa	Weighted by market cap
+trần #% một mã	capped at #% per stock
+Đã thử năm cách chia khác trên các mã qua bộ lọc (theo biến động, chia đều rủi ro, HRP, phương sai nhỏ nhất, CVaR nhỏ nhất)	Five other weighting schemes were tested on the filtered stocks (by volatility, equal risk, HRP, minimum variance, minimum CVaR)
+không cách nào vừa lãi trên rủi ro cao hơn vừa bớt sụt sâu ở cả hai giai đoạn	none had both a higher return per unit of risk and a shallower drawdown in both periods
+Rút ra:# nhóm công nghệ chiếm #%, vượt mức #% thường coi là tập trung	Takeaway:# technology makes up #%, above the #% usually considered concentrated
+Đây là rủi ro lớn nhất của danh mục, nên bước # thử nó	This is the portfolio's biggest risk, so step # stress-tests it
+S&P # đi #% thì danh mục thường đi chừng này %	when the S&P # moves #%, the portfolio usually moves by about this many %
+Dao động dự báo	Forecast volatility
+Ngày xấu (# trong #)	Bad day (# in #)
+trung bình các ngày xấu đó	average of those bad days
+Mã nào tạo ra nhiều rủi ro nhất	Which stocks create the most risk
+# (vốn #%)	# (#% of capital)
+Bỏ #	Invest #
+sau # tháng	after # months
+Khoảng giữa (#%)	Middle range (#%)
+# đến #	# to #
+Khoảng rộng (#%)	Wide range (#%)
+Hai khoảng trên giả định lãi trung bình #%/năm	Both ranges assume an average return of #% a year
+Đổi giả định thì khả năng lỗ đổi theo	Change the assumption and the chance of a loss changes with it
+Lãi trung bình giả định	Assumed average return
+Khả năng lỗ	Chance of a loss
+Lỗ quá #%	Loss above #%
+Cách tính này không lường được đợt sập như #.# Cuối #/# nó chỉ cho #% khả năng mất quá #%, rồi thị trường Mỹ mất #% trong # tháng	This method cannot anticipate a crash like #.# At the end of #/# it gave only a #% chance of losing more than #%, and then the US market lost #% in # months
+Muốn biết sức chịu đựng thì nhìn bảng dưới, đừng nhìn xác suất	To judge what you can withstand, look at the table below, not at the probabilities
+Giữ danh mục này qua các đợt giảm cũ	Holding this portfolio through past downturns
+Đợt	Episode
+Lãi lỗ	Gain/loss
+Giảm sâu nhất	Max drawdown
+Mã chưa niêm yết lúc đó (tính là tiền mặt nếu không ghi khác)	Stocks not yet listed then (counted as cash unless noted)
+# (cho đi theo S&P #)	# (assumed to follow the S&P #)
+Đây là các công ty thắng cuộc của hôm nay nhìn ngược về trước, nên số thật có thể xấu hơn	These are today's winners viewed in hindsight, so the real figures could be worse
+Rút ra:# # chiếm #% rủi ro với #% vốn	Takeaway:# # accounts for #% of the risk with #% of the capital
+Chỉ nên bỏ vào số tiền chịu được mức sụt #% trở lên mà không phải bán	Only put in money that can take a drop of #% or more without forcing you to sell
+Mua đúng theo quy tắc của trang này từ #/# tới #/#, cân lại mỗi quý, phí #% mỗi lần giao dịch, chưa trừ thuế	Buying exactly by this page's rules from #/# to #/#, rebalanced quarterly, #% cost per trade, before tax
+Cách làm	Method
+lãi/năm	return/year
+giảm sâu nhất	max drawdown
+Sharpe cả kỳ	Sharpe, full period
+Danh mục # công ty lớn (đang dùng)	# largest companies portfolio (in use)
+#% lớn	#% large caps
+#% mã tăng trưởng	#% growth stocks
+Mã tăng trưởng, thiếu thì lấp bằng công ty lớn	Growth stocks, gaps filled with large caps
+Chỉ mã tăng trưởng	Growth stocks only
+thiếu thì giữ tiền	gaps held in cash
+# USD từ # (thang log)	# USD from # (log scale)
+Danh mục # công ty lớn	# largest companies portfolio
+Chỉ mua mã tăng trưởng	Buy growth stocks only
+Vì sao không mua riêng mã tăng trưởng?# Cách đó chỉ lãi #%/năm	Why not buy only growth stocks?# That method earned just #% a year
+Sau mỗi đợt sập gần như không mã nào còn đạt bộ lọc, nên người làm theo giữ tiền mặt đúng lúc thị trường bật lại	After each crash almost no stock still passed the filter, so anyone following it sat in cash exactly when the market rebounded
+và các mã được chọn cũng không lãi hơn mã khác	and the stocks it picked did not do better than the others
+Dữ liệu dừng trước #	Data stops before #
+đoạn sau đó là đề thi đã dùng một lần, không tính lại	the period after that is an exam already used once, so it is not recomputed
+#/# tới #/# là thời kỳ rất tốt của công ty lớn	#/# to #/# was a very good time for large companies
+quỹ # công ty lớn nhất từng thua S&P # giai đoạn #-# (#% so #%/năm)	a fund of the # largest companies trailed the S&P # in #-# (#% vs #% a year)
+Quy tắc chọn # mã cũng được chốt sau khi đã biết điều này	The rule of choosing # stocks was also fixed after this was known
+Tính từ # thì nhóm công ty lớn nhất không hơn thị trường	Since #, the group of largest companies has not beaten the market
+xem #Kiểm thử#	see #Testing#
+Rút ra:# danh mục này lãi #%/năm so với #% của S&P #, nhưng khoảng #% của chênh Sharpe là # đến #, còn chứa #	Takeaway:# this portfolio earned #% a year versus #% for the S&P #, but the #% interval of the Sharpe difference runs from # to #, which still includes #
+Nên hiểu là #ngang S&P #, chưa chứng minh được là hơn#	Read it as #on par with the S&P #, not proven to be better#
+Mua:# Có thể mua theo bảng này, rồi cân lại ở kỳ #	Buy:# You can buy from this table, then rebalance at the # date
+Trong quý:# không làm gì	During the quarter:# do nothing
+Chưa thử cắt lỗ hay chốt lời, nên trang không đặt mức	Stop-losses and profit-taking have not been tested, so the page sets no levels
+Cuối mỗi quý:# chạy #run.py update# rồi #run.py watchlist#, mở lại trang, bán mã rớt khỏi danh sách, mua mã mới, đưa phần còn lại về đúng tỷ trọng	At the end of each quarter:# run #run.py update# then #run.py watchlist#, reopen the page, sell stocks that dropped off the list, buy the new ones, and bring the rest back to their weights
+Không# dùng x2	Do not# use 2x
+x3	3x
+đợt sụt như # là đủ cháy tài khoản	a drop like # is enough to wipe out the account
+Đối chiếu giá lúc đặt lệnh ở trang #Giá và theo dõi#	Check prices when placing orders on the #Prices & tracking# page
+Vốn nhỏ cần sàn cho mua cổ phiếu lẻ	With small capital you need a broker that offers fractional shares
+Tra mã bất kỳ trong S&P #	Look up any stock in the S&P #
+Tìm mã	Find a ticker
+Ngành	Sector
+tất cả	all
+đạt đủ # phép kiểm	passes all # checks
+có trong danh mục	in the portfolio
+Sắp xếp	Sort by
+đạt nhiều phép kiểm trước	most checks passed first
+tỷ trọng lớn trước	largest weight first
+doanh thu tăng mạnh trước	fastest revenue growth first
+P/E thấp trước	lowest P/E first
+ít biến động trước	least volatile first
+Đạt	Passed
+Biến động năm qua	Volatility, past year
+Từng giảm sâu nhất	Deepest past drawdown
+# tháng qua	past # months
+P/E (giữa ngành)	P/E (sector median)
+Điểm yếu	Weak points
+doanh thu giảm #%	revenue down #%
+Điện	Electricity
+nước	water
+lợi nhuận	profit
+tăng trưởng	growth
+Bất động sản	Real estate
+doanh thu một quý nhảy bất thường, cần xem báo cáo gốc	revenue jumped abnormally in one quarter, check the original filing
+xu hướng	trend
+mã	found
+hiện # mã đầu	showing the first #
+Đang tìm theo tên nên bỏ qua bộ lọc khác	Searching by name, so the other filters are ignored
+(từ	(from
+lỗ	loss
+Đã chép	Copied
+Trung bình # ngày	#-day average
+Đây không phải khuyến nghị mua bán.# Kết quả mô phỏng và số liệu quá khứ	This is not a recommendation to buy or sell.# Simulated results and past data
+điểm do code tính	scores are computed by code
+Dữ liệu thiếu các mã đã rời sàn (xem data_quality.md) nên backtest đẹp hơn thực tế	Data lacks delisted stocks (see data_quality.md), so backtests look better than reality
+Cổ phiếu Mỹ	US stocks
+Danh mục ở trang #Mua gì#, xếp theo tỷ trọng, kèm giá lúc này	The portfolio from the #What to buy# page, sorted by weight, with current prices
+Các mã khác có giá trực tiếp nằm phía dưới	Other stocks with live prices are listed below
+Giá trực tiếp	Live prices
+Cần mạng để hiện giá	An internet connection is needed to show prices
+Giá từ hợp đồng theo giá cổ phiếu trên Binance, không phải giá sàn Mỹ	Prices come from Binance contracts that track the stock, not from a US exchange
+thường sát, nhưng ngoài giờ sàn Mỹ mở cửa có thể lệch	usually close, but they can differ outside US market hours
+Không có trên Binance	Not on Binance
+Giá này để đối chiếu, không phải tín hiệu mua bán	These prices are for comparison, not a buy or sell signal
+các cột khác vẫn tính tới ngày dữ liệu	the other columns still use data up to the data date
+Giá lúc này	Price now
+Đóng cửa #/#	Close {day}
+Đổi so đóng cửa	Change vs close
+Cách đỉnh # tháng	vs #-month high
+Cách TB # ngày	vs #-day average
+Mô hình chọn mã cũ và danh mục giả lập của nó (đã thua S&P #, chỉ để đối chứng)	The old stock-picking model and its paper portfolio (lost to the S&P #, kept for comparison only)
+Dữ liệu tới ###	Data through ###
+Chiến lược	Strategy
+Mô hình Ridge dự đoán hạng lợi nhuận # tháng, #học cuốn chiếu# (mỗi năm mô hình học lại, chỉ từ dữ liệu đã có trước đó, rồi mới đoán năm tiếp theo.)##	A Ridge model predicts the #-month return rank, #walk-forward# (each year the model retrains using only data available before then, and only then predicts the next year.)##
+#tối ưu# (máy chọn tỷ trọng sao cho điểm cao nhưng rủi ro và lượng mua bán vừa phải, trong các giới hạn.)##, cân hàng quý	#optimised# (the computer picks weights for a high score with moderate risk and trading, within set limits.)##, rebalanced quarterly
+Đây là bảng theo dõi, không phải danh sách nên mua.# Ngang S&P #, không có bằng chứng hơn	This is a tracking table, not a list to buy.# On par with the S&P #, no evidence it is better
+mô hình không dự báo được trên dữ liệu chưa học (IC ngoài mẫu bằng #)	the model does not predict on data it has not seen (out-of-sample IC of #)
+Kết luận của dự án là giữ S&P #	The project's conclusion is to hold the S&P #
+Kiểm cuối, chạy một lần trên giai đoạn để riêng #/# đến #/#:# cả giai đoạn chiến lược này #%, S&P # #%	Final test, run once on the held-out period #/# to #/#:# over the whole period this strategy #%, S&P # #%
+# mốc	# the benchmark
+giảm sâu nhất #% so #%	max drawdown #% vs #%
+Chênh lệch này chưa phân biệt được với may rủi	This gap cannot be told apart from luck
+Backtest #/# đến #/# (trước giai đoạn để riêng):# Hơn mốc về lãi mỗi năm (#% so #%)	Backtest #/# to #/# (before the held-out period):# Beats the benchmark on yearly return (#% vs #%)
+ngang mốc về #Sharpe# (lãi vượt lãi gửi không rủi ro, chia cho độ dao động	level with the benchmark on #Sharpe# (return above the risk-free rate, divided by volatility
+càng cao càng tốt.)## (# so #)	higher is better.)## (# vs #)
+Riêng kết quả này chưa phải bằng chứng là hơn mốc	This result alone is not proof of beating the benchmark
+Đường	Line
+Lãi/năm	Return/year
+phí bình thường	normal costs
+Mốc S&P #	S&P # benchmark
+phí gấp đôi	double costs
+Danh mục giả lập đang giữ# (theo tín hiệu #)	Paper portfolio currently held# (from the # signal)
+Điểm dự báo kém	The score predicts poorly
+trong # tháng cuối đo được (điểm tới #/#), mã điểm cao lại lãi kém hơn một chút ở tháng sau (rank IC #	in the last # months measured (scores up to #/#), high-scoring stocks earned slightly less the following month (rank IC #
+# là không dự báo được gì)	# means no predictive power)
+Số đo dừng ở đó vì từ # là đoạn để riêng, chỉ dùng một lần để kiểm cuối	The measurement stops there because the period from # is held out and used only once, for the final test
+# mã đứng đầu	Top # stocks
+điểm tính ngày #	scores as of #
+Giải thích các cột	What the columns mean
+Điểm	Score
+tổng hợp các thành phần	combines the components
+chỉ để xếp hạng trong cùng ngày, không phải xác suất lãi	only ranks stocks on the same day, not a probability of profit
+Đà tăng	Momentum
+chất lượng	quality
+định giá	value
+so với các mã cùng ngày	compared with other stocks on the same day
+# là trung bình, dương là tốt hơn (đơn vị độ lệch chuẩn)	# is average, positive is better (in standard deviations)
+Đã trừ ảnh hưởng ngành và quy mô công ty	Sector and company-size effects removed
+Lãi #	Return #
+# tháng	# months
+giá thay đổi (gồm cổ tức) tính tới ngày dữ liệu	price change (including dividends) up to the data date
+Là quá khứ	This is the past
+không báo trước tương lai	it does not foretell the future
+Giảm sâu 6T	6M drawdown
+mức giảm lớn nhất từ đỉnh xuống đáy trong # tháng	largest fall from peak to trough over # months
+Biến động	Volatility
+độ dao động giá quy ra một năm	size of price swings, annualised
+Thanh khoản	Liquidity
+giá trị giao dịch trung bình mỗi ngày (USD)	average value traded per day (USD)
+Hạng dự đoán	Predicted rank
+mô hình đoán mã này đứng ở đâu trong ngành về lợi nhuận # tháng tới, thang #-#	where the model expects this stock to rank within its sector on return over the next # months, on a #-# scale
+# là trung bình	# is average
+# là cao nhất	# is highest
+Sai số rất lớn	The error is very large
+không phải xác suất lãi	not a probability of profit
+Do giá	From price
+rủi ro	risk
+tài chính	fundamentals
+mỗi nhóm thông tin đẩy hạng dự đoán lên (+) hay kéo xuống (-) bao nhiêu điểm (phương pháp SHAP)	how many points each group of information pushes the predicted rank up (+) or down (-) (SHAP method)
+phần vốn của danh mục giả lập đặt vào mã này	share of the paper portfolio's capital in this stock
+giá trung bình # phiên gần nhất	average price over the last # sessions
+giá nằm trên được coi là đang trong xu hướng tăng	a price above it counts as an uptrend
+Điểm của # mã này chỉ từ # đến # trên thang #-#	The scores of these # stocks only range from # to # on a #-# scale
+mô hình gần như không phân biệt được chúng, thứ hạng trong bảng ít ý nghĩa	the model can barely tell them apart, so the order in the table means little
+Hạng	Rank
+Hạng dự đoán (#-#, # = trung bình)	Predicted rank (#-#, # = average)
+Do rủi ro	From risk
+thanh khoản	liquidity
+Do tài chính	From fundamentals
+Do định giá	From value
+Lãi # tháng	#-month return
+Cờ rủi ro	Risk flags
+tăng dần	ascending
+chỉ mã trong danh mục	portfolio stocks only
+chỉ mã không có cờ	stocks without flags only
+Không có mã nào khớp bộ lọc	No stock matches the filter
+Chạm vào một thẻ để xem đủ số liệu	Tap a card to see all the figures
+Lý do	Reason
+# tỷ	#bn
+giá dao động mạnh	price swings widely
+độ lệch chuẩn lợi nhuận ngày trong một năm, quy ra năm, vượt ngưỡng	the standard deviation of daily returns over one year, annualised, is above the threshold
+trong # tháng qua từng giảm từ đỉnh xuống đáy quá ngưỡng	over the past # months it fell from peak to trough by more than the threshold
+kéo lên nhiều nhất	biggest boosts
+beta	beta
+đà #-# tháng	#-# month momentum
+biên hoạt động	operating margin
+đà # tháng	#-month momentum
+# triệu	#m
+sổ sách/giá	book/price
+biên dòng tiền tự do	free cash flow margin
+lợi nhuận âm	negative earnings
+công ty lỗ trong # quý gần nhất theo hồ sơ SEC	the company lost money over the last # quarters according to SEC filings
+biến động	volatility
+Đang giữ nhưng không còn trong bảng (chọn từ kỳ cân lại trước)	Still held but no longer in the table (chosen at the previous rebalance)
+Lọc xu hướng	Trend filter
+giữ BTCUSDT, ETHUSDT khi trên trung bình # ngày, ngược lại giữ tiền mặt	hold BTCUSDT, ETHUSDT when above the #-day average, otherwise hold cash
+xét hàng tuần	checked weekly
+Đây là bảng theo dõi, không phải danh sách nên mua.# Chưa đủ bằng chứng thống kê hơn BTC	This is a tracking table, not a list to buy.# Not enough statistical evidence that it beats BTC
+mức giảm sâu #-#% tùy thứ trong tuần được chọn để cân	max drawdown #-#% depending on the weekday chosen for rebalancing
+Kiểm cuối, chạy một lần trên giai đoạn để riêng #/# đến #/#:# cả giai đoạn chiến lược này #%, BTC #%	Final test, run once on the held-out period #/# to #/#:# over the whole period this strategy #%, BTC #%
+HƠN mốc	BEATS the benchmark
+Vẫn lỗ	Still a loss
+hơn mốc về #Sharpe# (lãi vượt lãi gửi không rủi ro, chia cho độ dao động	beats the benchmark on #Sharpe# (return above the risk-free rate, divided by volatility
+Mốc BTC	BTC benchmark
+Tiền mặt# #%	Cash# #%
+Trạng thái theo quy tắc trung bình # ngày	Status under the #-day average rule
+Đang	Now
+Cách TB lúc xét (#/#)	vs average at check ({day})
+Cách TB mới nhất	vs average, latest
+đứng ngoài (tiền mặt)	out of the market (cash)
+Chiến lược này không chọn từng mã	This strategy does not pick individual coins
+Bảng dưới xếp theo công thức gốc, CHỈ ĐỂ THAM KHẢO, không phải thứ đang giữ	The table below is ranked by the original formula, FOR REFERENCE ONLY, not what is held
+Giá spot Binance	Binance spot prices
+Quy tắc trung bình # ngày của hệ thống chỉ xét mỗi tuần một lần, theo giá đóng cửa	The system's #-day average rule is checked only once a week, at the closing price
+giảm dần	descending
+Đang kết nối	Connecting
+chưa có giá	no price yet
+Kiểm tra mạng nếu chờ lâu	Check your connection if this takes long
+Đang chạy trực tiếp	Live
+giá lúc	price at
+Mất kết nối	Connection lost
+giá cũ từ	old price from
+Đang thử lại	Retrying
+rủi ro và sổ giả lập	risk and paper portfolios
+Trên trang này:# #Ba sổ giả lập	On this page:# #Three paper portfolios
+Lãi lỗ đến từ đâu, từ ngày bắt đầu	Where gains and losses came from, since the start
+Danh mục # công ty lớn đang chịu rủi ro gì	What risks the # largest companies portfolio carries
+Quyết định gần nhất	Latest decision
+Sổ thành tích có bị sửa không	Has the track record been altered
+Dữ liệu mới tới đâu	How fresh is the data
+Dữ liệu tới hết phiên #.# Sổ giả lập đã chạy # phiên	Data through the session of #.# The paper portfolios have run for # sessions
+Lợi thế rất lớn (Sharpe #) cũng cần khoảng ba năm mới tách được khỏi may rủi	Even a very large edge (Sharpe #) needs about three years to be told apart from luck
+lợi thế nhỏ như bản mua/bán khống hiện tại thì cần khoảng một trăm năm	a small edge like the current long/short version needs about a hundred years
+Vài tháng đầu lãi hay lỗ đều chưa nói lên gì	A gain or loss in the first few months says nothing yet
+Ba sổ giả lập	Three paper portfolios
+Cả ba bắt đầu từ cùng một ngày với # USD, đã trừ phí mua bán và phí vay bán khống	All three started on the same day with # USD, net of trading costs and short-borrowing fees
+Sổ mua/bán khống không tính lãi tiền gửi	The long/short portfolio does not count interest on cash
+Không sổ nào nối với tài khoản thật	None is connected to a real account
+Sổ giả lập	Paper portfolio
+# USD thành	# USD became
+Dao động dự báo/năm	Forecast volatility/year
+Số mã	Stocks
+Tổng hai phía / phần mua trừ bán	Gross / net exposure
+# công ty lớn	# largest companies
+Chỉ mua, nghiêng theo tín hiệu	Long-only, tilted by signals
+Mua/bán khống trung hòa	Long/short, market-neutral
+Cộng các thanh lại ra lãi lỗ trước phí	The bars add up to the gain or loss before costs
+Còn lại	Other
+Giao dịch sôi động	Heavily traded
+Công ty lớn	Large companies
+Nhạy với thị trường (beta)	Sensitive to the market (beta)
+Thị trường chung	Overall market
+Biến động riêng cao	High idiosyncratic volatility
+Riêng từng công ty	Company-specific
+Rẻ theo lợi nhuận	Cheap on earnings
+Dự báo dao động #% một năm	Forecast volatility #% a year
+%# rủi ro đến từ thị trường chung	%# of the risk comes from the overall market
+chuyện riêng của từng công ty chỉ chiếm #%	company-specific events account for only #%
+Nghĩa là khi cả thị trường giảm, danh mục này giảm theo, có chọn mã nào cũng vậy	So when the whole market falls, this portfolio falls with it, whichever stocks are picked
+Phần rủi ro theo nguồn	Share of risk by source
+Các nguồn nhỏ còn lại	Other small sources
+Nghiêng về kiểu công ty nào so với cả S&P #	Which kinds of company it leans towards, compared with the whole S&P #
+Cổ tức cao	High dividend
+Tăng trưởng	Growth
+Cỡ vừa	Mid-size
+# là giống cả rổ S&P # tính theo vốn hóa	# means the same as the cap-weighted S&P #
+# là lệch một độ lệch chuẩn	# means one standard deviation away
+Khớp giả lập ở giá đóng cửa phiên kế tiếp	Paper orders fill at the next session's close
+Danh mục chính cân mỗi quý	The main portfolio is rebalanced every quarter
+hai sổ kia cân cuối mỗi tuần	the other two at the end of each week
+Hai sổ này #chỉ để theo dõi#, chưa đạt chuẩn để đề xuất (#xem vì sao#)	These two portfolios are #for tracking only# and do not meet the bar to be recommended (#see why#)
+khác danh mục chính ở đâu	how it differs from the main portfolio
+Nặng hơn	Overweight
+Lệch	Difference
+Nhẹ hơn	Underweight
+Bán khống	Sold short
+đủ # mã	all # stocks
+Nguyên vẹn.# # dòng, mỗi dòng khóa theo dòng trước	Intact.# # rows, each locked to the one before
+sửa một số cũ thì lần chạy sau dừng và báo ngay	if an old figure is changed, the next run stops and reports it immediately
+Mã khóa hiện tại	Current lock code
+Sổ ở thư mục #track/# chỉ nằm trên máy này, nên người ngoài không tự kiểm được ngày ghi	The record in the #track/# folder exists only on this machine, so outsiders cannot verify the dates themselves
+Nguồn	Source
+Tuổi	Age
+Tình trạng	Status
+báo cáo tài chính	financial statements
+# ngày	# days
+ổn	OK
+công bố kết quả	earnings announcements
+giao dịch nội bộ	insider trades
+danh sách S&P #	S&P # membership
+vốn hóa	market cap
+Hệ thống này có hơn mua rồi giữ không?	Is this system better than buy and hold?
+Các trang bằng chứng	Evidence pages
+Tóm tắt	Summary
+Kiểm thử	Testing
+Gộp tín hiệu	Combined signals
+Phương pháp mới	New methods
+Kiểm cuối	Final test
+So phương án	Comparing options
+Đã thử gì	What was tried
+Tín hiệu	Signals
+Công thức gốc	Original formula
+Rủi ro công thức gốc	Original formula's risk
+Trang này trả lời	This page answers
+có nên tin hệ thống chọn mã không?# Câu trả lời là không, nên trang #Mua gì# không dùng điểm dự đoán để chọn mã	should you trust the system to pick stocks?# The answer is no, so the #What to buy# page does not use predicted scores to pick stocks
+nó chỉ dùng những phần đã đạt ở #Phương pháp mới#	it only uses the parts that passed in #New methods#
+Ngắn gọn	In short
+hệ thống chưa chứng minh được là hơn cách "mua rồi giữ"	the system has not been proven better than "buy and hold"
+Đây không phải khuyến nghị mua bán.# Mọi con số là mô phỏng trên quá khứ, không báo trước tương lai	This is not a recommendation to buy or sell.# Every figure is a simulation on past data and does not foretell the future
+không hơn	not better
+Trong # tháng kiểm cuối, hệ thống lãi #%, còn mua rồi giữ S&P # lãi #%	In the # months of the final test the system returned #%, while buying and holding the S&P # returned #%
+Nên làm:# Muốn đầu tư cổ phiếu Mỹ thì mua cả nhóm công ty lớn rồi giữ hợp lý hơn để mô hình này chọn mã	What to do:# To invest in US stocks, buying and holding the whole group of large companies makes more sense than letting this model pick
+Bản chia theo từng cổ phiếu nằm ở trang #Mua gì#	The stock-by-stock version is on the #What to buy# page
+lỗ ít hơn, nhưng chưa chứng minh được là hơn	smaller loss, but not proven better
+Trong # tháng kiểm cuối hệ thống vẫn lỗ #%, còn giữ BTC lỗ #%	In the # months of the final test the system still lost #%, while holding BTC lost #%
+Chênh lệch này vẫn có thể do may rủi	This gap could still be luck
+Nên làm:# Đừng bỏ tiền vì nghĩ rằng hệ thống sẽ có lãi	What to do:# Do not put money in on the belief that the system will make a profit
+Lọc xu hướng (chỉ giữ coin khi giá trên trung bình # ngày, còn lại để tiền mặt) từng giúp bớt lỗ, nhưng trong quá khứ vẫn có lúc mất #% từ đỉnh, đổi ngày cân trong tuần thì tới #%	The trend filter (hold coins only when the price is above its #-day average, otherwise stay in cash) used to reduce losses, but in the past it still fell #% from its peak at times, and up to #% if the weekly rebalancing day is changed
+Chỉ dùng số tiền chấp nhận mất được	Only use money you can accept losing
+Ghép cổ phiếu với crypto	Combining stocks and crypto
+Hệ thống lãi #%, mốc #% S&P # và #% tiền mặt lãi #%	The system returned #%, while the benchmark of #% S&P # and #% cash returned #%
+Nên làm:# Giữ cách đơn giản	What to do:# Keep it simple
+một phần S&P #, phần còn lại để tiền mặt	part in the S&P #, the rest in cash
+Số liệu trước và trong lúc kiểm cuối	Figures before and during the final test
+# tháng gần nhất được cất riêng, không ai xem cho tới khi đã chốt cách làm	The last # months were set aside and nobody looked at them until the method was fixed
+Đó là lần kiểm cuối	That was the final test
+Trước đó	Before
+lãi mỗi năm	return per year
+lãi cả # tháng	return over all # months
+Hệ thống chọn mã	System picks stocks
+Mua rồi giữ S&P #	Buy and hold S&P #
+Công thức gốc (không được chọn)	Original formula (not chosen)
+Hệ thống lọc BTC + ETH	System filters BTC + ETH
+Mua rồi giữ BTC	Buy and hold BTC
+Phối hợp	Combined
+Hệ thống ghép hai phần	System combines both parts
+Mốc #% S&P #, #% tiền	Benchmark #% S&P #, #% cash
+"Trước đó" là mô phỏng trên quá khứ	"Before" is a simulation on past data
+cổ phiếu và phối hợp #-#, crypto từ #/# đến #	stocks and combined #-#, crypto from #/# to #
+"Kiểm cuối" là #/# đến #/#	"Final test" is #/# to #/#
+"Giảm sâu nhất" là mức mất lớn nhất tính từ đỉnh	"Max drawdown" is the largest loss measured from a peak
+Số đã trừ phí mua bán, chưa trừ thuế	Figures are after trading costs, before tax
+Số "trước đó" của phần phối hợp cao bất thường vì đó là giai đoạn crypto rất thuận và hai phần được chọn sau khi đã nhìn kết quả	The "before" figure for the combined part is unusually high because that was a very favourable time for crypto and both parts were chosen after seeing the results
+# USD thành bao nhiêu	What # USD became
+Đường gần như thẳng là lúc hệ thống đứng ngoài, giữ tiền mặt	A nearly flat line means the system was out of the market, in cash
+Chạm hoặc rê chuột vào biểu đồ để xem số từng ngày	Tap or hover over the chart to see each day's figure
+bảng phía trên là bản chữ của biểu đồ	the table above is the text version of the chart
+Sao không chọn công thức gốc, dù nó lãi nhiều nhất lúc kiểm cuối?	Why not choose the original formula, even though it earned the most in the final test?
+Công thức gốc lãi #% trong # tháng cuối, cao hơn S&P # (#%)	The original formula returned #% in the last # months, more than the S&P # (#%)
+Vẫn không chọn nó, vì ba lẽ	It was still not chosen, for three reasons
+Trước đó nó thua rõ.# Giai đoạn #-# nó lãi #% mỗi năm, S&P # lãi #%	It clearly lost before that.# In #-# it earned #% a year, the S&P # earned #%
+Lúc phải quyết định, không ai có lý do để tin nó	When the decision had to be made, nobody had a reason to trust it
+# tháng cuối giống một bài thi.# Cách làm phải được chốt trước khi mở đề	The last # months are like an exam.# The method must be fixed before the paper is opened
+Xem điểm rồi mới chọn bài nào đem nộp thì điểm đó không còn đo được gì	If you look at the marks and then choose which paper to hand in, the marks no longer measure anything
+Có thể chỉ là may.# Tính cả sai số, chênh lệch so với S&P # (đo bằng Sharpe, tức lãi trên mỗi phần rủi ro) nằm đâu đó từ # đến #	It may just be luck.# Allowing for error, the gap to the S&P # (measured by Sharpe, the return per unit of risk) lies somewhere between # and #
+có thể hơn, cũng có thể kém	it could be better, or worse
+Muốn biết nó có giỏi thật không thì theo dõi tiếp bằng giao dịch giả lập, chưa dùng tiền thật	To find out whether it is really good, keep tracking it with paper trading, without real money
+Sau đó đã thử thêm gì?	What was tried after that?
+Đã thử thêm nhiều ý tưởng khác trên nhiều loại tài sản	Many more ideas were tried on many kinds of asset
+Không bản nào giữ được phần hơn khi đem thử trên quãng thời gian mới	None kept its lead when tested on a new period
+Xem #Đã thử gì#	See #What was tried#
+Những điều các con số này chưa nói được	What these figures cannot tell you yet
+Thiếu giá một số công ty đã rời sàn#, thường là công ty làm ăn kém hoặc bị mua lại	Prices are missing for some delisted companies#, often ones that did badly or were bought out
+Năm # thiếu gần #% dữ liệu, các năm trước thiếu nhiều hơn, #-# thiếu #-#%	Nearly {2}% of the data is missing for {1}, more in earlier years, and {5}-{6}% for {3}-{4}
+Vì vậy kết quả của cách tự chọn mã có thể đẹp hơn thực tế	So the results of stock picking may look better than reality
+# tháng là ngắn.# Vài tháng may hay rủi đủ đổi thứ hạng	# months is short.# A few lucky or unlucky months are enough to change the ranking
+Chưa tính thuế.# Cách nào mua bán nhiều sẽ chịu thiệt hơn con số ở đây nếu lãi bị đánh thuế	Tax is not included.# If gains are taxed, methods that trade a lot will fare worse than shown here
+Mỗi loại giá chỉ lấy từ một nguồn# (cổ phiếu	Each kind of price comes from a single source# (stocks
+Binance), chưa đối chiếu nguồn thứ hai	Binance), not cross-checked against a second source
+Đã thử nhiều cách# (# bản ở mọi vòng, ghi trong experiments.csv), nên cách đẹp nhất trên quá khứ dễ đẹp nhờ may	Many methods were tried# (# versions over all rounds, recorded in experiments.csv), so the best one on past data may look good by luck
+Xem thêm	See also
+Mua gì#	What to buy#
+Đi từ thị trường, lọc mã, phân tích, chia vốn, thử rủi ro tới danh mục cuối	From the market, through filtering, analysis, weighting and risk tests, to the final portfolio
+Giá và theo dõi#	Prices & tracking#
+Đối chiếu giá trực tiếp với danh mục	Compare live prices with the portfolio
+trạng thái BTC, ETH	status of BTC and ETH
+Hằng ngày#	Daily#
+Rủi ro đến từ đâu, ba sổ giả lập đang lãi lỗ bao nhiêu, sổ thành tích có bị sửa không	Where risk comes from, how the three paper portfolios are doing, and whether the track record has been altered
+Kiểm thử#	Testing#
+Cố phá danh mục đang dùng	Trying to break the portfolio in use
+gần # năm lịch sử, thị trường giả, đổi mọi tham số	nearly # years of history, fake markets, every parameter changed
+Gộp tín hiệu#	Combined signals#
+# tín hiệu yếu gộp lại, bộ tối ưu và bản mua/bán khống	# weak signals combined, the optimiser and the long/short version
+có tài chọn mã không	is there any stock-picking skill
+Phương pháp mới#	New methods#
+Cái nào được đưa vào trang Mua gì, cái nào bị loại và vì sao	What made it into the What to buy page, what was rejected and why
+Kiểm cuối#	Final test#
+Kết quả # tháng để riêng, chỉ mở một lần sau khi đã chốt cách làm	Results for the # held-out months, opened only once after the method was fixed
+So phương án#	Comparing options#
+Mọi cách đã thử trên quá khứ ở vòng đầu, kể cả những cách thua	Every method tried on past data in the first round, including the losers
+Đã thử gì#	What was tried#
+Bảy họ chiến lược thử sau đó và vì sao dừng lại	Seven families of strategy tried afterwards, and why the search stopped
+Tín hiệu#	Signals#
+Từng chỉ số có dự báo được gì không	Whether each indicator predicts anything
+Công thức gốc#	Original formula#
+Công thức ban đầu chạy trên quá khứ ra sao, tính cả phí và vốn lớn	How the initial formula did on past data, including costs and large capital
+Rủi ro công thức gốc#	Original formula's risk#
+Công thức ban đầu từng mất bao nhiêu	How much the initial formula has lost
+Rủi ro của danh mục hiện tại nằm ở trang Mua gì	The current portfolio's risk is on the What to buy page
+danh mục này đáng tin tới đâu	how far this portfolio can be trusted
+Trên trang này:# ##	On this page:# ##
+Mua công ty lớn nhất	Buying the largest companies
+gần # năm nói gì	what nearly # years say
+Đổi cách làm thì danh mục có vỡ không	Does the portfolio break if the method changes
+Có phải do may không	Was it just luck
+Cần bao lâu mới biết chắc là hơn S&P #	How long until we know it beats the S&P #
+Thứ dự báo được là rủi ro, không phải lãi	What can be predicted is risk, not return
+Máy học có chọn mã tốt hơn không	Does machine learning pick stocks better
+Chưa có cách nào được chứng minh là hơn S&P #.# Danh mục # công ty lớn được tính đúng và bền với cách làm, nhưng phần hơn của nó đến từ vài mã khổng lồ trong một giai đoạn thuận	No method has been proven better than the S&P #.# The # largest companies portfolio is computed correctly and holds up when the method changes, but its lead comes from a few giant stocks in one favourable period
+Máy học không chọn mã tốt hơn	Machine learning does not pick stocks better
+Trang này cố tìm chỗ sai của trang #Mua gì#	This page tries to find what is wrong with the #What to buy# page
+Hiệu suất dừng trước #	Performance stops before #
+Đường đi lên là lúc nhóm công ty lớn nhất Mỹ hơn thị trường, đi xuống là lúc thua	The line rises when the largest US companies beat the market and falls when they lose
+Bắt đầu bằng # vào #/#	Starts at # in #/#
+Nhóm #% công ty lớn nhất so với cả thị trường	The largest #% of companies versus the whole market
+Giữ trong	Held for
+Số lần thua thị trường	Times it lost to the market
+# năm	# years
+Rút ra:# cả giai đoạn, công ty lớn lãi #%/năm, thị trường #%/năm	Takeaway:# over the whole period, large companies earned #% a year, the market #% a year
+Mười mấy năm gần đây là quãng thuận cho công ty lớn, không phải quy luật	The last decade or so has favoured large companies; that is not a law
+Danh mục # công ty lớn nên được coi là cách #nắm thị trường bằng cổ phiếu riêng lẻ#, đừng mua vì tin nó sẽ hơn	The # largest companies portfolio should be seen as a way to #hold the market through individual stocks#; do not buy it believing it will do better
+Lãi mỗi năm hơn S&P # bao nhiêu điểm %, #-#, theo số mã và trần một mã	Yearly return above the S&P # in percentage points, #-#, by number of stocks and cap per stock
+Ô có viền là cách đang dùng	The outlined box is the version in use
+dấu – là quá ít mã để chia hết vốn	a dash means too few stocks to place all the capital
+không trần	no cap
+# mã	# stocks
+Thử	Test
+Đang dùng (mua trễ # phiên, phí #%)	In use (bought # sessions late, #% cost)
+Mua trễ # phiên	Bought # sessions late
+Phí gấp # lần	# times the cost
+Đổi ngày cân (# ngày khác nhau)	Different rebalancing day (# different days)
+#% đến #%	#% to #%
+Bỏ vài mã ra thì sao	What if a few stocks are removed
+#/năm	#/year
+Bỏ # mã góp ít nhất	Without the # smallest contributors
+Bỏ # mã góp nhiều nhất	Without the # largest contributors
+Giữ đủ	Keep all
+Rút ra:# ngày cân, phí và mua trễ gần như không ảnh hưởng	Takeaway:# the rebalancing day, costs and late buying barely matter
+Rủi ro thật nằm ở #vài mã khổng lồ#	The real risk lies in #a few giant stocks#
+thiếu chúng thì phần hơn biến mất	without them the lead disappears
+Càng ít mã trông càng lãi cũng vì lý do đó, và biết sau rồi mới thấy	Fewer stocks look more profitable for the same reason, and that is only visible in hindsight
+# danh mục # mã chọn ngẫu nhiên	# portfolios of # randomly chosen stocks
+# danh mục	# portfolios
+# công ty lớn #%	# largest companies #%
+Lãi mỗi năm	Return per year
+Số danh mục	Number of portfolios
+Rút ra:# danh mục đang dùng hơn #% số danh mục ngẫu nhiên trong #-#	Takeaway:# the portfolio in use beats #% of random portfolios in #-#
+Vậy "chọn công ty lớn" có tác dụng trong giai đoạn này	So "choosing large companies" worked in this period
+mục # cho thấy giai đoạn khác thì không chắc	section # shows other periods are less certain
+Thị trường giả, không chiến lược nào có lợi thế	Fake markets where no strategy has an edge
+Chạy lại đúng quy trình tìm kiếm rồi đếm bao nhiêu lần nó vẫn "tìm ra" bản thắng	We rerun the exact search process and count how often it still "finds" a winner
+Trông như hơn S&P # lúc tìm	Looked better than the S&P # during the search
+Vẫn hơn trên đoạn kiểm	Still better in the check period
+Qua cả bộ luật đang dùng	Passes the full set of rules in use
+Số chiến lược đã thử	Strategies tried
+Rút ra:# thử # chiến lược vô dụng thì #% số lần vẫn có bản trông hơn S&P #	Takeaway:# with # useless strategies tried, #% of the time one still looks better than the S&P #
+Bộ luật hai đoạn dữ liệu kéo số báo nhầm xuống #%	The two-period rule cuts false alarms to #%
+Vì vậy backtest đẹp nhất trong nhiều lần thử không phải bằng chứng	So the best backtest out of many attempts is not evidence
+Khả năng phát hiện được lợi thế, theo số năm dữ liệu	Chance of detecting an edge, by years of data
+Hơn thật #%/năm	True edge of #% a year
+Số năm dữ liệu	Years of data
+Rút ra:# muốn chắc #%	Takeaway:# to be #% sure
+hơn #%/năm cần # năm, hơn #%/năm cần # năm, hơn #%/năm cần # năm	an edge of #% a year needs # years, #% a year needs # years, and #% a year needs # years
+Theo dõi một hai năm thấy hơn hay kém đều chưa nói lên gì	Being ahead or behind after a year or two says nothing yet
+Dao động S&P #	S&P # volatility
+dự báo và thực tế # phiên sau	forecast and actual over the next # sessions
+Thực tế	Actual
+HAR dự báo trước	HAR forecast made beforehand
+Sai số trên #-#, càng ngắn càng tốt	Error in #-#, shorter is better
+HAR đòn bẩy	HAR with leverage effect
+LSTM (học sâu)	LSTM (deep learning)
+Trung bình các mô hình	Average of the models
+HAR (đang dùng)	HAR (in use)
+Rút ra:# chưa mô hình nào chứng minh được là hơn HAR, nên web giữ HAR	Takeaway:# no model has been proven better than HAR, so the site keeps HAR
+Điều này không có nghĩa HAR tốt nhất	This does not mean HAR is the best
+bản đề cử đoán sát hơn ở #/# năm và thua vì #, #	the challenger was more accurate in #/# years and lost because #, #
+Xác suất lỗ sau # tháng có khớp thực tế không	Does the #-month loss probability match reality
+Thị trường Mỹ #-#	US market #-#
+Mô hình nói	Model says
+Thực tế xảy ra	What happened
+Nằm trong khoảng #%	Within the #% range
+Rút ra:# bằng chứng còn yếu	Takeaway:# the evidence is still weak
+Bảng trên tính từ một tháng bắt đầu	The table above uses one starting month
+người kiểm thử đổi tháng bắt đầu thì giả định #%/năm chỉ đạt #/# lần, chủ yếu vì đoán lỗ nhiều hơn thực tế	when the tester changed the starting month, the #% a year assumption passed only #/# times, mainly because it predicted more losses than occurred
+Nó cũng không báo trước được đợt sập #	It also did not foresee the # crash
+Coi đây là khoảng ước lượng, không phải dự báo đã kiểm đúng	Treat this as an estimated range, not a verified forecast
+Ridge và LightGBM học từ # số đo mỗi công ty (giá, lợi nhuận, định giá, sự kiện), học lại mỗi năm, chỉ dùng dữ liệu đã có lúc đó	Ridge and LightGBM learn from # measures per company (price, earnings, value, events), retrained yearly, using only data available at the time
+Mã được chấm cao thì tăng tỷ trọng, chấm thấp thì giảm	High-scoring stocks get more weight, low-scoring ones less
+Thử # bản, bản tốt nhất lúc tìm được đem kiểm đúng một lần	# versions were tried, and the best one in the search was checked exactly once
+# công ty lớn, nghiêng theo LightGBM	# largest companies, tilted by LightGBM
+# công ty lớn, cân mỗi tháng	# largest companies, rebalanced monthly
+Giai đoạn	Period
+Độ khớp dự báo (IC)	Forecast fit (IC)
+Lãi/năm, có máy học	Return/year, with machine learning
+Lãi/năm, không có	Return/year, without
+Giảm sâu nhất, có	Max drawdown, with
+Giảm sâu nhất, không	Max drawdown, without
+Tìm, tới #	Search, to #
+Kiểm, #-#	Check, #-#
+Rút ra:# độ khớp gần #, tức gần như không đoán được mã nào sẽ hơn	Takeaway:# the fit is close to #, so it can hardly tell which stocks will do better
+Lãi trên rủi ro ở đoạn kiểm chỉ hơn #, không khác may rủi, và phí gấp đôi thì thành kém hơn	Return per unit of risk in the check period is only # higher, no different from luck, and with double costs it becomes worse
+Đây không phải do mô hình hỏng	This is not because the models are broken
+cài sẵn một tín hiệu giả vào dữ liệu thì cả hai đều tìm ra (IC # đến #)	when a fake signal is planted in the data, both find it (IC # to #)
+Nhưng nếu lợi thế thật rất nhỏ thì phép thử này có thể bỏ sót	But if the true edge is very small, this test could miss it
+Gộp hàng trăm tín hiệu yếu	Combining hundreds of weak signals
+có hơn được không	can it do better
+Bản mua/bán khống	The long/short version
+đo thẳng tài chọn mã	a direct measure of stock-picking skill
+Bản chỉ mua	The long-only version
+nghiêng danh mục # công ty lớn theo tín hiệu	tilting the # largest companies portfolio by signals
+Danh mục # công ty lớn lãi nhờ đâu	What the # largest companies portfolio earned its return from
+Gộp # tín hiệu yếu	Combining # weak signals
+Năm cách gộp và phép thử giả	Five ways to combine them, and the fake test
+Mô hình rủi ro có đoán đúng không	Does the risk model predict correctly
+Giới hạn cần biết	Limits to know about
+Chưa có bằng chứng là mình có tài chọn mã.# # tín hiệu yếu gộp lại chưa hơn may rủi rõ ràng, và phí ăn hơn nửa phần lãi ít ỏi	There is no evidence of stock-picking skill.# # weak signals combined are not clearly better than luck, and costs eat more than half of the small gain
+Danh mục # công ty lớn giữ nguyên	The # largest companies portfolio stays as it is
+hai bản mới chỉ chạy giả lập	the two new versions only run on paper
+Trang này làm theo cách quỹ lớn làm	This page follows the way large funds work
+đo rủi ro theo nguồn, gộp nhiều tín hiệu yếu, để bộ tối ưu cân lãi kỳ vọng với phí và rủi ro	measure risk by source, combine many weak signals, and let an optimiser weigh expected return against costs and risk
+Luật thử được chốt trước khi chạy	The test rules were fixed before running
+Mỗi tuần mua khoảng # mã điểm cao, bán khống khoảng # mã điểm thấp, tiền hai bên bằng nhau và cân cả ngành lẫn độ nhạy thị trường	Each week buy about # high-scoring stocks and short about # low-scoring ones, with equal money on both sides and balanced sectors and market sensitivity
+Thị trường lên hay xuống không còn quan trọng, lãi chỉ đến từ chọn đúng mã	Whether the market goes up or down no longer matters; profit comes only from picking the right stocks
+Lãi dưới đây là phần hơn lãi tiền gửi, đã trừ phí	Returns below are in excess of cash interest, after costs
+Mua/bán khống	Long/short
+bắt đầu đoạn kiểm	check period starts
+Độ khớp (IC)	Fit (IC)
+Sharpe trước phí	Sharpe before costs
+Sharpe sau phí (khoảng #%)	Sharpe after costs (#% interval)
+Sharpe, phí gấp đôi	Sharpe, double costs
+Tìm, #-#	Search, #-#
+# (# tới #)	# (# to #)
+Rút ra:# độ khớp dương ở cả hai giai đoạn nhưng quá yếu, chưa tách được khỏi may rủi	Takeaway:# the fit is positive in both periods but too weak to be told apart from luck
+Đoạn kiểm lãi #% một năm, khoảng tin cậy vẫn chứa # (xác suất do may #%	The check period earned #% a year, and the confidence interval still includes # (probability of luck #%
+sau khi tính là đã thử hai giả thuyết	after allowing for two hypotheses tested
+#%, cần dưới #%)	#%, below #% is needed)
+Chưa đủ để bỏ tiền	Not enough to put money in
+Bộ tối ưu được lệch tối đa # điểm phần trăm mỗi mã, giữ gần nguyên ngành và độ nhạy thị trường	The optimiser may move each stock by at most # percentage points, keeping sectors and market sensitivity almost unchanged
+Nghiêng theo tín hiệu	Tilted by signals
+Lãi/năm, có nghiêng	Return/year, tilted
+Lãi/năm, danh mục gốc	Return/year, base portfolio
+Phần hơn trên rủi ro lệch	Excess return per unit of active risk
+Quay vòng/năm	Turnover/year
+Quay vòng gốc	Base turnover
+# lần	# times
+Rút ra:# kém danh mục gốc ở cả hai giai đoạn	Takeaway:# worse than the base portfolio in both periods
+Mua bán nhiều gấp khoảng # lần mà không được gì thêm, nên danh mục # công ty lớn giữ nguyên	It trades about # times as much and gains nothing, so the # largest companies portfolio stays as it is
+So với cả rổ S&P #, danh mục này hơn #% mỗi năm trước phí ở #-#	Compared with the whole S&P #, this portfolio earned #% more a year before costs in #-#
+Mô hình rủi ro tách phần hơn đó theo nguồn	The risk model splits that excess by source
+Rẻ theo sổ sách	Cheap on book value
+Rút ra:# phần lớn đến từ việc #công ty càng lớn càng lãi# trong giai đoạn này (#% mỗi năm), chọn đúng mã chỉ góp #%	Takeaway:# most of it came from #bigger companies earning more# in this period (#% a year), while picking the right stocks added only #%
+Nếu thời của công ty khổng lồ hết thì phần hơn này cũng hết	If the era of giant companies ends, this excess ends too
+Lấy từ tài liệu công bố	Taken from published work
+# công thức của WorldQuant (mỗi cái hai độ trễ), định giá, chất lượng, tăng trưởng, đà giá, rủi ro, thanh khoản, giao dịch nội bộ, bất ngờ lợi nhuận	# WorldQuant formulas (each with two lags), value, quality, growth, price momentum, risk, liquidity, insider trades, earnings surprise
+Dấu của từng tín hiệu chốt theo tài liệu trước khi chạy	The sign of each signal was fixed from the literature before running
+Đếm thì #, nhưng nhiều cái nói cùng một chuyện	There are # by count, but many say the same thing
+tính theo mức trùng nhau thì chỉ bằng khoảng ## tín hiệu độc lập#	measured by how much they overlap, they equal only about ## independent signals#
+Quỹ lớn hơn ở chỗ này	This is where large funds are ahead
+họ có dữ liệu mà người khác không có, nên tín hiệu mới thật sự khác nhau	they have data others do not, so their new signals really are different
+Các họ tín hiệu trùng nhau tới đâu	How much the signal families overlap
+lãi lỗ cùng lúc	gain and lose together
+ngược nhau	opposite
+Xám	Grey
+không liên quan	unrelated
+# và #	# and #
+Rủi ro thấp	Low risk
+Đà và đảo chiều	Momentum and reversal
+Đường giá	Price path
+Chất lượng	Quality
+Khối lượng và giá	Volume and price
+Sự kiện, nội bộ	Events, insiders
+Trong ngày, qua đêm	Intraday, overnight
+Định giá	Value
+Phát hành, đầu tư	Issuance, investment
+Mùa vụ	Seasonality
+Tín hiệu tốt lúc tìm có còn tốt lúc kiểm	Do signals that were good in the search stay good in the check
+Mỗi chấm là một tín hiệu, số là Sharpe trước phí	Each dot is one signal, showing Sharpe before costs
+tìm #, kiểm #	search #, check #
+Lúc tìm, #-#	Search, #-#
+Lúc kiểm, #-#	Check, #-#
+Rút ra:# có liên hệ nhưng lỏng (tương quan hạng #)	Takeaway:# there is a link, but a loose one (rank correlation #)
+#% tín hiệu dương ở cả hai giai đoạn	#% of signals are positive in both periods
+Chọn riêng vài tín hiệu đẹp nhất trong quá khứ là cách dễ thua, nên mới phải gộp	Picking only the best few signals from the past is an easy way to lose, which is why they are combined
+Cách gộp (đoạn tìm)	Combination method (search period)
+Sharpe sau phí	Sharpe after costs
+Phí mỗi năm	Costs per year
+Chia đều mọi tín hiệu	Equal weight on every signal
+Chia đều theo họ	Equal weight by family
+Theo lãi quá khứ, co về #	By past return, shrunk towards #
+Hồi quy kiểu WorldQuant (Kakushadze)	WorldQuant-style regression (Kakushadze)
+Không cách nào có lãi sau phí ở đoạn tìm	No method made money after costs in the search period
+Bản ít xấu nhất được khóa rồi mới mở đoạn kiểm (hai lượt, xem phần giới hạn)	The least bad one was locked before opening the check period (two passes, see the limits section)
+Máy có hỏng không	Is the machine broken
+cài lợi thế biết trước rồi xem có bắt được	plant a known edge and see whether it is caught
+lợi thế cài #	planted edge #
+Lợi thế cài vào mỗi tuần	Edge planted each week
+Rút ra:# máy chạy đúng	Takeaway:# the machine works
+Dữ liệu xáo ngẫu nhiên thì không cách nào thấy lợi thế giả (độ khớp cao nhất #)	With randomly shuffled data no method sees a false edge (highest fit #)
+cài lợi thế thì cả năm cách đều thấy (# tới #)	with a planted edge, all five methods see it (# to #)
+Biểu đồ dựng từ một lần mô phỏng mỗi mức, dùng để xem chiều hướng chứ không phải con số chính xác	The chart comes from one simulation per level; use it for direction, not exact figures
+Dựng theo tài liệu công bố của # Barra	Built from the published # Barra document
+thị trường, # ngành, # kiểu công ty, còn lại là chuyện riêng từng mã	market, # sectors, # company styles, and the rest is specific to each stock
+Bảng cho biết dao động thật bằng mấy lần dự báo, # là vừa đúng, lớn hơn # là dự báo thấp hơn thực tế (#-#)	The table shows actual volatility as a multiple of the forecast; # is exactly right, above # means the forecast was too low (#-#)
+Danh mục	Portfolio
+Mô hình nhân tố (đang dùng)	Factor model (in use)
+Ledoit-Wolf (cách cũ)	Ledoit-Wolf (old method)
+# mã mua ngẫu nhiên	# random stocks, long
+Mua/bán khống ngẫu nhiên	Random long/short
+Danh mục đã tối ưu	Optimised portfolio
+Rút ra:# đúng hơn cách cũ ở cả bốn loại trong đoạn này, và khác biệt lớn nhất nằm ở danh mục đã qua bộ tối ưu	Takeaway:# more accurate than the old method for all four types in this period, and the biggest difference is for optimised portfolios
+cách cũ đoán thấp hơn bốn lần	the old method underestimated by more than four times
+Ở đoạn #-#, với danh mục chỉ mua thì cách cũ nhỉnh hơn chút	In #-#, for long-only portfolios, the old method was slightly better
+Danh sách mã đã rời sàn thiếu nhiều ở những năm đầu, nên kết quả trước # kém chắc hơn	The list of delisted stocks has many gaps in the early years, so results before # are less certain
+Phí vay bán khống #% một năm là giả định cho công ty lớn	The short-borrowing fee of #% a year is an assumption for large companies
+mã khó vay đắt hơn nhiều	hard-to-borrow stocks cost far more
+Đoạn #-# từng được dùng để kiểm ý tưởng khác, nên không còn hoàn toàn mới	The period #-# was already used to check other ideas, so it is no longer completely fresh
+Bằng chứng sạch nhất là sổ giả lập ở trang #Hằng ngày#	The cleanest evidence is the paper portfolios on the #Daily# page
+Nghiên cứu của Chen và Velikov (#) thấy các tín hiệu đã công bố, gộp lại, chỉ còn khoảng #% mỗi tháng sau phí	Research by Chen and Velikov (#) finds that published signals, combined, leave only about #% a month after costs
+Kết quả ở đây còn thấp hơn	The result here is lower still
+Đoạn kiểm đã mở hai lần.# Lượt đầu có lỗi	The check period was opened twice.# The first pass had a bug
+giá điều chỉnh làm lộ các lần tách cổ phiếu về sau	adjusted prices revealed later stock splits
+Sửa xong chạy lại, Sharpe sau phí của bản mua/bán khống giảm từ # xuống #	After the fix and rerun, the long/short version's Sharpe after costs fell from # to #
+Kết luận không đổi	The conclusion did not change
+Cả hai lượt đều tính vào số lần đã thử	Both passes count towards the number of attempts
+Barra USE4#, ## Formulaic Alphas#, #How to Combine a Billion Alphas#, #Shrinking the Cross-Section#, #AQR Craftsmanship Alpha#, #Dynamic Trading#, #Chen và Velikov#	Barra USE4#, ## Formulaic Alphas#, #How to Combine a Billion Alphas#, #Shrinking the Cross-Section#, #AQR Craftsmanship Alpha#, #Dynamic Trading#, #Chen and Velikov#
+cái nào dùng được	which ones are usable
+Dự báo độ dao động	Forecasting volatility
+Đo mức cùng lên cùng xuống	Measuring how stocks move together
+Chia vốn trên các mã tăng trưởng	Weighting the growth stocks
+Tín hiệu chọn mã	Stock-picking signals
+Giao dịch cặp cùng ngành	Pairs trading within a sector
+Đoán trạng thái thị trường để ra vào	Guessing the market state to move in and out
+Dựng danh mục toàn cổ phiếu	Building the all-stock portfolio
+Không thử, và vì sao	Not tried, and why
+# trong # phương pháp đạt luật đã chốt trước, cả # đều là dự báo độ dao động, không cái nào dự báo được lãi.# Trang #Mua gì# dùng HAR để ước lượng rủi ro và lấy # công ty lớn nhất để chia vốn	# of # methods met the rules fixed beforehand, and all # are volatility forecasts; none predicted returns.# The #What to buy# page uses HAR to estimate risk and the # largest companies for the weights
+Luật và tham số được ghi lại trước khi chạy	Rules and parameters were written down before running
+Mỗi phương pháp phải đạt ở #cả hai# giai đoạn	Each method had to pass in #both# periods
+tìm (tới #) và kiểm (#-#)	search (to #) and check (#-#)
+Đạt một nửa thì coi như may	Passing only one counts as luck
+Giai đoạn kiểm đã được các vòng trước nhìn qua, nên bằng chứng yếu hơn dữ liệu hoàn toàn mới	Earlier rounds had already looked at the check period, so the evidence is weaker than with completely new data
+Sai số #, càng thấp càng tốt	# error, lower is better
+# cổ phiếu giao dịch nhiều nhất mỗi năm và chỉ số S&P #	The # most traded stocks each year and the S&P # index
+Cách	Method
+Cổ phiếu, tìm	Stocks, search
+Cổ phiếu, kiểm	Stocks, check
+Chỉ số, tìm	Index, search
+Chỉ số, kiểm	Index, check
+Kết quả	Result
+Trung bình # phiên (mốc)	#-session average (benchmark)
+✓ đạt	✓ pass
+vô nghĩa	meaningless
+✕ không	✕ no
+Dùng:# HAR, vì đạt ở cả bốn ô và sai ít nhất ở giai đoạn kiểm	Used:# HAR, because it passes in all four cells and has the smallest error in the check period
+EGARCH cho ra số khổng lồ ở vài mã nên không dùng được	EGARCH produced huge numbers for a few stocks, so it is unusable
+Dựng danh mục ít dao động nhất từ # mã, rồi đo dao động thật ở quý sau	Build the lowest-volatility portfolio from # stocks, then measure its actual volatility the next quarter
+Càng thấp càng tốt	Lower is better
+Tìm	Search
+Kiểm	Check
+Mẫu thô (mốc)	Raw sample (benchmark)
+Khử nhiễu Marchenko-Pastur	Marchenko-Pastur denoising
+# nhân tố #	# factors #
+Dùng:# giữ Ledoit-Wolf đang có	Used:# keep the existing Ledoit-Wolf
+Các cách gần như bằng nhau, không có lý do để đổi	The methods are almost equal, so there is no reason to switch
+Phải lãi trên rủi ro (Sharpe) cao hơn chia đều và không sụt sâu hơn	It must have a higher return per unit of risk (Sharpe) than equal weight and no deeper drawdown
+Sharpe, tìm	Sharpe, search
+Sharpe, kiểm	Sharpe, check
+Giảm sâu, tìm	Drawdown, search
+Giảm sâu, kiểm	Drawdown, check
+Chia đều (mốc)	Equal weight (benchmark)
+Nghịch đảo biến động	Inverse volatility
+Chia đều rủi ro (ERC)	Equal risk (ERC)
+Phương sai nhỏ nhất	Minimum variance
+CVaR nhỏ nhất	Minimum CVaR
+Rút ra:# đổi cách chia không cứu được danh sách mã	Takeaway:# changing the weights does not rescue the stock list
+S&P # cùng lúc đạt Sharpe # và #	The S&P # had a Sharpe of # and # over the same periods
+thứ hạng tín hiệu khớp thứ hạng lãi # tháng sau tới đâu (# là không biết gì)	how well the signal's ranking matches the ranking of returns over the next # months (# means it knows nothing)
+t từ # trở lên mới đáng tin	t of # or more is needed to be credible
+IC, tìm	IC, search
+IC, kiểm	IC, check
+Đà tăng sau khi trừ nhân tố Fama-French	Momentum after removing Fama-French factors
+Hồi quy về trung bình (# trên phần dư #)	Mean reversion (# on # residuals)
+Độ dốc xu hướng (Kalman)	Trend slope (Kalman)
+Biến động riêng thấp	Low idiosyncratic volatility
+Bất ngờ lợi nhuận	Earnings surprise
+Tăng trưởng doanh thu	Revenue growth
+Gộp cả # (ElasticNet)	All # combined (ElasticNet)
+Rút ra:# không tín hiệu nào chọn được mã	Takeaway:# no signal could pick stocks
+Mô hình gộp tự bỏ hết cả # tín hiệu, tức nó cũng thấy không có gì để học	The combined model dropped all # signals by itself, so it too found nothing to learn
+Công ty có biên lợi nhuận rộng ra còn lãi #kém# hơn ở giai đoạn đầu	Companies with widening margins even earned #less# in the first period
+tin tốt thường đã nằm trong giá	good news is usually already in the price
+Mua mã rẻ, bán khống mã đắt trong cặp đi cùng nhau (Engle-Granger, Johansen, chu kỳ # #-# phiên)	Buy the cheap stock and short the expensive one in pairs that move together (Engle-Granger, Johansen, # cycle of #-# sessions)
+Khoảng #% lúc kiểm	#% interval in the check
+Tỷ lệ cặp cố định	Fixed pair ratio
+Tỷ lệ cặp trôi theo Kalman	Pair ratio drifting with Kalman
+Rút ra:# lỗ ở giai đoạn tìm sau phí #% mỗi chân, giai đoạn kiểm không khác #	Takeaway:# it lost money in the search period after #% cost per leg, and in the check period it is no different from #
+Bỏ	Dropped
+Giảm sâu #-#	Drawdown #-#
+Mua rồi giữ (mốc)	Buy and hold (benchmark)
+Markov hai trạng thái	Two-state Markov
+Rút ra:# giảm được mức sụt, nhưng lãi mỗi năm thấp hơn ở cả hai giai đoạn và Sharpe chỉ hơn từ #	Takeaway:# it reduced the drawdown, but the yearly return was lower in both periods and Sharpe was only better from #
+Không dùng để ra vào	Not used to move in and out
+Lãi/năm, tìm	Return/year, search
+Lãi/năm, kiểm	Return/year, check
+# công ty lớn nhất	# largest companies
+#% công ty lớn, #% mã tăng trưởng	#% large caps, #% growth stocks
+Mã tăng trưởng, chỗ trống lấp bằng công ty lớn	Growth stocks, gaps filled with large caps
+Dùng:# # công ty lớn nhất	Used:# the # largest companies
+Bản trộn kém hơn quá mức cho phép đã chốt trước (# Sharpe) ở ít nhất một giai đoạn	The mixed version was worse by more than the limit fixed beforehand (# Sharpe) in at least one period
+Đính chính.# Trước đây trang lọc cổ phiếu ghi bộ lọc tăng trưởng "ngang S&P #" (#% so #%)	Correction.# The stock filter page used to say the growth filter was "on par with the S&P #" (#% vs #%)
+Số đó chỉ tính những quý bộ lọc có mã	That figure only counted the quarters in which the filter had stocks
+Tính cả lúc không có mã nào để mua, cách đó lãi #%/năm so với #%	Counting the times with nothing to buy, that method earned #% a year versus #%
+Đặt giá mua bán kiểu market maker (Avellaneda-Stoikov), mất cân bằng sổ lệnh, Hawkes	Market-maker style quoting (Avellaneda-Stoikov), order book imbalance, Hawkes
+Cần dữ liệu từng mili giây và máy đặt cạnh sàn	Needs millisecond data and a machine next to the exchange
+Ở đây giữ cổ phiếu theo quý	Here stocks are held for quarters
+Quyền chọn	Options
+Không có lịch sử giá quyền chọn miễn phí, và hệ thống không giao dịch quyền chọn	There is no free history of option prices, and the system does not trade options
+Học sâu chọn cổ phiếu (LSTM, Transformer), học tăng cường	Deep learning for stock picking (LSTM, Transformer), reinforcement learning
+Đã bắt đầu rồi dừng trước khi chấm, nên không có kết luận	Started, then stopped before scoring, so there is no conclusion
+Máy học đơn giản hơn, trên cùng dữ liệu, không tìm thấy tín hiệu dùng được (xem trang Kiểm thử)	Simpler machine learning on the same data found no usable signal (see the Testing page)
+Cùng họ với LightGBM đã thử ở vòng đầu, không dự báo được	Same family as LightGBM, tried in the first round, which could not predict
+Cần một dự báo lãi đáng tin làm đầu vào	Needs a reliable return forecast as input
+Không có thì nó trả về đúng tỷ trọng vốn hóa, tức cách đang dùng	Without one it returns exactly the market-cap weights, which is the method in use
+Đọc tin tức bằng #, chuỗi cung ứng, dòng tiền on-chain	Reading news with #, supply chains, on-chain money flows
+Không có nguồn miễn phí ghi đúng thời điểm từng tin	No free source records the exact time of each news item
+Dùng bản đã sửa về sau là nhìn trộm tương lai	Using versions edited later would be peeking into the future
+Tính cả các phép thử này, sổ experiments.csv ghi # bản đã thử ở mọi vòng	Including these tests, experiments.csv records # versions tried over all rounds
+Kết quả kiểm cuối (# tháng để riêng)	Final test results (# held-out months)
+Trên trang này:# #Cổ phiếu Mỹ	On this page:# #US stocks
+Đoạn để riêng, từ #	The held-out period, from #
+cách làm được chốt trước, rồi mới mở đoạn này đúng một lần	the method was fixed first, then this period was opened exactly once
+# mốc.# Hệ thống #%, mốc #%	# the benchmark.# System #%, benchmark #%
+chưa phân biệt được với may rủi	cannot be told apart from luck
+hơn mốc, nhưng vẫn lỗ.# Hệ thống #%, mốc #%	beats the benchmark, but still a loss.# System #%, benchmark #%
+# tháng là rất ngắn.# Khoảng #% của Sharpe rộng cỡ ±#, nên hầu hết chênh lệch so mốc không phân biệt được với may rủi	# months is very short.# The #% interval of Sharpe is about ±# wide, so most gaps to the benchmark cannot be told apart from luck
+Đoạn này không dùng để chọn lại phương án	This period is not used to choose again
+Kết quả cũng đã trừ phí, chưa trừ thuế	Results are after costs, before tax
+mã đã rời sàn thiếu giá làm phương án chọn cổ phiếu đẹp hơn thực	delisted stocks without prices make the stock-picking options look better than reality
+Phương án	Option
+Lãi cả đoạn	Return, whole period
+thấp	low
+Chênh so mốc	Gap to benchmark
+Chênh	Gap
+Sharpe (phí x2)	Sharpe (2x costs)
+Mốc	Benchmark
+S&P # (tính cả cổ tức)	S&P # (including dividends)
+Học máy Ridge, tối ưu tỷ trọng	Ridge machine learning, optimised weights
+Học máy LightGBM, chia theo biến động	LightGBM machine learning, volatility-weighted
+Công thức gốc, chia đều	Original formula, equal weight
+# USD từ đầu đoạn	# USD from the start of the period
+chỉ giữ BTC	hold BTC only
+BTC + ETH, lọc # ngày	BTC + ETH, #-day filter
+Công thức gốc crypto	Original crypto formula
+#% S&P #, #% tiền mặt	#% S&P #, #% cash
+Ghép cổ phiếu và crypto theo rủi ro	Stocks and crypto combined by risk
+Sổ lần chạy	Run log
+Chạy lúc #-#-# #:#:# (lúc đó repo có file ghi chép chưa commit), hash cấu hình 1c46de0124ab	Run at #-#-# #:#:# (the repo had uncommitted note files then), config hash 1c46de0124ab
+Lần chạy thứ #	Run number #
+Lãi phi rủi ro (cho tiền mặt và Sharpe) công bố đến #	The risk-free rate (for cash and Sharpe) is published up to #
+sau ngày đó giữ nguyên mức cuối	after that date the last level is kept
+So mọi phương án trên quá khứ	Comparing every option on past data
+Trên trang này:# #Tóm tắt	On this page:# #Summary
+Trước khi tin kết quả cổ phiếu	Before you believe the stock results
+Phối hợp cổ phiếu và crypto	Combining stocks and crypto
+Học máy so với công thức (cổ phiếu, ngoài mẫu)	Machine learning vs the formula (stocks, out of sample)
+Cổ phiếu #-# (tham khảo, không có #, không dùng để chọn)	Stocks #-# (for reference, without #, not used for choosing)
+Lý do từng mã (#, tín hiệu mới nhất trước holdout)	Reasons for each stock (#, latest signal before the holdout)
+Mô phỏng trên quá khứ, trước # (# tháng gần nhất để riêng, chỉ mở một lần, xem trang Kiểm cuối)	A simulation on past data, before # (the last # months are held out and opened only once, see the Final test page)
+Không phải khuyến nghị mua bán	Not a recommendation to buy or sell
+Mã đã rời sàn thiếu giá nên kết quả chọn cổ phiếu có thể đẹp hơn thực tế	Delisted stocks have no prices, so stock-picking results may look better than reality
+Tiền mặt được giả định hưởng lãi phi rủi ro	Cash is assumed to earn the risk-free rate
+Cách đọc	How to read this
+Lãi/năm#	Return/year#
+lãi kép trung bình	average compound return
+#Giảm sâu nhất#	#Max drawdown#
+rơi nhiều nhất từ đỉnh xuống đáy	the largest fall from peak to trough
+lãi (trừ lãi gửi tiền) trên mỗi đơn vị dao động	return (minus the cash rate) per unit of volatility
+càng cao càng tốt	higher is better
+Đạt quy tắc#	Meets the rule#
+giảm sâu không tệ hơn mốc và vẫn có Sharpe hơn mốc khi phí gấp đôi	drawdown no worse than the benchmark and Sharpe still better when costs are doubled
+Chênh Sharpe thấp/cao#	Sharpe gap low/high#
+khoảng tin cậy #%	#% confidence interval
+chứa # nghĩa là chưa phân biệt được với may rủi	including # means it cannot be told apart from luck
+khả năng phương án đứng đầu trên quá khứ lại thuộc nửa kém về sau	the chance that the top option on past data ends up in the worse half later
+Kết luận	Conclusion
+giữ mốc.# Không phương án nào đạt quy tắc đã chốt	keep the benchmark.# No option met the rule fixed beforehand
+Phương án có Sharpe cao nhất là Học máy Ridge, tối ưu tỷ trọng (#	The option with the highest Sharpe is Ridge machine learning, optimised weights (#
+mốc #), lãi #%/năm (mốc #%), giảm sâu nhất #% (mốc #%)	benchmark #), return #% a year (benchmark #%), max drawdown #% (benchmark #%)
+#Chưa có bằng chứng hơn mốc:# khoảng #% của chênh Sharpe là # đến #, có chứa số âm	#No evidence of beating the benchmark:# the #% interval of the Sharpe gap is # to #, which includes negative values
+Với vài năm dữ liệu, mức hơn kém này có thể chỉ do may	With a few years of data, a gap this size could just be luck
+Xác suất overfit (PBO) khi chọn phương án đứng đầu trong số # phương án	Probability of overfitting (PBO) when choosing the top option out of # options
+Số lần đã thử cho riêng nhóm này	Attempts recorded for this group alone
+Chọn	Choose
+BTC + ETH, lọc # ngày.# Sharpe # so với mốc #	BTC + ETH, #-day filter.# Sharpe # vs # for the benchmark
+lãi #%/năm so với #%	return #% a year vs #%
+lúc xấu nhất giảm #% so với #%	at its worst down #% vs #%
+Phương án có Sharpe cao nhất là Ghép cổ phiếu và crypto theo rủi ro (#	The option with the highest Sharpe is stocks and crypto combined by risk (#
+Phương án ghép theo rủi ro dùng Học máy Ridge, tối ưu tỷ trọng và BTC + ETH, lọc # ngày	The risk-combined option uses Ridge machine learning, optimised weights, and BTC + ETH, #-day filter
+hai phần này được chọn bằng chính giai đoạn đang so, nên số của nó lạc quan hơn thực tế có thể đạt	both parts were chosen on the same period being compared, so its figures are more optimistic than what could be achieved
+#-# cũng là giai đoạn crypto rất thuận	#-# was also a very favourable period for crypto
+Xét bản Học máy Ridge, tối ưu tỷ trọng	Looking at Ridge machine learning, optimised weights
+Mô hình có đoán được cổ phiếu nào sẽ tốt hơn không?# IC ngoài mẫu của Ridge là # (t = #	Can the model tell which stocks will do better?# Ridge's out-of-sample IC is # (t = #
+hai mô hình còn lại cũng quanh #, xem bảng dưới)	the other two models are also around #, see the table below)
+# nghĩa là không đoán được, |t| dưới # là không phân biệt được với #	# means it cannot predict, |t| below # cannot be told apart from #
+Phần lãi không chứng minh được là do mô hình xếp hạng giỏi	The gain cannot be shown to come from the model ranking well
+Lãi tập trung:# # mã # tạo #% tổng lãi	Gains are concentrated:# # stocks # made #% of the total gain
+Bỏ # mã này khỏi danh sách chọn	Remove these # stocks from the candidates
+lãi #%/năm, Sharpe # (mốc #% và #)	return #% a year, Sharpe # (benchmark #% and #)
+Đây là phép thử khắc nghiệt vì biết trước mã thắng	This is a harsh test because the winners are known in advance
+So với cách làm ngây thơ:# mua # mã được giao dịch nhiều nhất cho lãi #%/năm, Sharpe #	Versus a naive method:# buying the # most traded stocks returned #% a year, Sharpe #
+Mô hình KHÔNG hơn rổ này (Sharpe #)	The model does NOT beat this basket (Sharpe #)
+Rổ này chỉ để tham chiếu, không phải gợi ý mua	The basket is only a reference, not a suggestion to buy
+Thiếu mã đã rời sàn:# trung bình #% thành viên không có giá nên kết quả đẹp hơn thực	Delisted stocks are missing:# on average #% of members have no price, so results look better than reality
+Giả sử phần danh mục tương ứng thua thêm #% mỗi quý thì còn #%, thua thêm #% mỗi quý thì còn #%, thua thêm #% mỗi quý thì còn #% (mốc #%)	If the matching part of the portfolio lost an extra #% a quarter, #% would remain; with an extra #% a quarter, #%; with an extra #% a quarter, #% (benchmark #%)
+Đây là giả định, không phải số đo	This is an assumption, not a measurement
+Chưa tính thuế.# Bản này mua bán #% danh mục mỗi năm, mốc chỉ #%	Tax is not included.# This version trades #% of the portfolio a year, the benchmark only #%
+nếu bạn chịu thuế trên lãi đã chốt thì so sánh đang nghiêng về phía mô hình	if you pay tax on realised gains, the comparison is tilted in the model's favour
+IC ngoài mẫu theo năm tín hiệu	Out-of-sample IC by signal year
+Năm	Year
+LightGBM bỏ quy mô	LightGBM without size
+# (# tháng)	# (# months)
+Cả giai đoạn	Whole period
+Đóng góp theo mã	Contribution by stock
+# mã lãi nhất và # mã lỗ nhất (vốn đầu # USD)	The # best and # worst stocks (starting capital # USD)
+Lãi lỗ (USD)	Gain/loss (USD)
+# đến #, sau phí	# to #, after costs
+Bảng so sánh	Comparison table
+"Học máy tốt nhất, chia đều" trùng "Học máy Ridge, chia đều"	"Best machine learning, equal weight" is the same as "Ridge machine learning, equal weight"
+liệt kê hai lần vì được đăng ký riêng trước khi chạy	it is listed twice because both were registered separately before running
+Độ dao động	Volatility
+Lãi/năm (phí x2)	Return/year (2x costs)
+Mua bán/năm	Trading/year
+Đạt quy tắc	Meets the rule
+Tham chiếu	Reference
+# mã giao dịch nhiều nhất, chia theo biến động	# most traded stocks, volatility-weighted
+# mã giao dịch nhiều nhất, chia đều	# most traded stocks, equal weight
+S&P #, lọc trung bình # ngày	S&P #, #-day average filter
+Học máy tốt nhất, chia đều	Best machine learning, equal weight
+Học máy Ridge, chia đều	Ridge machine learning, equal weight
+Học máy Ridge, chia theo biến động	Ridge machine learning, volatility-weighted
+# mã chất lượng	# quality stocks
+Công thức gốc, # mã	Original formula, # stocks
+LightGBM bỏ ảnh hưởng quy mô	LightGBM with size effect removed
+Học máy LightGBM, tối ưu tỷ trọng	LightGBM machine learning, optimised weights
+# mã ít biến động	# low-volatility stocks
+Học máy LightGBM, chia đều	LightGBM machine learning, equal weight
+Công thức gốc, chia theo biến động	Original formula, volatility-weighted
+Đà tăng, có lọc thị trường	Momentum with market filter
+Công thức gốc, tối ưu tỷ trọng	Original formula, optimised weights
+Chênh Sharpe so mốc	Sharpe gap to benchmark
+Đường vốn từ # USD (thang log	Capital from # USD (log scale
+bấm tên để hiện thêm đường)	click a name to show more lines)
+Lãi lỗ theo giai đoạn thị trường	Gains and losses by market phase
+# rơi (#-#/#)	# crash (#-#/#)
+Hồi phục #-#	Recovery #-#
+Giảm #	Decline #
+Tăng #-#	Rally #-#
+Độ bền (chỉ để tham khảo, không dùng để chọn lại)	Robustness (for reference only, not used to choose again)
+cân muộn # phiên	rebalanced # sessions late
+có	yes
+BTC, lọc # ngày	BTC, #-day filter
+BTC, giới hạn biến động #%	BTC, volatility capped at #%
+# coin lớn theo xu hướng	# large coins by trend
+cân thứ Ba	rebalanced on Tuesday
+cân thứ Năm	rebalanced on Thursday
+cân muộn # ngày	rebalanced # days late
+#% S&P #, #% BTC+ETH có lọc, #% tiền mặt	#% S&P #, #% filtered BTC+ETH, #% cash
+#% S&P #, #% BTC, #% tiền mặt	#% S&P #, #% BTC, #% cash
+Đặc trưng tài chính có đủ từ #/#, cần ít nhất # năm để học, nên năm kiểm đầu tiên là #	Full fundamental features start in #/# and at least # years are needed for training, so the first test year is #
+"Thay công thức" chỉ nghĩa là đỡ tệ hơn công thức gốc, KHÔNG nghĩa là hơn S&P # hay đoán được cổ phiếu	"Replaces the formula" only means less bad than the original formula; it does NOT mean better than the S&P # or able to predict stocks
+Sharpe # so công thức #, giảm sâu nhất #% so #%	Sharpe # vs # for the formula, max drawdown #% vs #%
+đủ điều kiện thay công thức	qualifies to replace the formula
+KHÔNG thay công thức	does NOT replace the formula
+Năm test	Test year
+Mô hình	Model
+Tham số chọn	Chosen parameters
+Rank IC kiểm định	Validation rank IC
+Train tới	Train to
+Nhãn tới	Labels to
+Test từ	Test from
+Kéo điểm lên	Pushes the score up
+sổ sách/giá, biên hoạt động, thanh khoản	book/price, operating margin, liquidity
+biên hoạt động, thanh khoản, beta	operating margin, liquidity, beta
+đà #-# tháng, sổ sách/giá, thanh khoản	#-# month momentum, book/price, liquidity
+biên hoạt động, beta, thanh khoản	operating margin, beta, liquidity
+biên hoạt động, sổ sách/giá, đà #-# tháng	operating margin, book/price, #-# month momentum
+sổ sách/giá, đà # tháng, đà # tháng	book/price, #-month momentum, #-month momentum
+biên hoạt động, sổ sách/giá, biến động	operating margin, book/price, volatility
+sổ sách/giá, thanh khoản, biến động	book/price, liquidity, volatility
+biên hoạt động, biến động, sổ sách/giá	operating margin, volatility, book/price
+sổ sách/giá, biến động, beta	book/price, volatility, beta
+beta, đà #-# tháng, thanh khoản	beta, #-# month momentum, liquidity
+sổ sách/giá, thanh khoản, lãi không kèm tiền mặt	book/price, liquidity, earnings not backed by cash
+biến động, sổ sách/giá, thanh khoản	volatility, book/price, liquidity
+sổ sách/giá, thanh khoản, đà # tháng	book/price, liquidity, #-month momentum
+Trên trang này:# #Cách đọc	On this page:# #How to read this
+Từng ý tưởng	Each idea
+Lúc tìm so với lúc kiểm	Search versus check
+Giảm cổ phiếu khi thị trường dao động mạnh	Cutting stocks when the market is volatile
+Khi nào mở lại	When to reopen
+dừng tìm mô hình.# Đã thử # bản thuộc # ý tưởng, chốt # bản rồi đem thử trên quãng thời gian chưa dùng tới	stop searching for a model.# # versions of # ideas were tried, # were locked and then tested on a period not used before
+# bản qua	# versions passed
+Không bản nào đáng gọi là ổn định	No version deserves to be called stable
+Lựa chọn hợp lý vẫn là giữ S&P #, hoặc #% cổ phiếu và #% trái phiếu	The sensible choice is still to hold the S&P #, or #% stocks and #% bonds
+# bản này là riêng chương trình # ý tưởng	These # versions are from the #-idea programme alone
+cộng mọi vòng khác, sổ ghi # bản	with all other rounds added, the log records # versions
+Mốc ở đây dùng #% trái phiếu	The benchmark here uses #% bonds
+mốc phối hợp ở trang Tóm tắt dùng #% tiền mặt, nên hai con số #/# khác nhau	the combined benchmark on the Summary page uses #% cash, so the two #/# figures differ
+Đây không phải khuyến nghị mua bán.# Mọi con số là mô phỏng trên quá khứ	This is not a recommendation to buy or sell.# Every figure is a simulation on past data
+Mỗi ý tưởng được thử nhiều bản trên quãng quá khứ đầu (#lúc tìm#)	Each idea was tried in many versions on the first stretch of the past (#search#)
+Bản tốt nhất được khóa lại, rồi chạy đúng một lần trên quãng sau (#lúc kiểm#)	The best version was locked, then run exactly once on the later stretch (#check#)
+Bảng dưới ghi số của các bản đã khóa	The table below shows the locked versions
+#Sharpe# là lãi trên mỗi phần rủi ro, càng cao càng tốt	#Sharpe# is the return per unit of risk, higher is better
+#Mốc# là cách đơn giản để so	#Benchmark# is the simple method used for comparison
+Muốn qua, bản đó phải hơn mốc ở lúc kiểm và còn đạt thêm vài phép thử khác	To pass, a version had to beat the benchmark in the check and also meet several other tests
+Ý tưởng	Idea
+Số bản đã thử	Versions tried
+Sharpe lúc tìm (mốc)	Search Sharpe (benchmark)
+Sharpe lúc kiểm (mốc)	Check Sharpe (benchmark)
+Theo xu hướng	Trend following
+Giữ loại tài sản đang tăng, bỏ loại đang giảm (quỹ cổ phiếu, trái phiếu, vàng...)	Hold the kinds of asset that are rising, drop those falling (stock funds, bonds, gold...)
+#% cổ phiếu, #% trái phiếu	#% stocks, #% bonds
+Sharpe lúc tìm	Search Sharpe
+mốc #, trước #	benchmark #, before #
+Sharpe lúc kiểm	Check Sharpe
+mốc #, #-#	benchmark #, #-#
+Không bản nào qua	No version passed
+Chia đều rủi ro	Equal risk
+Chia tiền để mỗi loại tài sản gánh phần rủi ro như nhau	Split the money so each kind of asset carries the same share of risk
+Crypto theo xu hướng	Crypto trend following
+Giữ các đồng tiền mã hóa đang trong xu hướng tăng	Hold the cryptocurrencies that are in an uptrend
+Máy học chọn tài sản	Machine learning picks assets
+Cho máy học đoán loại tài sản nào sẽ lên	Let machine learning guess which kind of asset will rise
+Cổ phiếu có đặc điểm tốt	Stocks with good characteristics
+Mua rổ cổ phiếu giá rẻ, lãi cao, đầu tư thận trọng, đang tăng	Buy a basket of stocks that are cheap, profitable, cautious in investment and rising
+S&P # hoặc #/#	S&P # or #/#
+mốc #	benchmark #
+#, trước #	#, before #
+Thu phí hợp đồng crypto	Collecting crypto contract fees
+Mua coin và bán khống hợp đồng cùng số lượng để thu phí, không đoán giá	Buy the coin and short the same amount of contracts to collect the fee, without guessing the price
+gửi tiết kiệm	savings deposit
+Sau công bố lợi nhuận	After earnings announcements
+Mua cổ phiếu vừa công bố lợi nhuận được thị trường đón nhận tốt	Buy stocks whose latest earnings were well received by the market
+S&P # và chia đều mọi mã	S&P # and equal weight on all stocks
+* Số này không dùng được	* This figure is not usable
+trước giữa # bản đó thiếu số liệu nên chỉ giữ tiền mặt, tránh được đợt sập #	before mid-# that version lacked data and only held cash, which avoided the # crash
+Dữ liệu cổ phiếu còn thiếu một số công ty đã rời sàn	The stock data still lacks some delisted companies
+Với phí hợp đồng crypto, rủi ro sàn sập làm mất toàn bộ vốn gửi trên sàn không nằm trong các con số	For crypto contract fees, the risk of an exchange collapsing and taking all the money held there is not in these figures
+Vòng rỗng là lúc tìm, chấm xanh là lúc kiểm	A hollow circle is the search, a blue dot is the check
+Đa số chấm xanh nằm bên trái vạch mốc	Most blue dots lie to the left of the benchmark line
+phần hơn lúc tìm không giữ được	the lead seen in the search did not last
+Hàng cuối không có vòng rỗng vì số lúc tìm của bản đó không dùng được	The last row has no hollow circle because that version's search figure is not usable
+Theo xu hướng #	Trend following #
+Chia đều rủi ro #	Equal risk #
+Crypto theo xu hướng #	Crypto trend following #
+Máy học chọn tài sản #	Machine learning picks assets #
+Cổ phiếu có đặc điểm tốt #	Stocks with good characteristics #
+Thu phí hợp đồng crypto #	Collecting crypto contract fees #
+Sau công bố lợi nhuận #	After earnings announcements #
+Lúc tìm	Search
+Lúc kiểm	Check
+Hơn mốc (bên phải vạch là hơn)	Above the benchmark (right of the line is better)
+Vòng chọn cổ phiếu thử # cách	The stock-picking round tried # methods
+# cách chọn mã đều không đạt, kể cả khi thêm dữ liệu mới	# ways of picking stocks all failed, even with new data added
+Cách còn lại không chọn mã	The remaining method does not pick stocks
+giữ S&P #, nhưng bớt cổ phiếu khi giá đang dao động mạnh	it holds the S&P # but cuts stocks when prices are swinging widely
+Nó đạt luật đã đặt trước cho vòng đó	It met the rule set in advance for that round
+Giai đoạn #-#	Period #-#
+Số đo	Measure
+Giảm cổ phiếu khi biến động	Cut stocks when volatile
+Giữ nguyên thị trường	Hold the market unchanged
+Sau đó thử lại trên thị trường Mỹ từ # đến #, đoạn nó chưa từng thấy, giữ nguyên cách làm	It was then tested on the US market from # to #, a period it had never seen, with the method unchanged
+Giảm sâu nhất, #-#	Max drawdown, #-#
+Giảm sâu nhất, từ #	Max drawdown, from #
+Nó bớt được những đợt giảm sâu, nhưng lãi mỗi năm thấp hơn một chút	It reduced the deep falls, but the yearly return was slightly lower
+Phần hơn về Sharpe nhỏ và có thể do may rủi	The Sharpe gain is small and could be luck
+Nó kém thị trường trong #-#, chỉ hơn ở #% số quãng # năm (cần #%), và nếu mua bán chậm # phiên thì mất lợi thế	It trailed the market in #-#, led in only #% of #-year stretches (#% needed), and lost its edge when trades were # sessions late
+#Đây là cách giảm rủi ro, không phải cách tăng lãi, và không được gọi là ổn định	#This is a way to reduce risk, not to raise returns, and it cannot be called stable
+Chỉ khi có nguồn dữ liệu thật sự mới, hoặc đã theo dõi giả lập đủ lâu	Only when there is a genuinely new source of data, or after paper tracking has run long enough
+Tiếp tục thử trên cùng dữ liệu thì sớm muộn cũng có bản đẹp nhờ may	Keep testing on the same data and sooner or later one version will look good by luck
+Từng tín hiệu dự báo được bao nhiêu	How much each signal predicts
+Giải thích thuật ngữ	Glossary
+tương quan giữa điểm và lợi nhuận kỳ sau (rank	correlation between the score and the next period's return (rank
+theo thứ hạng)	by order)
+# = điểm không dự báo được gì	# = the score predicts nothing
+độ chắc chắn so với ngẫu nhiên	how certain it is compared with chance
+trị tuyệt đối dưới # là chưa đáng tin	an absolute value below # is not yet credible
+phần danh mục được mua bán trong một năm	share of the portfolio traded in a year
+Điểm hàng tháng, # kỳ, #/# đến #/#	Monthly scores, # periods, #/# to #/#
+t-stat hiệu chỉnh Newey-West	t-stat with Newey-West correction
+Không tín hiệu nào dự báo được lợi nhuận một cách đáng tin# (rank IC quanh #	No signal predicts returns reliably# (rank IC around #
+|t| dưới # là chưa phân biệt được với ngẫu nhiên)	|t| below # cannot be told apart from chance)
+IC theo tín hiệu và số tháng nắm giữ	IC by signal and holding period in months
+Số tháng nắm	Months held
+Số kỳ	Periods
+t của IC	t of IC
+t của rank IC	t of rank IC
+Số mã TB	Average stocks
+Điểm tổng	Total score
+Lợi nhuận tháng sau theo # nhóm điểm (# = cao nhất)	Next month's return by # score groups (# = highest)
+nhóm #	group #
+Chênh nhóm # - #	Gap between groups # - #
+t của chênh	t of the gap
+Turnover nhóm #	Turnover, group #
+Tương quan giữa các tín hiệu	Correlation between signals
+Mã bị loại (# dòng gần nhất)	Stocks excluded (last # rows)
+Ngày	Date
+Ghi chú	Note
+loại #/# mã thiếu thành phần đà tăng	excluded #/# stocks missing a momentum component
+#, chất lượng	#, quality
+#, định giá	#, value
+Có rank IC trị tuyệt đối trên # và t từ #	There is a rank IC with absolute value above # and t from #
+bất thường, phải kiểm lỗi trước khi tin	unusual, check for bugs before believing it
+# tín hiệu có |t| từ # trở lên, cần xem dấu và độ lớn# (rank IC quanh #	# signals have |t| of # or more; check their sign and size# (rank IC around #
+Cách trung bình # ngày	vs #-day average
+Công thức gốc trên quá khứ	The original formula on past data
+Kết quả mô phỏng trên dữ liệu trước giai đoạn kiểm cuối, không phải khuyến nghị mua bán	Simulated results on data before the final test period, not a recommendation to buy or sell
+Tín hiệu ở close, khớp open phiên sau	Signals at the close, filled at the next session's open
+Xem data_quality.md về thiên lệch sống sót (mã đã rời sàn không lấy được giá làm kết quả đẹp hơn thực tế)	See data_quality.md on survivorship bias (delisted stocks without prices make results look better than reality)
+lãi kép trung bình mỗi năm	average compound return per year
+lãi vượt lãi suất phi rủi ro chia cho độ dao động	return above the risk-free rate divided by volatility
+như Sharpe nhưng chỉ phạt dao động phía lỗ	like Sharpe, but only penalises downside swings
+mức giảm sâu nhất từ đỉnh xuống đáy	the deepest fall from peak to trough
+Calmar = # chia cho mức này	Calmar = # divided by this
+tracking error là độ lệch so với mốc	tracking error is the deviation from the benchmark
+IR là lãi hơn mốc chia cho độ lệch đó	IR is the return above the benchmark divided by that deviation
+lấy mẫu lại từng đoạn ngày liền nhau để ước lượng khoảng tin cậy #%	resampling blocks of consecutive days to estimate the #% confidence interval
+xác suất Sharpe thật lớn hơn # sau khi trừ hao do đã thử nhiều phương án	the probability that the true Sharpe is above # after discounting for many attempts
+xác suất overfit	probability of overfitting
+phương án tốt nhất trong mẫu lại thuộc nửa kém khi ra ngoài mẫu	the best option in the sample ends up in the worse half out of sample
+factor là các nguồn lãi phổ biến (thị trường, cổ phiếu nhỏ, giá rẻ, sinh lời, đầu tư ít, đà tăng)	factors are common sources of return (market, small stocks, cheap stocks, profitability, low investment, momentum)
+alpha là phần lãi còn lại mà factor không giải thích	alpha is the remaining return that factors do not explain
+phí trao đổi định kỳ giữa bên long và short của futures vĩnh cửu	a fee exchanged periodically between the long and short sides of perpetual futures
+Thanh lý	Liquidation
+sàn đóng vị thế khi ký quỹ không còn đủ	the exchange closes the position when the margin is no longer enough
+mất gần hết số tiền ký quỹ	nearly all the margin is lost
+mốc S&P # (tính cả cổ tức), cùng quy ước khớp lệnh và phí	S&P # benchmark (including dividends), same fill and cost rules
+Công thức gốc # mốc theo Sharpe ở cả ba cách chia vốn, kể cả khi phí gấp đôi	The original formula # the benchmark on Sharpe under all three weightings, even with double costs
+Từng trường hợp	Case by case
+Chi phí gốc, Chia đều	Base costs, Equal weight
+# KHÔNG hơn mốc (#% so #%)	# does NOT beat the benchmark (#% vs #%)
+Sharpe KHÔNG hơn mốc (# so #)	Sharpe does NOT beat the benchmark (# vs #)
+Chi phí gốc, Nghịch đảo biến động	Base costs, Inverse volatility
+Chi phí gốc, Tối ưu	Base costs, Optimised
+Chi phí gấp đôi, Chia đều	Double costs, Equal weight
+Chi phí gấp đôi, Nghịch đảo biến động	Double costs, Inverse volatility
+Chi phí gấp đôi, Tối ưu	Double costs, Optimised
+Tách phần thua	Breaking down the shortfall
+chia đều mọi thành viên đạt #%/năm (mốc theo vốn hóa #%)	equal weight on all members earned #% a year (cap-weighted benchmark #%)
+Chênh #% là do không theo vốn hóa	The #% gap comes from not weighting by market cap
+chênh giữa bình quân ba cách chọn mã và tham chiếu, #%, là do chọn mã	the gap between the average of the three selection methods and the reference, #%, comes from stock selection
+Chi phí gốc	Base costs
+Vốn cuối (USD)	Final capital (USD)
+Tổng lãi	Total return
+Turnover/năm	Turnover/year
+Chi phí (USD)	Costs (USD)
+Chi phí/năm	Costs/year
+Chia đều	Equal weight
+Tối ưu	Optimised
+chia đều mọi thành viên	equal weight on all members
+Chi phí gấp đôi	Double costs
+Mã hết giá mất thêm #% (cổ phiếu	Stocks that stop trading lose an extra #% (stocks
+không áp được, dữ liệu thiếu hẳn mã đã rời sàn)	not applicable, the data has no delisted stocks at all)
+Đường vốn (USD, thang log, chi phí gốc)	Capital (USD, log scale, base costs)
+Khoảng tin cậy (#) #% bằng block bootstrap	Confidence interval (#) #% by block bootstrap
+Số lần thử đã ghi cho riêng thị trường này trong experiments.csv	Attempts recorded for this market alone in experiments.csv
+PBO giữa ba cách	PBO across the three methods
+# (chỉ ba phương án gần giống nhau nên con số này yếu)	# (only three very similar options, so this figure is weak)
+Sharpe (chưa trừ rf)	Sharpe (before subtracting rf)
+# dưới	# lower
+# trên	# upper
+dưới	lower
+trên	upper
+Phân rã theo Fama-French # factor và momentum	Breakdown by the Fama-French # factors and momentum
+Hồi quy lợi suất ngày, sai số chuẩn Newey-West	Regression on daily returns, Newey-West standard errors
+Alpha/năm	Alpha/year
+t của alpha	t of alpha
+Thị trường	Market
+Cổ nhỏ	Small caps
+Giá rẻ	Cheap stocks
+Sinh lời	Profitability
+Đầu tư ít	Low investment
+Đóng góp theo ngành (chia đều)	Contribution by sector (equal weight)
+# mã lãi nhất và # mã lỗ nhất (chia đều)	The # best and # worst stocks (equal weight)
+Sức chứa vốn (chia đều)	Capacity (equal weight)
+Ngay ở vốn nhỏ nhất chiến lược đã không hơn mốc, nên không có lợi thế nào để chi phí ăn mất	Even at the smallest capital the strategy does not beat the benchmark, so there is no edge for costs to eat
+bảng chỉ cho thấy lãi giảm thế nào khi vốn tăng	the table only shows how returns shrink as capital grows
+# ở vốn lớn cao hơn vốn nhỏ KHÔNG phải vì vốn lớn lợi hơn	A higher # at large capital is NOT because more capital is better
+lệnh không khớp hết nên nhiều tiền nằm yên (xem cột tỷ lệ đã đầu tư), thành một danh mục khác	orders do not fill completely, so much of the money sits idle (see the invested share column), which makes it a different portfolio
+Trần mỗi lệnh #% khối lượng ngày	Each order capped at #% of daily volume
+Vốn (USD)	Capital (USD)
+Lệnh khớp một phần	Partly filled orders
+Tỷ lệ đã đầu tư	Invested share
+mốc BTC, cùng quy ước khớp lệnh và phí	BTC benchmark, same fill and cost rules
+Coin hết giá mất thêm #%	Coins that stop trading lose an extra #%
+Futures # so với spot	Futures # versus spot
+Giai đoạn riêng, từ #/# (khi có dữ liệu futures), ngắn hơn bảng spot phía trên nên số của BTC khác	A separate period, from #/# (when futures data begins), shorter than the spot table above, so the BTC figures differ
+Mọi dòng trong mục này cùng giai đoạn	All rows in this section cover the same period
+Ký quỹ cô lập, tổng danh nghĩa 1x không quá vốn, short tối đa #%	Isolated margin, total notional 1x no more than capital, shorts at most #%
+Funding tính thật (theo giá open ngày), thanh lý theo giá cao/thấp trong ngày	Real funding (at the daily open), liquidation by the day's high/low
+Kịch bản	Scenario
+Funding trả (USD)	Funding paid (USD)
+Số lần thanh lý	Liquidations
+Spot chỉ long	Spot, long only
+Spot, chỉ coin có futures	Spot, only coins with futures
+Đường vốn (USD, thang log)	Capital (USD, log scale)
+funding và độ lệch giá	funding and price deviation
+Số liệu thị trường, không phải hiệu suất chiến lược	Market data, not strategy performance
+Lịch sử ngắn (chưa đầy một năm, nằm trong đoạn để riêng) nên không kết luận gì về lãi lỗ	The history is short (under a year, inside the held-out period), so it supports no conclusion about returns
+Giá hợp đồng đóng ngày theo giờ #, cổ phiếu đóng lúc #:# New York, nên một phần độ lệch là do lệch giờ	Contract prices close the day in # time, stocks close at #:# New York, so part of the deviation is due to timing
+chỉ so ngày sàn cổ phiếu mở	only days when the stock exchange is open are compared
+# hợp đồng, dữ liệu # đến #	# contracts, data # to #
+trung vị # ngày so được mỗi hợp đồng	a median of # comparable days per contract
+Funding quy ra năm	Funding, annualised
+trung bình #%, trung vị #% (dương là bên long trả bên short)	average #%, median #% (positive means longs pay shorts)
+Giá hợp đồng so với giá cổ phiếu	Contract price versus stock price
+lệch trung bình #%, độ lớn lệch trung bình #%, lần lệch lớn nhất #%	average deviation #%, average absolute deviation #%, largest deviation #%
+Từng hợp đồng	Contract by contract
+Hợp đồng	Contract
+Cổ phiếu	Stock
+Số ngày	Days
+Funding/năm	Funding/year
+Lệch TB	Average deviation
+Độ lớn lệch TB	Average absolute deviation
+Lệch lớn nhất	Largest deviation
+Rủi ro của công thức gốc	Risk of the original formula
+Đây KHÔNG phải danh mục đang theo dõi.# Trang này đo rủi ro của danh mục theo #công thức gốc# (phương án không được chọn) tại ngày tín hiệu cuối trước giai đoạn kiểm cuối	This is NOT the portfolio being tracked.# This page measures the risk of the #original formula# portfolio (the option not chosen) on the last signal date before the final test period
+Mã đang giữ giả lập xem ở trang #Theo dõi#	See the paper holdings on the #Tracking# page
+Cổ phiếu Mỹ:# nếu giữ nguyên qua đợt giảm cũ nặng nhất, các danh mục dưới đây từng mất #% đến #% tính từ đỉnh	US stocks:# if held unchanged through the worst past decline, the portfolios below fell #% to #% from their peak
+Crypto spot:# nếu giữ nguyên qua đợt giảm cũ nặng nhất, các danh mục dưới đây từng mất #% đến #% tính từ đỉnh	Crypto spot:# if held unchanged through the worst past decline, the portfolios below fell #% to #% from their peak
+Một số mã chưa niêm yết ở các đợt đó nên con số thiếu phần này	Some assets were not listed during those episodes, so the figures leave them out
+mức lỗ một ngày chỉ bị vượt #% số ngày	the one-day loss exceeded on only #% of days
+lỗ trung bình của những ngày xấu đó	the average loss on those bad days
+danh mục thường đi bao nhiêu khi mốc đi #%	how much the portfolio usually moves when the benchmark moves #%
+Danh mục đích tại # (mới nhất trước giai đoạn kiểm cuối)	Target portfolio as of # (the latest before the final test period)
+Các cột đặc trưng là trung bình theo tỷ trọng	The characteristic columns are weighted averages
+Phơi nhiễm, VaR, CVaR, cú sốc giá	Exposure, VaR, CVaR, price shocks
+Đã đầu tư	Invested
+Đà tăng # tháng	#-month momentum
+Lợi nhuận/giá	Earnings/price
+Quy mô (log vốn hóa)	Size (log market cap)
+VaR #% (# ngày)	VaR #% (# days)
+VaR lịch sử chiến lược	Strategy's historical VaR
+CVaR lịch sử chiến lược	Strategy's historical CVaR
+Cú sốc giá	Price shock
+Không vi phạm giới hạn	No limit breached
+Danh mục hiện tại đi qua các đợt giảm cũ (mua và giữ)	The current portfolio through past declines (buy and hold)
+Lợi nhuận	Return
+Tỷ trọng không phủ được	Weight not covered
+Mã thiếu	Missing stocks
+Chiến lược thực tế trong các đợt đó (backtest)	The actual strategy in those episodes (backtest)
+Biến động năm	Volatility/year
+Mua gì, bao nhiêu và vì sao	What to buy, how much and why
+trên trung bình # ngày #%, lãi # tháng #% (xếp thứ #)	{2}% above its {1}-day average, {3}-month return {4}% (ranked {5})
+số liệu lạ	unusual figures
+Còn # ngày là tới kỳ cân #	# days left until the # rebalance
+Còn # ngày là tới kỳ cân #.# Chờ hết phiên đó, chạy lại dữ liệu, rồi mua theo bảng mới ở phiên kế tiếp	# days left until the # rebalance.# Wait for that session to end, refresh the data, then buy from the new table in the next session
+Lúc nào mua:# Còn # ngày là tới kỳ cân #	When to buy:# # days left until the # rebalance
+Mua:# Còn # ngày là tới kỳ cân #	Buy:# # days left until the # rebalance
+Chờ hết phiên đó, chạy lại dữ liệu, rồi mua theo bảng mới ở phiên kế tiếp	Wait for that session to end, refresh the data, then buy from the new table in the next session
+tức mạnh hơn thường lệ	so rougher than usual
+trong đó # vào danh mục	of these, # are in the portfolio
+Không có vốn hóa	No market cap
+có lãi # quý gần nhất	profitable over the last # quarters
+doanh thu tăng trên #%	revenue up more than #%
+doanh thu tăng trên #%, năm trước cũng tăng	revenue up more than #%, and up the year before
+biên lợi nhuận rộng ra, dòng tiền dương	profit margin widening, positive cash flow
+Biên lợi nhuận rộng ra, dòng tiền dương	Profit margin widening, positive cash flow
+giá trên trung bình # ngày	price above its #-day average
+không có cờ rủi ro	no risk flags
+Chưa có kết quả phép thử (chạy #python -m evaluation.methods N7#)	No test results yet (run #python -m evaluation.methods N7#)
+chưa có bằng chứng	no evidence yet
+Tỷ trọng theo vốn hóa, trần #% một mã	Weighted by market cap, capped at #% per stock
+Rút ra:# nhóm # chiếm #%, vượt mức #% thường coi là tập trung	Takeaway:# the # group makes up #%, above the #% usually considered concentrated
+chưa vượt mức #%	not above the #% level
+Rút ra:# nhóm công nghệ chiếm #%, chưa vượt mức #%	Takeaway:# technology makes up #%, not above the #% level
+thanh khoản thấp	low liquidity
+dữ liệu cũ	stale data
+vượt giới hạn	over the limit
+giá trị giao dịch trung bình mỗi ngày dưới ngưỡng, mua bán dễ bị trượt giá	average daily trading value is below the threshold, so orders can easily slip in price
+mã này thiếu giá mới so với phần còn lại của thị trường	this stock lacks recent prices compared with the rest of the market
+tỷ trọng mã hoặc ngành trong danh mục giả lập vượt giới hạn ở config/risk.yaml	the stock or sector weight in the paper portfolio is over the limit in config/risk.yaml
+nghịch đảo biến động	inverse volatility
+học cuốn chiếu	walk-forward
+tối ưu	optimised
+mã dao động mạnh được chia ít vốn hơn, mã êm hơn được nhiều vốn hơn	volatile stocks get less capital, calmer ones get more
+mỗi năm mô hình học lại, chỉ từ dữ liệu đã có trước đó, rồi mới đoán năm tiếp theo	each year the model retrains using only data available before then, and only then predicts the next year
+máy chọn tỷ trọng sao cho điểm cao nhưng rủi ro và lượng mua bán vừa phải, trong các giới hạn	the computer picks weights for a high score with moderate risk and trading, within set limits
+lãi vượt lãi gửi không rủi ro, chia cho độ dao động	return above the risk-free rate, divided by volatility
+đà tăng mạnh	strong momentum
+đà tăng yếu	weak momentum
+chất lượng cao	high quality
+chất lượng thấp	low quality
+định giá rẻ	cheaply valued
+định giá đắt	expensively valued
+mọi thành phần quanh mức trung bình	every component is around average
+Chiến lược đang chọn không nằm trong danh sách đã kiểm trên giai đoạn để riêng	The chosen strategy is not among those checked on the held-out period
+Chiến lược đang chọn chính là mốc	The chosen strategy is the benchmark itself
+THUA mốc	LOSES to the benchmark
+Backtest #/# đến #/# (trước giai đoạn để riêng):# THUA mốc về lãi mỗi năm (#% so #%)	Backtest #/# to #/# (before the held-out period):# LOSES to the benchmark on yearly return (#% vs #%)
+THUA mốc về #Sharpe# (lãi vượt lãi gửi không rủi ro, chia cho độ dao động	LOSES to the benchmark on #Sharpe# (return above the risk-free rate, divided by volatility
+Không xuất danh mục mới	No new portfolio issued
+Danh mục chỉ đổi ở kỳ cân lại	The portfolio only changes at a rebalance
+bảng điểm phía dưới mới hơn (#) nên hai danh sách khác nhau	the score table below is newer (#), so the two lists differ
+không có	none
+giữ	hold
+Không coin nào đang trên trung bình # ngày ở kỳ này	No coin is above its #-day average this period
+công thức gốc giữ toàn tiền mặt	the original formula holds only cash
+thị trường	market
+ngành	sector
+chọn mã	stock picking
+Nợ cao	High debt
+Đường lãi lỗ hiện ra khi có từ hai phiên trở lên	The gain/loss lines appear once there are at least two sessions
+Lãi lỗ đến từ đâu	Where gains and losses come from
+Có số sau phiên đầu tiên kể từ khi khớp lệnh giả lập	Figures appear after the first session following the paper fills
+chưa có	none yet
+cũ	old
+nên cập nhật	should be updated
+cũ, nên cập nhật	old, should be updated
+Dữ liệu tới hết phiên #.# Sổ giả lập vừa bắt đầu, chưa có phiên nào sau khi khớp	Data through the session of #.# The paper portfolios have just started, with no session since the fills
+Sổ giả lập vừa bắt đầu, chưa có phiên nào sau khi khớp	The paper portfolios have just started, with no session since the fills
+Sổ giả lập đã chạy # phiên	The paper portfolios have run for # sessions
+chưa có phiên	no session yet
+chưa có phiên nào sau khi khớp	no session since the fills
+Dữ liệu mới tới #, thiếu # phiên	Data only reaches #, # sessions missing
+không ra quyết định mới	no new decision is made
+Lưu ý	Note
+Mã không nối được giá	Stocks whose prices could not be joined
+Chưa lấy được hồ sơ SEC mới (#)	New SEC filings could not be fetched (#)
+phần tài chính dùng số cũ	fundamentals use the old figures
+# công ty lớn ngày #	# largest companies on #
+Chỉ mua, nghiêng theo tín hiệu ngày #	Long-only, tilted by signals, on #
+Mua/bán khống trung hòa ngày #	Long/short, market-neutral, on #
+đã ghi #%, tính lại #% (giá nguồn đã đổi, sổ giữ số cũ)	recorded #%, recomputed #% (source prices changed; the record keeps the old figure)
+Cảnh báo khi xây danh mục	Warnings while building the portfolio
+Vi phạm giới hạn	Limits breached
+Chưa có kết quả	No results yet
+bỏ	dropped
+Mua	Bought
+cao	high
+Ngang S&P #	On par with the S&P #
+Doanh thu	Revenue
+Beta so S&P #	Beta vs S&P #
+Xanh	Blue
+Cam	Orange

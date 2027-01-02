@@ -1,0 +1,2 @@
+sai, lag 0 (trước phí, sau phí): (321.62, 316.06)
+đúng, lag 2 (trước phí, sau phí): (0.22, -3.22)

@@ -1,0 +1,4 @@
+thử   1 bản: Sharpe đẹp nhất -0.00, tưởng nhầm là thật 5%
+thử  20 bản: Sharpe đẹp nhất 0.59, tưởng nhầm là thật 64%
+thử 100 bản: Sharpe đẹp nhất 0.79, tưởng nhầm là thật 100%
+thử 465 bản: Sharpe đẹp nhất 0.95, tưởng nhầm là thật 100%

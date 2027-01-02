@@ -1,0 +1,28 @@
+kiem,corr,chenh_lon_nhat
+"rổ momentum: file ngày gộp tháng so file tháng, lệch -1 tháng",0.014610,0.284114
+"rổ profit: file ngày gộp tháng so file tháng, lệch -1 tháng",0.020020,0.313576
+"rổ value: file ngày gộp tháng so file tháng, lệch -1 tháng",0.039881,0.412975
+"rổ invest: file ngày gộp tháng so file tháng, lệch -1 tháng",0.010798,0.261634
+"OSAP BM so nhân tố French, lệch -1 tháng",0.143430,
+"OSAP Mom12m so nhân tố French, lệch -1 tháng",0.073694,
+"rổ momentum: file ngày gộp tháng so file tháng, lệch 0 tháng",0.991784,0.039179
+"rổ profit: file ngày gộp tháng so file tháng, lệch 0 tháng",0.999992,0.002616
+"rổ value: file ngày gộp tháng so file tháng, lệch 0 tháng",0.999969,0.005617
+"rổ invest: file ngày gộp tháng so file tháng, lệch 0 tháng",0.999975,0.003935
+"OSAP BM so nhân tố French, lệch 0 tháng",0.591405,
+"OSAP Mom12m so nhân tố French, lệch 0 tháng",0.872712,
+"rổ momentum: file ngày gộp tháng so file tháng, lệch 1 tháng",0.010726,0.275029
+"rổ profit: file ngày gộp tháng so file tháng, lệch 1 tháng",0.020050,0.313609
+"rổ value: file ngày gộp tháng so file tháng, lệch 1 tháng",0.038486,0.418459
+"rổ invest: file ngày gộp tháng so file tháng, lệch 1 tháng",0.011283,0.261266
+"OSAP BM so nhân tố French, lệch 1 tháng",0.068340,
+"OSAP Mom12m so nhân tố French, lệch 1 tháng",0.078191,
+ca_bon US: CAGR tính tay 10.8996% so mã 10.8783% (tay bỏ phí cân lại giữa rổ),,0.000214
+ca_bon Developed_ex_US: CAGR tính tay 6.2638% so mã 6.2343% (tay bỏ phí cân lại giữa rổ),,0.000295
+ca_bon Europe: CAGR tính tay 7.8765% so mã 7.8432% (tay bỏ phí cân lại giữa rổ),,0.000333
+ca_bon Japan: CAGR tính tay 2.8187% so mã 2.7820% (tay bỏ phí cân lại giữa rổ),,0.000367
+ca_bon Asia_Pacific_ex_Japan: CAGR tính tay 10.0775% so mã 10.0343% (tay bỏ phí cân lại giữa rổ),,0.000432
+thị trường Mỹ gộp năm so khối năm French 1927-2023 (điểm %),,0.045449
+"FF 2012 bảng 1 Europe: MKT 0.56/4.95, WML 0.92/4.26; tính được MKT 0.54/4.95, WML 0.91/4.27",,0.015837
+"FF 2012 bảng 1 Japan: MKT -0.12/6.03, WML 0.08/4.74; tính được MKT -0.12/6.04, WML 0.08/4.76",,0.002122
+"FF 2012 bảng 1 Asia_Pacific_ex_Japan: MKT 0.86/6.14, WML 0.69/4.81; tính được MKT 0.89/6.17, WML 0.67/4.79",,0.027796

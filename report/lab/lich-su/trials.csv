@@ -1,0 +1,159 @@
+name,config,window,sharpe,cagr,max_drawdown,ghi_chu
+L1a_US_top10,top10,1926-07..2024-11,0.447451,0.099551,0.820418,"đo, chưa trừ phí"
+L1a_US_top10,top10,1926-07..1963-06,0.466907,0.093767,0.820418,"đo, chưa trừ phí"
+L1a_US_top10,top10,1963-07..2004-12,0.334072,0.100301,0.490832,"đo, chưa trừ phí"
+L1a_US_top10,top10,2005-01..2024-11,0.675445,0.108803,0.489112,"đo, chưa trừ phí"
+L1a_US_top10,top10,1926-07..2010-12,0.382028,0.091831,0.820418,"đo, chưa trừ phí"
+L1a_US_top20,top20,1926-07..2024-11,0.450040,0.100887,0.828456,"đo, chưa trừ phí"
+L1a_US_top20,top20,1926-07..1963-06,0.462707,0.094273,0.828456,"đo, chưa trừ phí"
+L1a_US_top20,top20,1963-07..2004-12,0.350215,0.103010,0.468980,"đo, chưa trừ phí"
+L1a_US_top20,top20,2005-01..2024-11,0.670405,0.108820,0.494736,"đo, chưa trừ phí"
+L1a_US_top20,top20,1926-07..2010-12,0.388417,0.093786,0.828456,"đo, chưa trừ phí"
+L1a_US_top30,top30,1926-07..2024-11,0.452171,0.101847,0.830416,"đo, chưa trừ phí"
+L1a_US_top30,top30,1926-07..1963-06,0.461690,0.094750,0.830416,"đo, chưa trừ phí"
+L1a_US_top30,top30,1963-07..2004-12,0.359146,0.104725,0.462077,"đo, chưa trừ phí"
+L1a_US_top30,top30,2005-01..2024-11,0.667357,0.109110,0.497557,"đo, chưa trừ phí"
+L1a_US_top30,top30,1926-07..2010-12,0.392449,0.095034,0.830416,"đo, chưa trừ phí"
+L1a_Developed_ex_US_big,big,1990-07..2024-11,0.254004,0.055330,0.557908,"đo, chưa trừ phí"
+L1a_Developed_ex_US_me5,me5,1990-07..2024-11,0.249638,0.054651,0.558057,"đo, chưa trừ phí"
+L1a_Europe_big,big,1990-07..2024-11,0.334165,0.070475,0.585365,"đo, chưa trừ phí"
+L1a_Europe_me5,me5,1990-07..2024-11,0.329482,0.069581,0.580667,"đo, chưa trừ phí"
+L1a_Japan_big,big,1990-07..2024-11,0.070425,0.021536,0.599251,"đo, chưa trừ phí"
+L1a_Japan_me5,me5,1990-07..2024-11,0.072115,0.021729,0.630267,"đo, chưa trừ phí"
+L1a_Asia_Pacific_ex_Japan_big,big,1990-07..2024-11,0.384397,0.085358,0.589418,"đo, chưa trừ phí"
+L1a_Asia_Pacific_ex_Japan_me5,me5,1990-07..2024-11,0.383493,0.085198,0.575559,"đo, chưa trừ phí"
+L1b_da_tang,"{""momentum"": 1.0} phi x0",TIM US 1963-07..2004-12,0.541853,0.144158,0.404775,
+L1b_da_tang,"{""momentum"": 1.0} phi x1",TIM US 1963-07..2004-12,0.506675,0.137353,0.413801,
+L1b_da_tang,"{""momentum"": 1.0} phi x2",TIM US 1963-07..2004-12,0.471497,0.130584,0.422695,
+L1b_loi_nhuan,"{""profit"": 1.0} phi x0",TIM US 1963-07..2004-12,0.420553,0.116419,0.477389,
+L1b_loi_nhuan,"{""profit"": 1.0} phi x1",TIM US 1963-07..2004-12,0.407538,0.114179,0.479274,
+L1b_loi_nhuan,"{""profit"": 1.0} phi x2",TIM US 1963-07..2004-12,0.394523,0.111944,0.481153,
+L1b_gia_tri,"{""value"": 1.0} phi x0",TIM US 1963-07..2004-12,0.567212,0.143387,0.424337,
+L1b_gia_tri,"{""value"": 1.0} phi x1",TIM US 1963-07..2004-12,0.554437,0.141098,0.426503,
+L1b_gia_tri,"{""value"": 1.0} phi x2",TIM US 1963-07..2004-12,0.541661,0.138813,0.428660,
+L1b_than_trong,"{""invest"": 1.0} phi x0",TIM US 1963-07..2004-12,0.522246,0.132945,0.378579,
+L1b_than_trong,"{""invest"": 1.0} phi x1",TIM US 1963-07..2004-12,0.508988,0.130675,0.380906,
+L1b_than_trong,"{""invest"": 1.0} phi x2",TIM US 1963-07..2004-12,0.495731,0.128409,0.383225,
+L1b_da_tang+loi_nhuan,"{""momentum"": 0.5, ""profit"": 0.5} phi x0",TIM US 1963-07..2004-12,0.495623,0.130941,0.438250,
+L1b_da_tang+loi_nhuan,"{""momentum"": 0.5, ""profit"": 0.5} phi x1",TIM US 1963-07..2004-12,0.469851,0.126340,0.442371,
+L1b_da_tang+loi_nhuan,"{""momentum"": 0.5, ""profit"": 0.5} phi x2",TIM US 1963-07..2004-12,0.444082,0.121757,0.446461,
+L1b_ca_bon,"{""momentum"": 0.25, ""profit"": 0.25, ""value"": 0.25, ""invest"": 0.25} phi x0",TIM US 1963-07..2004-12,0.544185,0.135732,0.380097,
+L1b_ca_bon,"{""momentum"": 0.25, ""profit"": 0.25, ""value"": 0.25, ""invest"": 0.25} phi x1",TIM US 1963-07..2004-12,0.523217,0.132185,0.383591,
+L1b_ca_bon,"{""momentum"": 0.25, ""profit"": 0.25, ""value"": 0.25, ""invest"": 0.25} phi x2",TIM US 1963-07..2004-12,0.502251,0.128648,0.387066,
+L1b_50tt+da_tang+loi_nhuan,"{""momentum"": 0.25, ""profit"": 0.25, ""market"": 0.5} phi x0",TIM US 1963-07..2004-12,0.438316,0.119587,0.451625,
+L1b_50tt+da_tang+loi_nhuan,"{""momentum"": 0.25, ""profit"": 0.25, ""market"": 0.5} phi x1",TIM US 1963-07..2004-12,0.424841,0.117256,0.453685,
+L1b_50tt+da_tang+loi_nhuan,"{""momentum"": 0.25, ""profit"": 0.25, ""market"": 0.5} phi x2",TIM US 1963-07..2004-12,0.411371,0.114930,0.455736,
+L1b_50tt+ca_bon,"{""momentum"": 0.125, ""profit"": 0.125, ""value"": 0.125, ""invest"": 0.125, ""market"": 0.5} phi x0",TIM US 1963-07..2004-12,0.459290,0.121876,0.423994,
+L1b_50tt+ca_bon,"{""momentum"": 0.125, ""profit"": 0.125, ""value"": 0.125, ""invest"": 0.125, ""market"": 0.5} phi x1",TIM US 1963-07..2004-12,0.448667,0.120082,0.425655,
+L1b_50tt+ca_bon,"{""momentum"": 0.125, ""profit"": 0.125, ""value"": 0.125, ""invest"": 0.125, ""market"": 0.5} phi x2",TIM US 1963-07..2004-12,0.438047,0.118290,0.427311,
+L1b_gia_tri,US phi x0,2005-01..2024-11,0.462041,0.092567,0.617645,bản đã khóa
+L1b_gia_tri,US phi x1,2005-01..2024-11,0.452113,0.090341,0.619048,bản đã khóa
+L1b_gia_tri,US phi x2,2005-01..2024-11,0.442185,0.088119,0.620447,bản đã khóa
+L1b_gia_tri_o_5x5_tot_nhat,US lân cận,2005-01..2024-11,0.454235,0.096616,0.526340,chỉ đo độ nhạy
+L1b_gia_tri_o_5x5_hai_tot_nhat,US lân cận,2005-01..2024-11,0.397683,0.077244,0.648951,chỉ đo độ nhạy
+L1b_gia_tri_can_lai_12_thang,US lân cận,2005-01..2024-11,0.452113,0.090341,0.619048,chỉ đo độ nhạy
+L1b_gia_tri_them_20%_thi_truong,US lân cận,2005-01..2024-11,0.488971,0.094553,0.595261,chỉ đo độ nhạy
+L1b_gia_tri,Developed_ex_US phi x0,1990-11..2024-11,0.327560,0.070224,0.601129,bản đã khóa
+L1b_gia_tri,Developed_ex_US phi x1,1990-11..2024-11,0.305292,0.065907,0.603383,bản đã khóa
+L1b_gia_tri,Developed_ex_US phi x2,1990-11..2024-11,0.283029,0.061605,0.605626,bản đã khóa
+L1b_gia_tri_o_5x5_tot_nhat,Developed_ex_US lân cận,1990-11..2024-11,0.281349,0.063158,0.662000,chỉ đo độ nhạy
+L1b_gia_tri_o_5x5_hai_tot_nhat,Developed_ex_US lân cận,1990-11..2024-11,0.302150,0.065338,0.619583,chỉ đo độ nhạy
+L1b_gia_tri_can_lai_12_thang,Developed_ex_US lân cận,1990-11..2024-11,0.305292,0.065907,0.603383,chỉ đo độ nhạy
+L1b_gia_tri_them_20%_thi_truong,Developed_ex_US lân cận,1990-11..2024-11,0.302495,0.064651,0.594827,chỉ đo độ nhạy
+L1b_gia_tri,Europe phi x0,1990-11..2024-11,0.347187,0.077416,0.655893,bản đã khóa
+L1b_gia_tri,Europe phi x1,1990-11..2024-11,0.327237,0.073070,0.657858,bản đã khóa
+L1b_gia_tri,Europe phi x2,1990-11..2024-11,0.307286,0.068740,0.659812,bản đã khóa
+L1b_gia_tri_o_5x5_tot_nhat,Europe lân cận,1990-11..2024-11,0.285898,0.065416,0.691521,chỉ đo độ nhạy
+L1b_gia_tri_o_5x5_hai_tot_nhat,Europe lân cận,1990-11..2024-11,0.336307,0.074388,0.656908,chỉ đo độ nhạy
+L1b_gia_tri_can_lai_12_thang,Europe lân cận,1990-11..2024-11,0.327237,0.073070,0.657858,chỉ đo độ nhạy
+L1b_gia_tri_them_20%_thi_truong,Europe lân cận,1990-11..2024-11,0.335071,0.073621,0.644962,chỉ đo độ nhạy
+L1b_gia_tri,Japan phi x0,1990-11..2024-11,0.214974,0.049595,0.582839,bản đã khóa
+L1b_gia_tri,Japan phi x1,1990-11..2024-11,0.194481,0.045353,0.590004,bản đã khóa
+L1b_gia_tri,Japan phi x2,1990-11..2024-11,0.173996,0.041127,0.597048,bản đã khóa
+L1b_gia_tri_o_5x5_tot_nhat,Japan lân cận,1990-11..2024-11,0.236256,0.055083,0.612563,chỉ đo độ nhạy
+L1b_gia_tri_o_5x5_hai_tot_nhat,Japan lân cận,1990-11..2024-11,0.216224,0.049909,0.566014,chỉ đo độ nhạy
+L1b_gia_tri_can_lai_12_thang,Japan lân cận,1990-11..2024-11,0.194481,0.045353,0.590004,chỉ đo độ nhạy
+L1b_gia_tri_them_20%_thi_truong,Japan lân cận,1990-11..2024-11,0.175659,0.041553,0.579805,chỉ đo độ nhạy
+L1b_gia_tri,Asia_Pacific_ex_Japan phi x0,1990-11..2024-11,0.459219,0.110855,0.601223,bản đã khóa
+L1b_gia_tri,Asia_Pacific_ex_Japan phi x1,1990-11..2024-11,0.441786,0.106384,0.603478,bản đã khóa
+L1b_gia_tri,Asia_Pacific_ex_Japan phi x2,1990-11..2024-11,0.424353,0.101929,0.605722,bản đã khóa
+L1b_gia_tri_o_5x5_tot_nhat,Asia_Pacific_ex_Japan lân cận,1990-11..2024-11,0.355983,0.087876,0.653460,chỉ đo độ nhạy
+L1b_gia_tri_o_5x5_hai_tot_nhat,Asia_Pacific_ex_Japan lân cận,1990-11..2024-11,0.389961,0.091670,0.563752,chỉ đo độ nhạy
+L1b_gia_tri_can_lai_12_thang,Asia_Pacific_ex_Japan lân cận,1990-11..2024-11,0.441786,0.106384,0.603478,chỉ đo độ nhạy
+L1b_gia_tri_them_20%_thi_truong,Asia_Pacific_ex_Japan lân cận,1990-11..2024-11,0.438181,0.103053,0.602646,chỉ đo độ nhạy
+L1b_ca_bon,US phi x0,2005-01..2024-11,0.667692,0.112303,0.497073,bản đã khóa
+L1b_ca_bon,US phi x1,2005-01..2024-11,0.647123,0.108783,0.499323,bản đã khóa
+L1b_ca_bon,US phi x2,2005-01..2024-11,0.626554,0.105273,0.501562,bản đã khóa
+L1b_ca_bon_o_5x5_tot_nhat,US lân cận,2005-01..2024-11,0.655556,0.111665,0.488440,chỉ đo độ nhạy
+L1b_ca_bon_o_5x5_hai_tot_nhat,US lân cận,2005-01..2024-11,0.617045,0.101764,0.510773,chỉ đo độ nhạy
+L1b_ca_bon_can_lai_12_thang,US lân cận,2005-01..2024-11,0.648305,0.108802,0.499095,chỉ đo độ nhạy
+L1b_ca_bon_them_20%_thi_truong,US lân cận,2005-01..2024-11,0.646820,0.108491,0.500032,chỉ đo độ nhạy
+L1b_ca_bon_bo_momentum,US lân cận,2005-01..2024-11,0.636492,0.109098,0.505046,chỉ đo độ nhạy
+L1b_ca_bon_bo_profit,US lân cận,2005-01..2024-11,0.595894,0.102886,0.528095,chỉ đo độ nhạy
+L1b_ca_bon_bo_value,US lân cận,2005-01..2024-11,0.705067,0.113114,0.462408,chỉ đo độ nhạy
+L1b_ca_bon_bo_invest,US lân cận,2005-01..2024-11,0.637997,0.109193,0.500924,chỉ đo độ nhạy
+L1b_ca_bon,Developed_ex_US phi x0,1990-11..2024-11,0.342808,0.069005,0.541733,bản đã khóa
+L1b_ca_bon,Developed_ex_US phi x1,1990-11..2024-11,0.303316,0.062343,0.545749,bản đã khóa
+L1b_ca_bon,Developed_ex_US phi x2,1990-11..2024-11,0.263835,0.055719,0.549732,bản đã khóa
+L1b_ca_bon_o_5x5_tot_nhat,Developed_ex_US lân cận,1990-11..2024-11,0.294712,0.061459,0.544461,chỉ đo độ nhạy
+L1b_ca_bon_o_5x5_hai_tot_nhat,Developed_ex_US lân cận,1990-11..2024-11,0.296938,0.061313,0.549927,chỉ đo độ nhạy
+L1b_ca_bon_can_lai_12_thang,Developed_ex_US lân cận,1990-11..2024-11,0.303452,0.062390,0.545722,chỉ đo độ nhạy
+L1b_ca_bon_them_20%_thi_truong,Developed_ex_US lân cận,1990-11..2024-11,0.298944,0.061623,0.548494,chỉ đo độ nhạy
+L1b_ca_bon_bo_momentum,Developed_ex_US lân cận,1990-11..2024-11,0.295390,0.061470,0.546791,chỉ đo độ nhạy
+L1b_ca_bon_bo_profit,Developed_ex_US lân cận,1990-11..2024-11,0.305872,0.063117,0.550140,chỉ đo độ nhạy
+L1b_ca_bon_bo_value,Developed_ex_US lân cận,1990-11..2024-11,0.295960,0.060533,0.525350,chỉ đo độ nhạy
+L1b_ca_bon_bo_invest,Developed_ex_US lân cận,1990-11..2024-11,0.310839,0.063811,0.560366,chỉ đo độ nhạy
+L1b_ca_bon,Europe phi x0,1990-11..2024-11,0.423689,0.085222,0.574684,bản đã khóa
+L1b_ca_bon,Europe phi x1,1990-11..2024-11,0.386140,0.078432,0.578465,bản đã khóa
+L1b_ca_bon,Europe phi x2,1990-11..2024-11,0.348592,0.071681,0.582215,bản đã khóa
+L1b_ca_bon_o_5x5_tot_nhat,Europe lân cận,1990-11..2024-11,0.380770,0.077931,0.567177,chỉ đo độ nhạy
+L1b_ca_bon_o_5x5_hai_tot_nhat,Europe lân cận,1990-11..2024-11,0.383139,0.077748,0.572548,chỉ đo độ nhạy
+L1b_ca_bon_can_lai_12_thang,Europe lân cận,1990-11..2024-11,0.385958,0.078404,0.578107,chỉ đo độ nhạy
+L1b_ca_bon_them_20%_thi_truong,Europe lân cận,1990-11..2024-11,0.381617,0.077647,0.580704,chỉ đo độ nhạy
+L1b_ca_bon_bo_momentum,Europe lân cận,1990-11..2024-11,0.365122,0.075544,0.585491,chỉ đo độ nhạy
+L1b_ca_bon_bo_profit,Europe lân cận,1990-11..2024-11,0.378753,0.077999,0.589897,chỉ đo độ nhạy
+L1b_ca_bon_bo_value,Europe lân cận,1990-11..2024-11,0.401461,0.079322,0.549220,chỉ đo độ nhạy
+L1b_ca_bon_bo_invest,Europe lân cận,1990-11..2024-11,0.393417,0.080288,0.588510,chỉ đo độ nhạy
+L1b_ca_bon,Japan phi x0,1990-11..2024-11,0.137003,0.034367,0.538490,bản đã khóa
+L1b_ca_bon,Japan phi x1,1990-11..2024-11,0.101715,0.027820,0.547897,bản đã khóa
+L1b_ca_bon,Japan phi x2,1990-11..2024-11,0.066440,0.021311,0.557119,bản đã khóa
+L1b_ca_bon_o_5x5_tot_nhat,Japan lân cận,1990-11..2024-11,0.113351,0.029601,0.588252,chỉ đo độ nhạy
+L1b_ca_bon_o_5x5_hai_tot_nhat,Japan lân cận,1990-11..2024-11,0.103832,0.028296,0.553730,chỉ đo độ nhạy
+L1b_ca_bon_can_lai_12_thang,Japan lân cận,1990-11..2024-11,0.103594,0.028171,0.554821,chỉ đo độ nhạy
+L1b_ca_bon_them_20%_thi_truong,Japan lân cận,1990-11..2024-11,0.098431,0.027201,0.553416,chỉ đo độ nhạy
+L1b_ca_bon_bo_momentum,Japan lân cận,1990-11..2024-11,0.114090,0.030013,0.552439,chỉ đo độ nhạy
+L1b_ca_bon_bo_profit,Japan lân cận,1990-11..2024-11,0.111053,0.029288,0.550682,chỉ đo độ nhạy
+L1b_ca_bon_bo_value,Japan lân cận,1990-11..2024-11,0.065275,0.021132,0.611200,chỉ đo độ nhạy
+L1b_ca_bon_bo_invest,Japan lân cận,1990-11..2024-11,0.113651,0.030049,0.568207,chỉ đo độ nhạy
+L1b_ca_bon,Asia_Pacific_ex_Japan phi x0,1990-11..2024-11,0.493937,0.107356,0.574414,bản đã khóa
+L1b_ca_bon,Asia_Pacific_ex_Japan phi x1,1990-11..2024-11,0.461193,0.100343,0.578236,bản đã khóa
+L1b_ca_bon,Asia_Pacific_ex_Japan phi x2,1990-11..2024-11,0.428452,0.093371,0.582028,bản đã khóa
+L1b_ca_bon_o_5x5_tot_nhat,Asia_Pacific_ex_Japan lân cận,1990-11..2024-11,0.435117,0.095481,0.553775,chỉ đo độ nhạy
+L1b_ca_bon_o_5x5_hai_tot_nhat,Asia_Pacific_ex_Japan lân cận,1990-11..2024-11,0.438196,0.094780,0.559247,chỉ đo độ nhạy
+L1b_ca_bon_can_lai_12_thang,Asia_Pacific_ex_Japan lân cận,1990-11..2024-11,0.460432,0.100038,0.577551,chỉ đo độ nhạy
+L1b_ca_bon_them_20%_thi_truong,Asia_Pacific_ex_Japan lân cận,1990-11..2024-11,0.449202,0.097817,0.582755,chỉ đo độ nhạy
+L1b_ca_bon_bo_momentum,Asia_Pacific_ex_Japan lân cận,1990-11..2024-11,0.449816,0.098072,0.570376,chỉ đo độ nhạy
+L1b_ca_bon_bo_profit,Asia_Pacific_ex_Japan lân cận,1990-11..2024-11,0.464493,0.102789,0.568051,chỉ đo độ nhạy
+L1b_ca_bon_bo_value,Asia_Pacific_ex_Japan lân cận,1990-11..2024-11,0.452876,0.096920,0.570211,chỉ đo độ nhạy
+L1b_ca_bon_bo_invest,Asia_Pacific_ex_Japan lân cận,1990-11..2024-11,0.465089,0.102571,0.603980,chỉ đo độ nhạy
+L1c_dt_1,VWforce cong_bo top 1/3,tim 1986-01..1999-12,0.318180,0.020331,0.222434,"long-short, trước phí nội bộ nhân tố"
+L1c_dt_12,VWforce cong_bo top 1/3,tim 1986-01..1999-12,0.338744,0.022488,0.228699,"long-short, trước phí nội bộ nhân tố"
+L1c_ridge_100,VWforce cong_bo top 1/3,tim 1986-01..1999-12,0.457883,0.027646,0.136555,"long-short, trước phí nội bộ nhân tố"
+L1c_ridge_10000,VWforce cong_bo top 1/3,tim 1986-01..1999-12,0.562390,0.033307,0.124094,"long-short, trước phí nội bộ nhân tố"
+L1c_mlp_16,VWforce cong_bo top 1/3,tim 1986-01..1999-12,0.428627,0.022368,0.126527,"long-short, trước phí nội bộ nhân tố"
+L1c_mlp_32_16,VWforce cong_bo top 1/3,tim 1986-01..1999-12,0.546832,0.031022,0.120524,"long-short, trước phí nội bộ nhân tố"
+L1c_dt_1,VWforce tat_ca top 1/3,tim 1975-01..1999-12,0.871459,0.041162,0.077480,"long-short, trước phí nội bộ nhân tố"
+L1c_dt_12,VWforce tat_ca top 1/3,tim 1975-01..1999-12,1.333980,0.064182,0.056836,"long-short, trước phí nội bộ nhân tố"
+L1c_ridge_100,VWforce tat_ca top 1/3,tim 1975-01..1999-12,1.220547,0.056238,0.066805,"long-short, trước phí nội bộ nhân tố"
+L1c_ridge_10000,VWforce tat_ca top 1/3,tim 1975-01..1999-12,1.250915,0.057719,0.058058,"long-short, trước phí nội bộ nhân tố"
+L1c_mlp_16,VWforce tat_ca top 1/3,tim 1975-01..1999-12,1.314646,0.057268,0.048859,"long-short, trước phí nội bộ nhân tố"
+L1c_mlp_32_16,VWforce tat_ca top 1/3,tim 1975-01..1999-12,1.352838,0.057093,0.048559,"long-short, trước phí nội bộ nhân tố"
+L1c_mlp_32_16,VWforce cong_bo top 1/3,kiem 2000-01..2024-11,0.230006,0.012518,0.142685,"bản đã khóa; long-short, trước phí nội bộ nhân tố"
+L1c_dt_12,VWforce cong_bo top 1/3,kiem 2000-01..2024-11,0.340942,0.024259,0.193492,"bản đã khóa; long-short, trước phí nội bộ nhân tố"
+L1c_ridge_10000,VWforce cong_bo top 1/3,kiem 2000-01..2024-11,0.354923,0.021492,0.133109,"bản đã khóa; long-short, trước phí nội bộ nhân tố"
+L1c_mlp_32_16,VWforce tat_ca top 1/3,kiem 2000-01..2024-11,0.309865,0.014946,0.121388,"bản đã khóa; long-short, trước phí nội bộ nhân tố"
+L1c_dt_12,VWforce tat_ca top 1/3,kiem 2000-01..2024-11,0.477425,0.027253,0.100587,"bản đã khóa; long-short, trước phí nội bộ nhân tố"
+L1c_ridge_10000,VWforce tat_ca top 1/3,kiem 2000-01..2024-11,0.375370,0.018981,0.092159,"bản đã khóa; long-short, trước phí nội bộ nhân tố"
+L1c_mlp_32_16,ME20 cong_bo top 1/3,kiem 2000-01..2024-11,0.462412,0.024347,0.127821,"bản đã khóa; long-short, trước phí nội bộ nhân tố"
+L1c_dt_12,ME20 cong_bo top 1/3,kiem 2000-01..2024-11,0.443658,0.029451,0.142898,"bản đã khóa; long-short, trước phí nội bộ nhân tố"
+L1c_ridge_10000,ME20 cong_bo top 1/3,kiem 2000-01..2024-11,0.418291,0.021379,0.135253,"bản đã khóa; long-short, trước phí nội bộ nhân tố"

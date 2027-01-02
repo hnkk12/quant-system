@@ -1,0 +1,2 @@
+method,window,ic,ic_t,ls_failed,lo_failed,ls_vol_forecast,lo_te_forecast,ls_names,lo_names,ls_sharpe,ls_sharpe_gross,ls_sharpe_2x,ls_cagr,ls_vol,ls_dd,ls_turnover,ls_cost,ls_gross,lo_cagr,core_cagr,lo_sharpe,core_sharpe,lo_ir,lo_ir_2x,lo_te,lo_turnover,core_turnover
+C5,kiểm,0.00863,1.73212,0,0,0.04899,0.03000,155.52893,58.28099,0.16719,0.38610,-0.05212,0.00913,0.06826,0.17350,32.11764,0.01497,2.00143,0.15161,0.16360,0.78353,0.83249,-0.30901,-0.40036,0.03366,10.41999,0.52616

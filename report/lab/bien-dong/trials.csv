@@ -1,0 +1,403 @@
+name,config,window,sharpe,cagr,max_drawdown,ghi_chu
+L3a-har-core,har,TIM 2011-03-31..2017-11-28,,,,"QLIKE 0.3276, ti so HAR 1.000"
+L3a-loghar_r-core,loghar,TIM 2011-03-31..2017-11-28,,,,"QLIKE 0.2952, ti so HAR 0.901, DM p 0.1502"
+L3a-loghar_g-core,loghar,TIM 2011-03-31..2017-11-28,,,,"QLIKE 0.2685, ti so HAR 0.820, DM p 0.0616"
+L3a-lev_level-core,harlev,TIM 2011-03-31..2017-11-28,,,,"QLIKE 0.3161, ti so HAR 0.965, DM p 0.1700"
+L3a-lev_log-core,harlev,TIM 2011-03-31..2017-11-28,,,,"QLIKE 0.2854, ti so HAR 0.871, DM p 0.0719"
+L3a-lev_log_g-core,harlev,TIM 2011-03-31..2017-11-28,,,,"QLIKE 0.2659, ti so HAR 0.812, DM p 0.0479"
+L3a-vix_level-core,harvix,TIM 2011-03-31..2017-11-28,,,,"QLIKE 0.2935, ti so HAR 0.896, DM p 0.0036"
+L3a-vix_log-core,harvix,TIM 2011-03-31..2017-11-28,,,,"QLIKE 0.2721, ti so HAR 0.831, DM p 0.0272"
+L3a-vix_log_g-core,harvix,TIM 2011-03-31..2017-11-28,,,,"QLIKE 0.2662, ti so HAR 0.813, DM p 0.0606"
+L3a-vix_log_g_lev-core,harvix,TIM 2011-03-31..2017-11-28,,,,"QLIKE 0.2660, ti so HAR 0.812, DM p 0.0574"
+L3a-gjr_all-core,gjr,TIM 2011-03-31..2017-11-28,,,,"QLIKE 0.3023, ti so HAR 0.923, DM p 0.2203"
+L3a-gjr_1000-core,gjr,TIM 2011-03-31..2017-11-28,,,,"QLIKE 0.2926, ti so HAR 0.893, DM p 0.0039"
+L3a-lgb_r_7-core,lgb,TIM 2011-03-31..2017-11-28,,,,"QLIKE 0.3124, ti so HAR 0.953, DM p 0.5302"
+L3a-lgb_r_31-core,lgb,TIM 2011-03-31..2017-11-28,,,,"QLIKE 0.3146, ti so HAR 0.960, DM p 0.5289"
+L3a-lgb_f_7-core,lgb,TIM 2011-03-31..2017-11-28,,,,"QLIKE 0.2984, ti so HAR 0.911, DM p 0.2889"
+L3a-lgb_f_31-core,lgb,TIM 2011-03-31..2017-11-28,,,,"QLIKE 0.2959, ti so HAR 0.903, DM p 0.3315"
+L3a-lstm_r-core,lstm,TIM 2011-03-31..2017-11-28,,,,"QLIKE 0.2856, ti so HAR 0.872, DM p 0.0254"
+L3a-lstm_f-core,lstm,TIM 2011-03-31..2017-11-28,,,,"QLIKE 0.2677, ti so HAR 0.817, DM p 0.0028"
+L3a-har_web-core,web,TIM 2011-03-31..2017-11-28,,,,"QLIKE 0.3276, ti so HAR 1.000"
+L3a-har-spy,har,TIM 2008-01-02..2017-11-28,,,,"QLIKE 0.3416, ti so HAR 1.000"
+L3a-loghar_r-spy,loghar,TIM 2008-01-02..2017-11-28,,,,"QLIKE 0.3169, ti so HAR 0.928, DM p 0.2098"
+L3a-loghar_g-spy,loghar,TIM 2008-01-02..2017-11-28,,,,"QLIKE 0.2791, ti so HAR 0.817, DM p 0.0092"
+L3a-lev_level-spy,harlev,TIM 2008-01-02..2017-11-28,,,,"QLIKE 0.3248, ti so HAR 0.951, DM p 0.2138"
+L3a-lev_log-spy,harlev,TIM 2008-01-02..2017-11-28,,,,"QLIKE 0.3051, ti so HAR 0.893, DM p 0.0789"
+L3a-lev_log_g-spy,harlev,TIM 2008-01-02..2017-11-28,,,,"QLIKE 0.2806, ti so HAR 0.821, DM p 0.0126"
+L3a-vix_level-spy,harvix,TIM 2008-01-02..2017-11-28,,,,"QLIKE 0.3079, ti so HAR 0.901, DM p 0.0624"
+L3a-vix_log-spy,harvix,TIM 2008-01-02..2017-11-28,,,,"QLIKE 0.2966, ti so HAR 0.868, DM p 0.0598"
+L3a-vix_log_g-spy,harvix,TIM 2008-01-02..2017-11-28,,,,"QLIKE 0.2819, ti so HAR 0.825, DM p 0.0148"
+L3a-vix_log_g_lev-spy,harvix,TIM 2008-01-02..2017-11-28,,,,"QLIKE 0.2834, ti so HAR 0.830, DM p 0.0173"
+L3a-gjr_all-spy,gjr,TIM 2008-01-02..2017-11-28,,,,"QLIKE 0.2971, ti so HAR 0.870, DM p 0.0644"
+L3a-gjr_1000-spy,gjr,TIM 2008-01-02..2017-11-28,,,,"QLIKE 0.3516, ti so HAR 1.029, DM p 0.6667"
+L3a-lgb_r_7-spy,lgb,TIM 2008-01-02..2017-11-28,,,,"QLIKE 0.3657, ti so HAR 1.070, DM p 0.4415"
+L3a-lgb_r_31-spy,lgb,TIM 2008-01-02..2017-11-28,,,,"QLIKE 0.3567, ti so HAR 1.044, DM p 0.6041"
+L3a-lgb_f_7-spy,lgb,TIM 2008-01-02..2017-11-28,,,,"QLIKE 0.3608, ti so HAR 1.056, DM p 0.5538"
+L3a-lgb_f_31-spy,lgb,TIM 2008-01-02..2017-11-28,,,,"QLIKE 0.3486, ti so HAR 1.020, DM p 0.8193"
+L3a-lstm_r-spy,lstm,TIM 2008-01-02..2017-11-28,,,,"QLIKE 0.3747, ti so HAR 1.097, DM p 0.3633"
+L3a-lstm_f-spy,lstm,TIM 2008-01-02..2017-11-28,,,,"QLIKE 0.3533, ti so HAR 1.034, DM p 0.7282"
+L3a-har_web-spy,web,TIM 2008-01-02..2017-11-28,,,,"QLIKE 0.3416, ti so HAR 1.000"
+L3a-har-stock,har,TIM 2009-01-27..2017-11-28,,,,"QLIKE 0.2924, ti so HAR 1.000"
+L3a-loghar_r-stock,loghar,TIM 2009-01-27..2017-11-28,,,,"QLIKE 0.2435, ti so HAR 0.833, DM p 0.0001"
+L3a-loghar_g-stock,loghar,TIM 2009-01-27..2017-11-28,,,,"QLIKE 0.2242, ti so HAR 0.767, DM p 0.0000"
+L3a-lev_level-stock,harlev,TIM 2009-01-27..2017-11-28,,,,"QLIKE 0.3414, ti so HAR 1.167, DM p 0.2544"
+L3a-lev_log-stock,harlev,TIM 2009-01-27..2017-11-28,,,,"QLIKE 0.2408, ti so HAR 0.823, DM p 0.0001"
+L3a-lev_log_g-stock,harlev,TIM 2009-01-27..2017-11-28,,,,"QLIKE 0.2249, ti so HAR 0.769, DM p 0.0000"
+L3a-vix_level-stock,harvix,TIM 2009-01-27..2017-11-28,,,,"QLIKE 0.3221, ti so HAR 1.101, DM p 0.0066"
+L3a-vix_log-stock,harvix,TIM 2009-01-27..2017-11-28,,,,"QLIKE 0.2361, ti so HAR 0.807, DM p 0.0001"
+L3a-vix_log_g-stock,harvix,TIM 2009-01-27..2017-11-28,,,,"QLIKE 0.2239, ti so HAR 0.765, DM p 0.0000"
+L3a-vix_log_g_lev-stock,harvix,TIM 2009-01-27..2017-11-28,,,,"QLIKE 0.2257, ti so HAR 0.772, DM p 0.0000"
+L3a-gjr_all-stock,gjr,TIM 2009-01-27..2017-11-28,,,,"QLIKE 0.2494, ti so HAR 0.853, DM p 0.0000"
+L3a-gjr_1000-stock,gjr,TIM 2009-01-27..2017-11-28,,,,"QLIKE 0.2517, ti so HAR 0.861, DM p 0.0000"
+L3a-lgb_r_7-stock,lgb,TIM 2009-01-27..2017-11-28,,,,"QLIKE 0.2952, ti so HAR 1.009, DM p 0.9281"
+L3a-lgb_r_31-stock,lgb,TIM 2009-01-27..2017-11-28,,,,"QLIKE 0.2875, ti so HAR 0.983, DM p 0.8548"
+L3a-lgb_f_7-stock,lgb,TIM 2009-01-27..2017-11-28,,,,"QLIKE 0.2952, ti so HAR 1.010, DM p 0.9334"
+L3a-lgb_f_31-stock,lgb,TIM 2009-01-27..2017-11-28,,,,"QLIKE 0.2786, ti so HAR 0.953, DM p 0.6123"
+L3a-lstm_r-stock,lstm,TIM 2009-01-27..2017-11-28,,,,"QLIKE 0.2704, ti so HAR 0.925, DM p 0.3090"
+L3a-lstm_f-stock,lstm,TIM 2009-01-27..2017-11-28,,,,"QLIKE 0.2668, ti so HAR 0.912, DM p 0.2923"
+L3a-har_web-stock,web,TIM 2009-01-27..2017-11-28,,,,"QLIKE 0.2925, ti so HAR 1.000, DM p 0.1368"
+L3a-avg-core,avg,TIM 2011-03-31..2017-11-28,,,,"QLIKE 0.2697, ti so HAR 0.823, DM p 0.0048"
+L3a-avg-spy,avg,TIM 2008-01-02..2017-11-28,,,,"QLIKE 0.2920, ti so HAR 0.855, DM p 0.0070"
+L3a-avg-stock,avg,TIM 2009-01-27..2017-11-28,,,,"QLIKE 0.2346, ti so HAR 0.802, DM p 0.0000"
+L3a-har-spy,har,TIM 2005-01-03..2017-11-28,,,,"QLIKE 0.3247, ti so HAR 1.000"
+L3a-loghar_r-spy,loghar,TIM 2005-01-03..2017-11-28,,,,"QLIKE 0.2916, ti so HAR 0.898, DM p 0.0647"
+L3a-loghar_g-spy,loghar,TIM 2005-01-03..2017-11-28,,,,"QLIKE 0.2619, ti so HAR 0.806, DM p 0.0022"
+L3a-lev_level-spy,harlev,TIM 2005-01-03..2017-11-28,,,,"QLIKE 0.3112, ti so HAR 0.958, DM p 0.1989"
+L3a-lev_log-spy,harlev,TIM 2005-01-03..2017-11-28,,,,"QLIKE 0.2825, ti so HAR 0.870, DM p 0.0308"
+L3a-lev_log_g-spy,harlev,TIM 2005-01-03..2017-11-28,,,,"QLIKE 0.2635, ti so HAR 0.811, DM p 0.0046"
+L3a-vix_level-spy,harvix,TIM 2005-01-03..2017-11-28,,,,"QLIKE 0.2760, ti so HAR 0.850, DM p 0.0039"
+L3a-vix_log-spy,harvix,TIM 2005-01-03..2017-11-28,,,,"QLIKE 0.2706, ti so HAR 0.833, DM p 0.0157"
+L3a-vix_log_g-spy,harvix,TIM 2005-01-03..2017-11-28,,,,"QLIKE 0.2595, ti so HAR 0.799, DM p 0.0035"
+L3a-vix_log_g_lev-spy,harvix,TIM 2005-01-03..2017-11-28,,,,"QLIKE 0.2621, ti so HAR 0.807, DM p 0.0060"
+L3a-gjr_all-spy,gjr,TIM 2005-01-03..2017-11-28,,,,"QLIKE 0.2753, ti so HAR 0.848, DM p 0.0148"
+L3a-gjr_1000-spy,gjr,TIM 2005-01-03..2017-11-28,,,,"QLIKE 0.3194, ti so HAR 0.984, DM p 0.8104"
+L3a-har_web-spy,web,TIM 2005-01-03..2017-11-28,,,,"QLIKE 0.3247, ti so HAR 1.000"
+L3a-har-core,har,KIEM 2018-2024 2018-01-02..2024-11-20,,,,"QLIKE 0.4459, ti so HAR 1.000"
+L3a-har_web-core,web,KIEM 2018-2024 2018-01-02..2024-11-20,,,,"QLIKE 0.4460, ti so HAR 1.000, DM p 0.3061"
+L3a-loghar_g-core,loghar,KIEM 2018-2024 2018-01-02..2024-11-20,,,,"QLIKE 0.5625, ti so HAR 1.262, DM p 0.2155"
+L3a-lev_log_g-core,harlev,KIEM 2018-2024 2018-01-02..2024-11-20,,,,"QLIKE 0.5791, ti so HAR 1.299, DM p 0.2223"
+L3a-vix_log_g-core,harvix,KIEM 2018-2024 2018-01-02..2024-11-20,,,,"QLIKE 0.5362, ti so HAR 1.203, DM p 0.2443"
+L3a-gjr_all-core,gjr,KIEM 2018-2024 2018-01-02..2024-11-20,,,,"QLIKE 0.4482, ti so HAR 1.005, DM p 0.9248"
+L3a-lgb_f_31-core,lgb,KIEM 2018-2024 2018-01-02..2024-11-20,,,,"QLIKE 0.5755, ti so HAR 1.291, DM p 0.1074"
+L3a-lstm_f-core,lstm,KIEM 2018-2024 2018-01-02..2024-11-20,,,,"QLIKE 0.5253, ti so HAR 1.178, DM p 0.2782"
+L3a-avg-core,avg,KIEM 2018-2024 2018-01-02..2024-11-20,,,,"QLIKE 0.4910, ti so HAR 1.101, DM p 0.3703"
+L3a-har-spy,har,KIEM 2018-2024 2018-01-02..2024-11-20,,,,"QLIKE 0.4341, ti so HAR 1.000"
+L3a-har_web-spy,web,KIEM 2018-2024 2018-01-02..2024-11-20,,,,"QLIKE 0.4341, ti so HAR 1.000"
+L3a-loghar_g-spy,loghar,KIEM 2018-2024 2018-01-02..2024-11-20,,,,"QLIKE 0.6132, ti so HAR 1.413, DM p 0.2218"
+L3a-lev_log_g-spy,harlev,KIEM 2018-2024 2018-01-02..2024-11-20,,,,"QLIKE 0.6420, ti so HAR 1.479, DM p 0.2275"
+L3a-vix_log_g-spy,harvix,KIEM 2018-2024 2018-01-02..2024-11-20,,,,"QLIKE 0.5608, ti so HAR 1.292, DM p 0.2676"
+L3a-gjr_all-spy,gjr,KIEM 2018-2024 2018-01-02..2024-11-20,,,,"QLIKE 0.4737, ti so HAR 1.091, DM p 0.2607"
+L3a-lgb_f_31-spy,lgb,KIEM 2018-2024 2018-01-02..2024-11-20,,,,"QLIKE 0.6348, ti so HAR 1.462, DM p 0.1273"
+L3a-lstm_f-spy,lstm,KIEM 2018-2024 2018-01-02..2024-11-20,,,,"QLIKE 0.5427, ti so HAR 1.250, DM p 0.2383"
+L3a-avg-spy,avg,KIEM 2018-2024 2018-01-02..2024-11-20,,,,"QLIKE 0.5065, ti so HAR 1.167, DM p 0.3351"
+L3a-har-stock,har,KIEM 2018-2024 2018-01-02..2024-11-20,,,,"QLIKE 0.3529, ti so HAR 1.000"
+L3a-har_web-stock,web,KIEM 2018-2024 2018-01-02..2024-11-20,,,,"QLIKE 0.3529, ti so HAR 1.000, DM p 0.4480"
+L3a-loghar_g-stock,loghar,KIEM 2018-2024 2018-01-02..2024-11-20,,,,"QLIKE 0.3551, ti so HAR 1.006, DM p 0.9551"
+L3a-lev_log_g-stock,harlev,KIEM 2018-2024 2018-01-02..2024-11-20,,,,"QLIKE 0.3552, ti so HAR 1.006, DM p 0.9513"
+L3a-vix_log_g-stock,harvix,KIEM 2018-2024 2018-01-02..2024-11-20,,,,"QLIKE 0.3499, ti so HAR 0.991, DM p 0.9181"
+L3a-gjr_all-stock,gjr,KIEM 2018-2024 2018-01-02..2024-11-20,,,,"QLIKE 0.3504, ti so HAR 0.993, DM p 0.7471"
+L3a-lgb_f_31-stock,lgb,KIEM 2018-2024 2018-01-02..2024-11-20,,,,"QLIKE 0.3578, ti so HAR 1.014, DM p 0.8516"
+L3a-lstm_f-stock,lstm,KIEM 2018-2024 2018-01-02..2024-11-20,,,,"QLIKE 0.3322, ti so HAR 0.941, DM p 0.1747"
+L3a-avg-stock,avg,KIEM 2018-2024 2018-01-02..2024-11-20,,,,"QLIKE 0.3241, ti so HAR 0.918, DM p 0.0425"
+L3b-block_10y-21,lai gia dinh 10%,french_1931-2004 TIM,,,,"CRPS 0.02776, bao phu 80%: 0.784, khong dat"
+L3b-block_10y-21,lai gia dinh 6%,french_1931-2004 TIM,,,,"CRPS 0.02788, bao phu 80%: 0.775, khong dat"
+L3b-block_10y-21,lai gia dinh 8%,french_1931-2004 TIM,,,,"CRPS 0.02780, bao phu 80%: 0.784, khong dat"
+L3b-block_10y-21,lai gia dinh lich_su,french_1931-2004 TIM,,,,"CRPS 0.02777, bao phu 80%: 0.781, khong dat"
+L3b-block_10y-63,lai gia dinh 10%,french_1931-2004 TIM,,,,"CRPS 0.05095, bao phu 80%: 0.787, khong dat"
+L3b-block_10y-63,lai gia dinh 6%,french_1931-2004 TIM,,,,"CRPS 0.05169, bao phu 80%: 0.777, khong dat"
+L3b-block_10y-63,lai gia dinh 8%,french_1931-2004 TIM,,,,"CRPS 0.05123, bao phu 80%: 0.787, khong dat"
+L3b-block_10y-63,lai gia dinh lich_su,french_1931-2004 TIM,,,,"CRPS 0.05116, bao phu 80%: 0.787, dat"
+L3b-block_10y-252,lai gia dinh 10%,french_1931-2004 TIM,,,,"CRPS 0.11314, bao phu 80%: 0.805, dat"
+L3b-block_10y-252,lai gia dinh 6%,french_1931-2004 TIM,,,,"CRPS 0.11965, bao phu 80%: 0.753, khong dat"
+L3b-block_10y-252,lai gia dinh 8%,french_1931-2004 TIM,,,,"CRPS 0.11574, bao phu 80%: 0.792, dat"
+L3b-block_10y-252,lai gia dinh lich_su,french_1931-2004 TIM,,,,"CRPS 0.11666, bao phu 80%: 0.779, dat"
+L3b-block_all-21,lai gia dinh 10%,french_1931-2004 TIM,,,,"CRPS 0.02790, bao phu 80%: 0.837, khong dat"
+L3b-block_all-21,lai gia dinh 6%,french_1931-2004 TIM,,,,"CRPS 0.02796, bao phu 80%: 0.826, khong dat"
+L3b-block_all-21,lai gia dinh 8%,french_1931-2004 TIM,,,,"CRPS 0.02791, bao phu 80%: 0.833, khong dat"
+L3b-block_all-21,lai gia dinh lich_su,french_1931-2004 TIM,,,,"CRPS 0.02790, bao phu 80%: 0.833, khong dat"
+L3b-block_all-63,lai gia dinh 10%,french_1931-2004 TIM,,,,"CRPS 0.05161, bao phu 80%: 0.858, khong dat"
+L3b-block_all-63,lai gia dinh 6%,french_1931-2004 TIM,,,,"CRPS 0.05221, bao phu 80%: 0.865, khong dat"
+L3b-block_all-63,lai gia dinh 8%,french_1931-2004 TIM,,,,"CRPS 0.05183, bao phu 80%: 0.858, khong dat"
+L3b-block_all-63,lai gia dinh lich_su,french_1931-2004 TIM,,,,"CRPS 0.05179, bao phu 80%: 0.858, khong dat"
+L3b-block_all-252,lai gia dinh 10%,french_1931-2004 TIM,,,,"CRPS 0.11494, bao phu 80%: 0.909, khong dat"
+L3b-block_all-252,lai gia dinh 6%,french_1931-2004 TIM,,,,"CRPS 0.12073, bao phu 80%: 0.883, khong dat"
+L3b-block_all-252,lai gia dinh 8%,french_1931-2004 TIM,,,,"CRPS 0.11727, bao phu 80%: 0.909, khong dat"
+L3b-block_all-252,lai gia dinh lich_su,french_1931-2004 TIM,,,,"CRPS 0.11818, bao phu 80%: 0.909, khong dat"
+L3b-fhs_direct-21,lai gia dinh 10%,french_1931-2004 TIM,,,,"CRPS 0.02722, bao phu 80%: 0.819, dat"
+L3b-fhs_direct-21,lai gia dinh 6%,french_1931-2004 TIM,,,,"CRPS 0.02729, bao phu 80%: 0.813, khong dat"
+L3b-fhs_direct-21,lai gia dinh 8%,french_1931-2004 TIM,,,,"CRPS 0.02724, bao phu 80%: 0.820, dat"
+L3b-fhs_direct-21,lai gia dinh lich_su,french_1931-2004 TIM,,,,"CRPS 0.02722, bao phu 80%: 0.816, dat"
+L3b-fhs_direct-63,lai gia dinh 10%,french_1931-2004 TIM,,,,"CRPS 0.05052, bao phu 80%: 0.826, dat"
+L3b-fhs_direct-63,lai gia dinh 6%,french_1931-2004 TIM,,,,"CRPS 0.05095, bao phu 80%: 0.823, khong dat"
+L3b-fhs_direct-63,lai gia dinh 8%,french_1931-2004 TIM,,,,"CRPS 0.05065, bao phu 80%: 0.829, khong dat"
+L3b-fhs_direct-63,lai gia dinh lich_su,french_1931-2004 TIM,,,,"CRPS 0.05072, bao phu 80%: 0.829, dat"
+L3b-fhs_direct-252,lai gia dinh 10%,french_1931-2004 TIM,,,,"CRPS 0.11668, bao phu 80%: 0.909, khong dat"
+L3b-fhs_direct-252,lai gia dinh 6%,french_1931-2004 TIM,,,,"CRPS 0.12122, bao phu 80%: 0.883, khong dat"
+L3b-fhs_direct-252,lai gia dinh 8%,french_1931-2004 TIM,,,,"CRPS 0.11836, bao phu 80%: 0.896, khong dat"
+L3b-fhs_direct-252,lai gia dinh lich_su,french_1931-2004 TIM,,,,"CRPS 0.11890, bao phu 80%: 0.909, khong dat"
+L3b-fhs_gjr-21,lai gia dinh 10%,french_1931-2004 TIM,,,,"CRPS 0.02726, bao phu 80%: 0.731, khong dat"
+L3b-fhs_gjr-21,lai gia dinh 6%,french_1931-2004 TIM,,,,"CRPS 0.02742, bao phu 80%: 0.728, khong dat"
+L3b-fhs_gjr-21,lai gia dinh 8%,french_1931-2004 TIM,,,,"CRPS 0.02732, bao phu 80%: 0.733, khong dat"
+L3b-fhs_gjr-21,lai gia dinh lich_su,french_1931-2004 TIM,,,,"CRPS 0.02728, bao phu 80%: 0.732, khong dat"
+L3b-fhs_gjr-63,lai gia dinh 10%,french_1931-2004 TIM,,,,"CRPS 0.05075, bao phu 80%: 0.723, khong dat"
+L3b-fhs_gjr-63,lai gia dinh 6%,french_1931-2004 TIM,,,,"CRPS 0.05134, bao phu 80%: 0.681, khong dat"
+L3b-fhs_gjr-63,lai gia dinh 8%,french_1931-2004 TIM,,,,"CRPS 0.05095, bao phu 80%: 0.700, khong dat"
+L3b-fhs_gjr-63,lai gia dinh lich_su,french_1931-2004 TIM,,,,"CRPS 0.05088, bao phu 80%: 0.703, khong dat"
+L3b-fhs_gjr-252,lai gia dinh 10%,french_1931-2004 TIM,,,,"CRPS 0.12603, bao phu 80%: 0.753, khong dat"
+L3b-fhs_gjr-252,lai gia dinh 6%,french_1931-2004 TIM,,,,"CRPS 0.13184, bao phu 80%: 0.688, khong dat"
+L3b-fhs_gjr-252,lai gia dinh 8%,french_1931-2004 TIM,,,,"CRPS 0.12824, bao phu 80%: 0.714, khong dat"
+L3b-fhs_gjr-252,lai gia dinh lich_su,french_1931-2004 TIM,,,,"CRPS 0.12912, bao phu 80%: 0.740, dat"
+L3b-normal_gjr-21,lai gia dinh 10%,french_1931-2004 TIM,,,,"CRPS 0.02726, bao phu 80%: 0.782, khong dat"
+L3b-normal_gjr-21,lai gia dinh 6%,french_1931-2004 TIM,,,,"CRPS 0.02748, bao phu 80%: 0.774, khong dat"
+L3b-normal_gjr-21,lai gia dinh 8%,french_1931-2004 TIM,,,,"CRPS 0.02735, bao phu 80%: 0.778, khong dat"
+L3b-normal_gjr-21,lai gia dinh lich_su,french_1931-2004 TIM,,,,"CRPS 0.02730, bao phu 80%: 0.784, khong dat"
+L3b-normal_gjr-63,lai gia dinh 10%,french_1931-2004 TIM,,,,"CRPS 0.05070, bao phu 80%: 0.794, khong dat"
+L3b-normal_gjr-63,lai gia dinh 6%,french_1931-2004 TIM,,,,"CRPS 0.05156, bao phu 80%: 0.758, khong dat"
+L3b-normal_gjr-63,lai gia dinh 8%,french_1931-2004 TIM,,,,"CRPS 0.05104, bao phu 80%: 0.771, khong dat"
+L3b-normal_gjr-63,lai gia dinh lich_su,french_1931-2004 TIM,,,,"CRPS 0.05093, bao phu 80%: 0.790, dat"
+L3b-normal_gjr-252,lai gia dinh 10%,french_1931-2004 TIM,,,,"CRPS 0.11438, bao phu 80%: 0.805, dat"
+L3b-normal_gjr-252,lai gia dinh 6%,french_1931-2004 TIM,,,,"CRPS 0.12098, bao phu 80%: 0.753, khong dat"
+L3b-normal_gjr-252,lai gia dinh 8%,french_1931-2004 TIM,,,,"CRPS 0.11704, bao phu 80%: 0.792, dat"
+L3b-normal_gjr-252,lai gia dinh lich_su,french_1931-2004 TIM,,,,"CRPS 0.11779, bao phu 80%: 0.779, dat"
+L3b-normal_har-21,lai gia dinh 10%,french_1931-2004 TIM,,,,"CRPS 0.02727, bao phu 80%: 0.788, khong dat"
+L3b-normal_har-21,lai gia dinh 6%,french_1931-2004 TIM,,,,"CRPS 0.02748, bao phu 80%: 0.774, khong dat"
+L3b-normal_har-21,lai gia dinh 8%,french_1931-2004 TIM,,,,"CRPS 0.02736, bao phu 80%: 0.782, khong dat"
+L3b-normal_har-21,lai gia dinh lich_su,french_1931-2004 TIM,,,,"CRPS 0.02731, bao phu 80%: 0.785, khong dat"
+L3b-normal_har-63,lai gia dinh 10%,french_1931-2004 TIM,,,,"CRPS 0.05037, bao phu 80%: 0.768, dat"
+L3b-normal_har-63,lai gia dinh 6%,french_1931-2004 TIM,,,,"CRPS 0.05125, bao phu 80%: 0.755, khong dat"
+L3b-normal_har-63,lai gia dinh 8%,french_1931-2004 TIM,,,,"CRPS 0.05071, bao phu 80%: 0.768, khong dat"
+L3b-normal_har-63,lai gia dinh lich_su,french_1931-2004 TIM,,,,"CRPS 0.05065, bao phu 80%: 0.771, dat"
+L3b-normal_har-252,lai gia dinh 10%,french_1931-2004 TIM,,,,"CRPS 0.11317, bao phu 80%: 0.805, dat"
+L3b-normal_har-252,lai gia dinh 6%,french_1931-2004 TIM,,,,"CRPS 0.11989, bao phu 80%: 0.805, khong dat"
+L3b-normal_har-252,lai gia dinh 8%,french_1931-2004 TIM,,,,"CRPS 0.11586, bao phu 80%: 0.805, dat"
+L3b-normal_har-252,lai gia dinh lich_su,french_1931-2004 TIM,,,,"CRPS 0.11669, bao phu 80%: 0.831, dat"
+L3b-block_10y-21,lai gia dinh 10%,french_1931,,,,"CRPS 0.02730, bao phu 80%: 0.780, khong dat"
+L3b-block_10y-21,lai gia dinh 6%,french_1931,,,,"CRPS 0.02742, bao phu 80%: 0.770, khong dat"
+L3b-block_10y-21,lai gia dinh 8%,french_1931,,,,"CRPS 0.02734, bao phu 80%: 0.778, khong dat"
+L3b-block_10y-21,lai gia dinh lich_su,french_1931,,,,"CRPS 0.02730, bao phu 80%: 0.778, khong dat"
+L3b-block_10y-63,lai gia dinh 10%,french_1931,,,,"CRPS 0.04919, bao phu 80%: 0.799, khong dat"
+L3b-block_10y-63,lai gia dinh 6%,french_1931,,,,"CRPS 0.04993, bao phu 80%: 0.787, khong dat"
+L3b-block_10y-63,lai gia dinh 8%,french_1931,,,,"CRPS 0.04947, bao phu 80%: 0.799, khong dat"
+L3b-block_10y-63,lai gia dinh lich_su,french_1931,,,,"CRPS 0.04934, bao phu 80%: 0.797, khong dat"
+L3b-block_10y-252,lai gia dinh 10%,french_1931,,,,"CRPS 0.10940, bao phu 80%: 0.804, dat"
+L3b-block_10y-252,lai gia dinh 6%,french_1931,,,,"CRPS 0.11593, bao phu 80%: 0.763, khong dat"
+L3b-block_10y-252,lai gia dinh 8%,french_1931,,,,"CRPS 0.11200, bao phu 80%: 0.804, dat"
+L3b-block_10y-252,lai gia dinh lich_su,french_1931,,,,"CRPS 0.11214, bao phu 80%: 0.784, dat"
+L3b-fhs_direct-21,lai gia dinh 10%,french_1931,,,,"CRPS 0.02668, bao phu 80%: 0.834, khong dat"
+L3b-fhs_direct-21,lai gia dinh 6%,french_1931,,,,"CRPS 0.02676, bao phu 80%: 0.826, khong dat"
+L3b-fhs_direct-21,lai gia dinh 8%,french_1931,,,,"CRPS 0.02670, bao phu 80%: 0.836, khong dat"
+L3b-fhs_direct-21,lai gia dinh lich_su,french_1931,,,,"CRPS 0.02669, bao phu 80%: 0.831, khong dat"
+L3b-fhs_direct-63,lai gia dinh 10%,french_1931,,,,"CRPS 0.04868, bao phu 80%: 0.846, dat"
+L3b-fhs_direct-63,lai gia dinh 6%,french_1931,,,,"CRPS 0.04914, bao phu 80%: 0.841, khong dat"
+L3b-fhs_direct-63,lai gia dinh 8%,french_1931,,,,"CRPS 0.04882, bao phu 80%: 0.848, dat"
+L3b-fhs_direct-63,lai gia dinh lich_su,french_1931,,,,"CRPS 0.04884, bao phu 80%: 0.848, dat"
+L3b-fhs_direct-252,lai gia dinh 10%,french_1931,,,,"CRPS 0.11206, bao phu 80%: 0.907, khong dat"
+L3b-fhs_direct-252,lai gia dinh 6%,french_1931,,,,"CRPS 0.11668, bao phu 80%: 0.876, khong dat"
+L3b-fhs_direct-252,lai gia dinh 8%,french_1931,,,,"CRPS 0.11375, bao phu 80%: 0.907, khong dat"
+L3b-fhs_direct-252,lai gia dinh lich_su,french_1931,,,,"CRPS 0.11382, bao phu 80%: 0.897, khong dat"
+L3b-normal_har-21,lai gia dinh 10%,french_1931,,,,"CRPS 0.02675, bao phu 80%: 0.800, khong dat"
+L3b-normal_har-21,lai gia dinh 6%,french_1931,,,,"CRPS 0.02697, bao phu 80%: 0.790, khong dat"
+L3b-normal_har-21,lai gia dinh 8%,french_1931,,,,"CRPS 0.02684, bao phu 80%: 0.796, khong dat"
+L3b-normal_har-21,lai gia dinh lich_su,french_1931,,,,"CRPS 0.02678, bao phu 80%: 0.797, khong dat"
+L3b-normal_har-63,lai gia dinh 10%,french_1931,,,,"CRPS 0.04860, bao phu 80%: 0.799, dat"
+L3b-normal_har-63,lai gia dinh 6%,french_1931,,,,"CRPS 0.04952, bao phu 80%: 0.787, khong dat"
+L3b-normal_har-63,lai gia dinh 8%,french_1931,,,,"CRPS 0.04897, bao phu 80%: 0.799, khong dat"
+L3b-normal_har-63,lai gia dinh lich_su,french_1931,,,,"CRPS 0.04881, bao phu 80%: 0.799, khong dat"
+L3b-normal_har-252,lai gia dinh 10%,french_1931,,,,"CRPS 0.10919, bao phu 80%: 0.814, dat"
+L3b-normal_har-252,lai gia dinh 6%,french_1931,,,,"CRPS 0.11595, bao phu 80%: 0.794, khong dat"
+L3b-normal_har-252,lai gia dinh 8%,french_1931,,,,"CRPS 0.11188, bao phu 80%: 0.814, khong dat"
+L3b-normal_har-252,lai gia dinh lich_su,french_1931,,,,"CRPS 0.11191, bao phu 80%: 0.835, dat"
+L3b-block_10y-21,lai gia dinh 10%,french_2005,,,,"CRPS 0.02548, bao phu 80%: 0.765, khong dat"
+L3b-block_10y-21,lai gia dinh 6%,french_2005,,,,"CRPS 0.02560, bao phu 80%: 0.748, khong dat"
+L3b-block_10y-21,lai gia dinh 8%,french_2005,,,,"CRPS 0.02552, bao phu 80%: 0.752, khong dat"
+L3b-block_10y-21,lai gia dinh lich_su,french_2005,,,,"CRPS 0.02548, bao phu 80%: 0.769, khong dat"
+L3b-block_10y-63,lai gia dinh 10%,french_2005,,,,"CRPS 0.04255, bao phu 80%: 0.848, dat"
+L3b-block_10y-63,lai gia dinh 6%,french_2005,,,,"CRPS 0.04333, bao phu 80%: 0.835, dat"
+L3b-block_10y-63,lai gia dinh 8%,french_2005,,,,"CRPS 0.04285, bao phu 80%: 0.823, dat"
+L3b-block_10y-63,lai gia dinh lich_su,french_2005,,,,"CRPS 0.04251, bao phu 80%: 0.848, dat"
+L3b-block_10y-252,lai gia dinh 10%,french_2005,,,,"CRPS 0.09759, bao phu 80%: 0.895, dat"
+L3b-block_10y-252,lai gia dinh 6%,french_2005,,,,"CRPS 0.10433, bao phu 80%: 0.842, dat"
+L3b-block_10y-252,lai gia dinh 8%,french_2005,,,,"CRPS 0.10024, bao phu 80%: 0.895, dat"
+L3b-block_10y-252,lai gia dinh lich_su,french_2005,,,,"CRPS 0.09725, bao phu 80%: 0.895, dat"
+L3b-fhs_direct-21,lai gia dinh 10%,french_2005,,,,"CRPS 0.02457, bao phu 80%: 0.891, khong dat"
+L3b-fhs_direct-21,lai gia dinh 6%,french_2005,,,,"CRPS 0.02469, bao phu 80%: 0.878, khong dat"
+L3b-fhs_direct-21,lai gia dinh 8%,french_2005,,,,"CRPS 0.02461, bao phu 80%: 0.895, khong dat"
+L3b-fhs_direct-21,lai gia dinh lich_su,french_2005,,,,"CRPS 0.02457, bao phu 80%: 0.891, khong dat"
+L3b-fhs_direct-63,lai gia dinh 10%,french_2005,,,,"CRPS 0.04178, bao phu 80%: 0.937, khong dat"
+L3b-fhs_direct-63,lai gia dinh 6%,french_2005,,,,"CRPS 0.04236, bao phu 80%: 0.924, khong dat"
+L3b-fhs_direct-63,lai gia dinh 8%,french_2005,,,,"CRPS 0.04198, bao phu 80%: 0.937, khong dat"
+L3b-fhs_direct-63,lai gia dinh lich_su,french_2005,,,,"CRPS 0.04179, bao phu 80%: 0.924, khong dat"
+L3b-fhs_direct-252,lai gia dinh 10%,french_2005,,,,"CRPS 0.09671, bao phu 80%: 0.947, dat"
+L3b-fhs_direct-252,lai gia dinh 6%,french_2005,,,,"CRPS 0.10193, bao phu 80%: 0.947, dat"
+L3b-fhs_direct-252,lai gia dinh 8%,french_2005,,,,"CRPS 0.09860, bao phu 80%: 0.947, dat"
+L3b-fhs_direct-252,lai gia dinh lich_su,french_2005,,,,"CRPS 0.09665, bao phu 80%: 0.947, dat"
+L3b-normal_har-21,lai gia dinh 10%,french_2005,,,,"CRPS 0.02472, bao phu 80%: 0.849, khong dat"
+L3b-normal_har-21,lai gia dinh 6%,french_2005,,,,"CRPS 0.02498, bao phu 80%: 0.853, khong dat"
+L3b-normal_har-21,lai gia dinh 8%,french_2005,,,,"CRPS 0.02483, bao phu 80%: 0.857, khong dat"
+L3b-normal_har-21,lai gia dinh lich_su,french_2005,,,,"CRPS 0.02469, bao phu 80%: 0.849, dat"
+L3b-normal_har-63,lai gia dinh 10%,french_2005,,,,"CRPS 0.04200, bao phu 80%: 0.899, dat"
+L3b-normal_har-63,lai gia dinh 6%,french_2005,,,,"CRPS 0.04307, bao phu 80%: 0.899, dat"
+L3b-normal_har-63,lai gia dinh 8%,french_2005,,,,"CRPS 0.04244, bao phu 80%: 0.899, dat"
+L3b-normal_har-63,lai gia dinh lich_su,french_2005,,,,"CRPS 0.04190, bao phu 80%: 0.911, dat"
+L3b-normal_har-252,lai gia dinh 10%,french_2005,,,,"CRPS 0.09676, bao phu 80%: 0.947, dat"
+L3b-normal_har-252,lai gia dinh 6%,french_2005,,,,"CRPS 0.10382, bao phu 80%: 0.895, dat"
+L3b-normal_har-252,lai gia dinh 8%,french_2005,,,,"CRPS 0.09956, bao phu 80%: 0.947, dat"
+L3b-normal_har-252,lai gia dinh lich_su,french_2005,,,,"CRPS 0.09634, bao phu 80%: 0.947, dat"
+L3b-block_10y-21,lai gia dinh 10%,loi50,,,,"CRPS 0.02296, bao phu 80%: 0.805, dat"
+L3b-block_10y-21,lai gia dinh 6%,loi50,,,,"CRPS 0.02325, bao phu 80%: 0.768, khong dat"
+L3b-block_10y-21,lai gia dinh 8%,loi50,,,,"CRPS 0.02309, bao phu 80%: 0.787, dat"
+L3b-block_10y-21,lai gia dinh lich_su,loi50,,,,"CRPS 0.02292, bao phu 80%: 0.805, dat"
+L3b-block_10y-63,lai gia dinh 10%,loi50,,,,"CRPS 0.03785, bao phu 80%: 0.833, dat"
+L3b-block_10y-63,lai gia dinh 6%,loi50,,,,"CRPS 0.03928, bao phu 80%: 0.778, dat"
+L3b-block_10y-63,lai gia dinh 8%,loi50,,,,"CRPS 0.03846, bao phu 80%: 0.796, dat"
+L3b-block_10y-63,lai gia dinh lich_su,loi50,,,,"CRPS 0.03765, bao phu 80%: 0.852, dat"
+L3b-block_10y-252,lai gia dinh 10%,loi50,,,,"CRPS 0.08812, bao phu 80%: 0.846, dat"
+L3b-block_10y-252,lai gia dinh 6%,loi50,,,,"CRPS 0.10125, bao phu 80%: 0.846, dat"
+L3b-block_10y-252,lai gia dinh 8%,loi50,,,,"CRPS 0.09393, bao phu 80%: 0.846, dat"
+L3b-block_10y-252,lai gia dinh lich_su,loi50,,,,"CRPS 0.08616, bao phu 80%: 0.846, dat"
+L3b-fhs_direct-21,lai gia dinh 10%,loi50,,,,"CRPS 0.02236, bao phu 80%: 0.787, dat"
+L3b-fhs_direct-21,lai gia dinh 6%,loi50,,,,"CRPS 0.02263, bao phu 80%: 0.774, khong dat"
+L3b-fhs_direct-21,lai gia dinh 8%,loi50,,,,"CRPS 0.02247, bao phu 80%: 0.774, dat"
+L3b-fhs_direct-21,lai gia dinh lich_su,loi50,,,,"CRPS 0.02232, bao phu 80%: 0.787, dat"
+L3b-fhs_direct-63,lai gia dinh 10%,loi50,,,,"CRPS 0.03605, bao phu 80%: 0.759, dat"
+L3b-fhs_direct-63,lai gia dinh 6%,loi50,,,,"CRPS 0.03741, bao phu 80%: 0.741, dat"
+L3b-fhs_direct-63,lai gia dinh 8%,loi50,,,,"CRPS 0.03661, bao phu 80%: 0.741, dat"
+L3b-fhs_direct-63,lai gia dinh lich_su,loi50,,,,"CRPS 0.03587, bao phu 80%: 0.759, dat"
+L3b-fhs_direct-252,lai gia dinh 10%,loi50,,,,"CRPS 0.08094, bao phu 80%: 0.769, dat"
+L3b-fhs_direct-252,lai gia dinh 6%,loi50,,,,"CRPS 0.09407, bao phu 80%: 0.846, dat"
+L3b-fhs_direct-252,lai gia dinh 8%,loi50,,,,"CRPS 0.08649, bao phu 80%: 0.769, dat"
+L3b-fhs_direct-252,lai gia dinh lich_su,loi50,,,,"CRPS 0.07927, bao phu 80%: 0.769, dat"
+L3b-normal_har-21,lai gia dinh 10%,loi50,,,,"CRPS 0.02316, bao phu 80%: 0.896, khong dat"
+L3b-normal_har-21,lai gia dinh 6%,loi50,,,,"CRPS 0.02351, bao phu 80%: 0.896, khong dat"
+L3b-normal_har-21,lai gia dinh 8%,loi50,,,,"CRPS 0.02332, bao phu 80%: 0.902, khong dat"
+L3b-normal_har-21,lai gia dinh lich_su,loi50,,,,"CRPS 0.02310, bao phu 80%: 0.902, khong dat"
+L3b-normal_har-63,lai gia dinh 10%,loi50,,,,"CRPS 0.03846, bao phu 80%: 0.889, dat"
+L3b-normal_har-63,lai gia dinh 6%,loi50,,,,"CRPS 0.03994, bao phu 80%: 0.889, khong dat"
+L3b-normal_har-63,lai gia dinh 8%,loi50,,,,"CRPS 0.03911, bao phu 80%: 0.889, dat"
+L3b-normal_har-63,lai gia dinh lich_su,loi50,,,,"CRPS 0.03823, bao phu 80%: 0.889, dat"
+L3b-normal_har-252,lai gia dinh 10%,loi50,,,,"CRPS 0.09141, bao phu 80%: 1.000, dat"
+L3b-normal_har-252,lai gia dinh 6%,loi50,,,,"CRPS 0.10320, bao phu 80%: 0.846, khong dat"
+L3b-normal_har-252,lai gia dinh 8%,loi50,,,,"CRPS 0.09663, bao phu 80%: 0.923, dat"
+L3b-normal_har-252,lai gia dinh lich_su,loi50,,,,"CRPS 0.08966, bao phu 80%: 1.000, dat"
+L3c-french-har-15%-chinh,muc tieu 15%,1930-1962,0.51012,0.07136,0.64711,giu nguyen: Sharpe 0.440
+L3c-french-har-15%-chinh,muc tieu 15%,1963-1989,0.35912,0.10670,0.43583,giu nguyen: Sharpe 0.358
+L3c-french-har-15%-chinh,muc tieu 15%,1990-2004,0.47715,0.10166,0.43445,giu nguyen: Sharpe 0.472
+L3c-french-har-15%-chinh,muc tieu 15%,2005-2017,0.62157,0.09273,0.35715,giu nguyen: Sharpe 0.486
+L3c-french-har-15%-chinh,muc tieu 15%,2018-2024,0.64367,0.11842,0.24472,giu nguyen: Sharpe 0.629
+L3c-french-har-15%-chinh,muc tieu 15%,cả kỳ,0.49108,0.09242,0.64711,giu nguyen: Sharpe 0.445
+L3c-french-har-15%-phi20,muc tieu 15%,cả kỳ,0.48609,0.09169,0.64816,giu nguyen: Sharpe 0.445
+L3c-french-har-15%-tre5,muc tieu 15%,cả kỳ,0.47880,0.09111,0.65422,giu nguyen: Sharpe 0.445
+L3c-french-har-15%-moi_ngay,muc tieu 15%,cả kỳ,0.47026,0.08725,0.66915,giu nguyen: Sharpe 0.445
+L3c-french-har-20%-chinh,muc tieu 20%,1930-1962,0.46712,0.07684,0.74220,giu nguyen: Sharpe 0.440
+L3c-french-har-20%-chinh,muc tieu 20%,1963-1989,0.37421,0.11046,0.47407,giu nguyen: Sharpe 0.358
+L3c-french-har-20%-chinh,muc tieu 20%,1990-2004,0.46505,0.10529,0.48394,giu nguyen: Sharpe 0.472
+L3c-french-har-20%-chinh,muc tieu 20%,2005-2017,0.61538,0.10054,0.41635,giu nguyen: Sharpe 0.486
+L3c-french-har-20%-chinh,muc tieu 20%,2018-2024,0.59760,0.12353,0.29724,giu nguyen: Sharpe 0.629
+L3c-french-har-20%-chinh,muc tieu 20%,cả kỳ,0.47473,0.09742,0.74220,giu nguyen: Sharpe 0.445
+L3c-french-har-20%-phi20,muc tieu 20%,cả kỳ,0.47266,0.09707,0.74302,giu nguyen: Sharpe 0.445
+L3c-french-har-20%-tre5,muc tieu 20%,cả kỳ,0.46332,0.09600,0.74855,giu nguyen: Sharpe 0.445
+L3c-french-har-20%-moi_ngay,muc tieu 20%,cả kỳ,0.46057,0.09351,0.76547,giu nguyen: Sharpe 0.445
+L3c-french-loghar_r-15%-chinh,muc tieu 15%,1930-1962,0.52151,0.07500,0.62246,giu nguyen: Sharpe 0.442
+L3c-french-loghar_r-15%-chinh,muc tieu 15%,1963-1989,0.34642,0.10472,0.42850,giu nguyen: Sharpe 0.358
+L3c-french-loghar_r-15%-chinh,muc tieu 15%,1990-2004,0.48129,0.10020,0.41429,giu nguyen: Sharpe 0.472
+L3c-french-loghar_r-15%-chinh,muc tieu 15%,2005-2017,0.61631,0.09005,0.33017,giu nguyen: Sharpe 0.486
+L3c-french-loghar_r-15%-chinh,muc tieu 15%,2018-2024,0.61574,0.11351,0.26400,giu nguyen: Sharpe 0.629
+L3c-french-loghar_r-15%-chinh,muc tieu 15%,cả kỳ,0.49016,0.09220,0.62246,giu nguyen: Sharpe 0.446
+L3c-french-loghar_r-15%-phi20,muc tieu 15%,cả kỳ,0.48560,0.09154,0.62355,giu nguyen: Sharpe 0.446
+L3c-french-loghar_r-15%-tre5,muc tieu 15%,cả kỳ,0.48431,0.09205,0.62070,giu nguyen: Sharpe 0.446
+L3c-french-loghar_r-15%-moi_ngay,muc tieu 15%,cả kỳ,0.49380,0.09035,0.62178,giu nguyen: Sharpe 0.445
+L3c-french-loghar_r-20%-chinh,muc tieu 20%,1930-1962,0.47404,0.07545,0.71009,giu nguyen: Sharpe 0.442
+L3c-french-loghar_r-20%-chinh,muc tieu 20%,1963-1989,0.36545,0.10888,0.46806,giu nguyen: Sharpe 0.358
+L3c-french-loghar_r-20%-chinh,muc tieu 20%,1990-2004,0.46300,0.10379,0.48007,giu nguyen: Sharpe 0.472
+L3c-french-loghar_r-20%-chinh,muc tieu 20%,2005-2017,0.60018,0.09640,0.40013,giu nguyen: Sharpe 0.486
+L3c-french-loghar_r-20%-chinh,muc tieu 20%,2018-2024,0.56636,0.11690,0.31855,giu nguyen: Sharpe 0.629
+L3c-french-loghar_r-20%-chinh,muc tieu 20%,cả kỳ,0.46990,0.09520,0.71009,giu nguyen: Sharpe 0.446
+L3c-french-loghar_r-20%-phi20,muc tieu 20%,cả kỳ,0.46778,0.09486,0.71099,giu nguyen: Sharpe 0.446
+L3c-french-loghar_r-20%-tre5,muc tieu 20%,cả kỳ,0.46358,0.09486,0.70729,giu nguyen: Sharpe 0.446
+L3c-french-loghar_r-20%-moi_ngay,muc tieu 20%,cả kỳ,0.47222,0.09393,0.71598,giu nguyen: Sharpe 0.445
+L3c-french-lev_log-15%-chinh,muc tieu 15%,1930-1962,0.51531,0.07349,0.63592,giu nguyen: Sharpe 0.442
+L3c-french-lev_log-15%-chinh,muc tieu 15%,1963-1989,0.35656,0.10592,0.41660,giu nguyen: Sharpe 0.358
+L3c-french-lev_log-15%-chinh,muc tieu 15%,1990-2004,0.51288,0.10476,0.39603,giu nguyen: Sharpe 0.472
+L3c-french-lev_log-15%-chinh,muc tieu 15%,2005-2017,0.60052,0.08829,0.33538,giu nguyen: Sharpe 0.486
+L3c-french-lev_log-15%-chinh,muc tieu 15%,2018-2024,0.61203,0.11227,0.24859,giu nguyen: Sharpe 0.629
+L3c-french-lev_log-15%-chinh,muc tieu 15%,cả kỳ,0.49305,0.09239,0.63592,giu nguyen: Sharpe 0.446
+L3c-french-lev_log-15%-phi20,muc tieu 15%,cả kỳ,0.48823,0.09169,0.63720,giu nguyen: Sharpe 0.446
+L3c-french-lev_log-15%-tre5,muc tieu 15%,cả kỳ,0.48250,0.09154,0.63675,giu nguyen: Sharpe 0.446
+L3c-french-lev_log-15%-moi_ngay,muc tieu 15%,cả kỳ,0.49621,0.09026,0.61475,giu nguyen: Sharpe 0.445
+L3c-french-lev_log-20%-chinh,muc tieu 20%,1930-1962,0.46586,0.07346,0.71305,giu nguyen: Sharpe 0.442
+L3c-french-lev_log-20%-chinh,muc tieu 20%,1963-1989,0.36627,0.10893,0.46181,giu nguyen: Sharpe 0.358
+L3c-french-lev_log-20%-chinh,muc tieu 20%,1990-2004,0.47670,0.10591,0.47039,giu nguyen: Sharpe 0.472
+L3c-french-lev_log-20%-chinh,muc tieu 20%,2005-2017,0.58999,0.09529,0.40365,giu nguyen: Sharpe 0.486
+L3c-french-lev_log-20%-chinh,muc tieu 20%,2018-2024,0.59485,0.12120,0.29872,giu nguyen: Sharpe 0.629
+L3c-french-lev_log-20%-chinh,muc tieu 20%,cả kỳ,0.47046,0.09501,0.71305,giu nguyen: Sharpe 0.446
+L3c-french-lev_log-20%-phi20,muc tieu 20%,cả kỳ,0.46827,0.09465,0.71407,giu nguyen: Sharpe 0.446
+L3c-french-lev_log-20%-tre5,muc tieu 20%,cả kỳ,0.46361,0.09460,0.71049,giu nguyen: Sharpe 0.446
+L3c-french-lev_log-20%-moi_ngay,muc tieu 20%,cả kỳ,0.46986,0.09316,0.70942,giu nguyen: Sharpe 0.445
+L3c-sp500-har-15%-chinh,muc tieu 15%,1990-2004,0.45174,0.10085,0.42047,giu nguyen: Sharpe 0.447
+L3c-sp500-har-15%-chinh,muc tieu 15%,2005-2017,0.57712,0.08490,0.38048,giu nguyen: Sharpe 0.468
+L3c-sp500-har-15%-chinh,muc tieu 15%,2018-2024,0.65323,0.11700,0.24030,giu nguyen: Sharpe 0.648
+L3c-sp500-har-15%-chinh,muc tieu 15%,cả kỳ,0.53756,0.09805,0.42047,giu nguyen: Sharpe 0.497
+L3c-sp500-har-15%-phi20,muc tieu 15%,cả kỳ,0.53253,0.09725,0.42126,giu nguyen: Sharpe 0.497
+L3c-sp500-har-15%-tre5,muc tieu 15%,cả kỳ,0.52347,0.09637,0.42331,giu nguyen: Sharpe 0.497
+L3c-sp500-har-15%-moi_ngay,muc tieu 15%,cả kỳ,0.52627,0.09391,0.43453,giu nguyen: Sharpe 0.497
+L3c-sp500-har-20%-chinh,muc tieu 20%,1990-2004,0.44263,0.10562,0.47371,giu nguyen: Sharpe 0.447
+L3c-sp500-har-20%-chinh,muc tieu 20%,2005-2017,0.57225,0.09357,0.44902,giu nguyen: Sharpe 0.468
+L3c-sp500-har-20%-chinh,muc tieu 20%,2018-2024,0.62287,0.12614,0.29569,giu nguyen: Sharpe 0.648
+L3c-sp500-har-20%-chinh,muc tieu 20%,cả kỳ,0.52652,0.10513,0.47371,giu nguyen: Sharpe 0.497
+L3c-sp500-har-20%-phi20,muc tieu 20%,cả kỳ,0.52518,0.10488,0.47395,giu nguyen: Sharpe 0.497
+L3c-sp500-har-20%-tre5,muc tieu 20%,cả kỳ,0.51046,0.10260,0.48208,giu nguyen: Sharpe 0.497
+L3c-sp500-har-20%-moi_ngay,muc tieu 20%,cả kỳ,0.53499,0.10482,0.48850,giu nguyen: Sharpe 0.497
+L3c-sp500-loghar_r-15%-chinh,muc tieu 15%,1990-2004,0.45027,0.09842,0.40568,giu nguyen: Sharpe 0.447
+L3c-sp500-loghar_r-15%-chinh,muc tieu 15%,2005-2017,0.59242,0.08622,0.34128,giu nguyen: Sharpe 0.468
+L3c-sp500-loghar_r-15%-chinh,muc tieu 15%,2018-2024,0.64131,0.11649,0.26495,giu nguyen: Sharpe 0.648
+L3c-sp500-loghar_r-15%-chinh,muc tieu 15%,cả kỳ,0.54166,0.09740,0.40568,giu nguyen: Sharpe 0.497
+L3c-sp500-loghar_r-15%-phi20,muc tieu 15%,cả kỳ,0.53771,0.09679,0.40681,giu nguyen: Sharpe 0.497
+L3c-sp500-loghar_r-15%-tre5,muc tieu 15%,cả kỳ,0.53002,0.09615,0.40037,giu nguyen: Sharpe 0.497
+L3c-sp500-loghar_r-15%-moi_ngay,muc tieu 15%,cả kỳ,0.55100,0.09614,0.40566,giu nguyen: Sharpe 0.497
+L3c-sp500-loghar_r-20%-chinh,muc tieu 20%,1990-2004,0.43126,0.10179,0.47332,giu nguyen: Sharpe 0.447
+L3c-sp500-loghar_r-20%-chinh,muc tieu 20%,2005-2017,0.57578,0.09215,0.41647,giu nguyen: Sharpe 0.468
+L3c-sp500-loghar_r-20%-chinh,muc tieu 20%,2018-2024,0.58741,0.11973,0.32042,giu nguyen: Sharpe 0.648
+L3c-sp500-loghar_r-20%-chinh,muc tieu 20%,cả kỳ,0.51583,0.10170,0.47332,giu nguyen: Sharpe 0.497
+L3c-sp500-loghar_r-20%-phi20,muc tieu 20%,cả kỳ,0.51433,0.10143,0.47379,giu nguyen: Sharpe 0.497
+L3c-sp500-loghar_r-20%-tre5,muc tieu 20%,cả kỳ,0.50381,0.10003,0.47236,giu nguyen: Sharpe 0.497
+L3c-sp500-loghar_r-20%-moi_ngay,muc tieu 20%,cả kỳ,0.53406,0.10275,0.47442,giu nguyen: Sharpe 0.497
+L3c-sp500-lev_log-15%-chinh,muc tieu 15%,1990-2004,0.46644,0.10042,0.38806,giu nguyen: Sharpe 0.447
+L3c-sp500-lev_log-15%-chinh,muc tieu 15%,2005-2017,0.57522,0.08380,0.34260,giu nguyen: Sharpe 0.468
+L3c-sp500-lev_log-15%-chinh,muc tieu 15%,2018-2024,0.64638,0.11563,0.24373,giu nguyen: Sharpe 0.648
+L3c-sp500-lev_log-15%-chinh,muc tieu 15%,cả kỳ,0.54357,0.09718,0.38806,giu nguyen: Sharpe 0.497
+L3c-sp500-lev_log-15%-phi20,muc tieu 15%,cả kỳ,0.53910,0.09649,0.38946,giu nguyen: Sharpe 0.497
+L3c-sp500-lev_log-15%-tre5,muc tieu 15%,cả kỳ,0.53260,0.09607,0.38898,giu nguyen: Sharpe 0.497
+L3c-sp500-lev_log-15%-moi_ngay,muc tieu 15%,cả kỳ,0.52658,0.09180,0.41859,giu nguyen: Sharpe 0.497
+L3c-sp500-lev_log-20%-chinh,muc tieu 20%,1990-2004,0.44523,0.10382,0.46014,giu nguyen: Sharpe 0.447
+L3c-sp500-lev_log-20%-chinh,muc tieu 20%,2005-2017,0.57024,0.09114,0.41470,giu nguyen: Sharpe 0.468
+L3c-sp500-lev_log-20%-chinh,muc tieu 20%,2018-2024,0.62208,0.12394,0.29315,giu nguyen: Sharpe 0.648
+L3c-sp500-lev_log-20%-chinh,muc tieu 20%,cả kỳ,0.52738,0.10302,0.46014,giu nguyen: Sharpe 0.497
+L3c-sp500-lev_log-20%-phi20,muc tieu 20%,cả kỳ,0.52559,0.10270,0.46072,giu nguyen: Sharpe 0.497
+L3c-sp500-lev_log-20%-tre5,muc tieu 20%,cả kỳ,0.51503,0.10130,0.45547,giu nguyen: Sharpe 0.497
+L3c-sp500-lev_log-20%-moi_ngay,muc tieu 20%,cả kỳ,0.52021,0.09950,0.48960,giu nguyen: Sharpe 0.497
+L3c-sp500-vix_log-15%-chinh,muc tieu 15%,1990-2004,0.47658,0.09945,0.40304,giu nguyen: Sharpe 0.452
+L3c-sp500-vix_log-15%-chinh,muc tieu 15%,2005-2017,0.57341,0.08231,0.34177,giu nguyen: Sharpe 0.468
+L3c-sp500-vix_log-15%-chinh,muc tieu 15%,2018-2024,0.63386,0.11072,0.21093,giu nguyen: Sharpe 0.648
+L3c-sp500-vix_log-15%-chinh,muc tieu 15%,cả kỳ,0.54978,0.09483,0.40304,giu nguyen: Sharpe 0.503
+L3c-sp500-vix_log-15%-phi20,muc tieu 15%,cả kỳ,0.54480,0.09407,0.40457,giu nguyen: Sharpe 0.503
+L3c-sp500-vix_log-15%-tre5,muc tieu 15%,cả kỳ,0.52175,0.09134,0.40084,giu nguyen: Sharpe 0.501
+L3c-sp500-vix_log-15%-moi_ngay,muc tieu 15%,cả kỳ,0.52859,0.08905,0.41440,giu nguyen: Sharpe 0.505
+L3c-sp500-vix_log-20%-chinh,muc tieu 20%,1990-2004,0.43034,0.09912,0.47367,giu nguyen: Sharpe 0.452
+L3c-sp500-vix_log-20%-chinh,muc tieu 20%,2005-2017,0.57627,0.09070,0.39936,giu nguyen: Sharpe 0.468
+L3c-sp500-vix_log-20%-chinh,muc tieu 20%,2018-2024,0.63925,0.12335,0.25069,giu nguyen: Sharpe 0.648
+L3c-sp500-vix_log-20%-chinh,muc tieu 20%,cả kỳ,0.53349,0.10088,0.47367,giu nguyen: Sharpe 0.503
+L3c-sp500-vix_log-20%-phi20,muc tieu 20%,cả kỳ,0.53115,0.10047,0.47450,giu nguyen: Sharpe 0.503
+L3c-sp500-vix_log-20%-tre5,muc tieu 20%,cả kỳ,0.51377,0.09799,0.47174,giu nguyen: Sharpe 0.501
+L3c-sp500-vix_log-20%-moi_ngay,muc tieu 20%,cả kỳ,0.52815,0.09790,0.47742,giu nguyen: Sharpe 0.505
+L3c-sp500-de_cu:lev_log_g-15%-chinh,muc tieu 15%,2005-2017,0.59080,0.08523,0.34027,giu nguyen: Sharpe 0.477
+L3c-sp500-de_cu:lev_log_g-15%-chinh,muc tieu 15%,2018-2024,0.66178,0.11707,0.22058,giu nguyen: Sharpe 0.648
+L3c-sp500-de_cu:lev_log_g-15%-chinh,muc tieu 15%,cả kỳ,0.61661,0.09626,0.34027,giu nguyen: Sharpe 0.538
+L3c-sp500-de_cu:lev_log_g-15%-phi20,muc tieu 15%,cả kỳ,0.61078,0.09537,0.34193,giu nguyen: Sharpe 0.538
+L3c-sp500-de_cu:lev_log_g-15%-tre5,muc tieu 15%,cả kỳ,0.59165,0.09358,0.38072,giu nguyen: Sharpe 0.536
+L3c-sp500-de_cu:lev_log_g-15%-moi_ngay,muc tieu 15%,cả kỳ,0.61207,0.09047,0.33371,giu nguyen: Sharpe 0.537
+L3c-sp500-de_cu:lev_log_g-20%-chinh,muc tieu 20%,2005-2017,0.59672,0.09447,0.40379,giu nguyen: Sharpe 0.477
+L3c-sp500-de_cu:lev_log_g-20%-chinh,muc tieu 20%,2018-2024,0.65650,0.12833,0.26322,giu nguyen: Sharpe 0.648
+L3c-sp500-de_cu:lev_log_g-20%-chinh,muc tieu 20%,cả kỳ,0.61840,0.10618,0.40379,giu nguyen: Sharpe 0.538
+L3c-sp500-de_cu:lev_log_g-20%-phi20,muc tieu 20%,cả kỳ,0.61576,0.10572,0.40496,giu nguyen: Sharpe 0.538
+L3c-sp500-de_cu:lev_log_g-20%-tre5,muc tieu 20%,cả kỳ,0.58804,0.10175,0.44782,giu nguyen: Sharpe 0.536
+L3c-sp500-de_cu:lev_log_g-20%-moi_ngay,muc tieu 20%,cả kỳ,0.60590,0.09972,0.40469,giu nguyen: Sharpe 0.537

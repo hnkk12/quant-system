@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="374.4pt" height="295.2pt" viewBox="0 0 374.4 295.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-25T19:45:38.160087</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 295.2 
+L 374.4 295.2 
+L 374.4 0 
+L 0 0 
+L 0 295.2 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 112.928736 218.586479 
+L 328.514975 218.586479 
+L 328.514975 3.00024 
+L 112.928736 3.00024 
+L 112.928736 218.586479 
+z
+" style="fill: none"/>
+   </g>
+   <g clip-path="url(#pad0d86f260)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAASsAAAEsCAYAAACboZUMAAAHn0lEQVR4nO3dzYuddx3G4eeZc9KkeWti0gYbaRpJoKZKrDAaqqJpglgLgi4El7rpuqJUoe5EKFTc6kbcuBEXKkRFrNFNaRowFG3akmJfTGJeJp1JMkknLzPHf8J7ccN1/QE3h8nJZ36z+o7nL1+dDSEbpqnlYbhxJ7ed/NzLt2I/7uGNi6ux7Ud2TWLb992+HNu+Mr0/tr3zvydj20u752Pb2/99PLY9/6fHYttzsWWA/yOxAiqIFVBBrIAKYgVUECugglgBFcQKqCBWQAWxAiqIFVBBrIAKYgVUECugglgBFcQKqCBWQAWxAiqIFVBBrIAKYgVUECugwvifS7lTXJuGldT0MPfai7HtYbIut72yHJuebd4R2x527olNr93/cGx7jC0Pw3d/l/u3fOFo7tbcZ34emx5OfvlUbNvLCqggVkAFsQIqiBVQQayACmIFVBAroIJYARXECqggVkAFsQIqiBVQQayACmIFVBAroIJYARXECqggVkAFsQIqiBVQQayACmIFVBgXXz4WO8X1vTc/mZoePvHgNLZ9bmkttn3o4dyZr9cu3I1tX1+JfU2G738297nHd1/NbS+dj23Pv/Sl2PaJp2PTw9XJtti2lxVQQayACmIFVBAroIJYARXECqggVkAFsQIqiBVQQayACmIFVBAroIJYARXECqggVkAFsQIqiBVQQayACmIFVBAroIJYARXECqggVkCF8TevLMQOwh394MXSe3AXYttrjx6ObQ8ry7ntbQ/Gpv+14/Ox7UvXczcgn/197ud98vE/x7a/c/Gp2PZPPn46tu1lBVQQK6CCWAEVxAqoIFZABbECKogVUEGsgApiBVQQK6CCWAEVxAqoIFZABbECKogVUEGsgApiBVQQK6CCWAEVxAqoIFZABbECKkz/cPpWbPzIx7bGtmfzX49tz50+Htte23cotj1eORvbnn1od2z7gWnud+a3fnUttv38VzfHtmd3c6fPXjiU+9wLN+dj215WQAWxAiqIFVBBrIAKYgVUECugglgBFcQKqCBWQAWxAiqIFVBBrIAKYgVUECugglgBFcQKqCBWQAWxAiqIFVBBrIAKYgVUECugwnj+8tVZanzDBwup6eH2xp2x7XWT2PRw/Myd2Pbh/eti22uxb8kwPP7Txdj2sae3xbYvLa/Ftg9svRHbnt2bO5E3XrsU2/ayAiqIFVBBrIAKYgVUECugglgBFcQKqCBWQAWxAiqIFVBBrIAKYgVUECugglgBFcQKqCBWQAWxAiqIFVBBrIAKYgVUECugglgBFcb3L16IHVn62cnU8jBs2TDGtu+Z5LZXc9ebhnumue3n/3Iztv3SM9tj25NrF2Pbc+dej23/+PynY9s/OJg7l7W0ZU9s28sKqCBWQAWxAiqIFVBBrIAKYgVUECugglgBFcQKqCBWQAWxAiqIFVBBrIAKYgVUECugglgBFcQKqCBWQAWxAiqIFVBBrIAKYgVUmI4L78bGH9iyN7a9Y1OusxevBe9lDZ3nsp49ujG2PZe7fDaM75/LjS+drzw1NwT/z79x8yOxbS8roIJYARXECqggVkAFsQIqiBVQQayACmIFVBAroIJYARXECqggVkAFsQIqiBVQQayACmIFVBAroIJYARXECqggVkAFsQIqiBVQYTrbeF9s/KHtk9j2387cjm2PwStIvz51K7b9zBdz57Ju341ND8fP3IltP7ErdxpqXDwb23506zS2PS5eiW0/sjf3f97LCqggVkAFsQIqiBVQQayACmIFVBAroIJYARXECqggVkAFsQIqiBVQQayACmIFVBAroIJYARXECqggVkAFsQIqiBVQQayACmIFVJhOXv1jbPzk9Jux7VNnc7eh3lpYjW1/47H1se254Amx5Hmyw/vXxbYnf/1tbHs893ps++UPH41tP7Frc2x78/rcF8XLCqggVkAFsQIqiBVQQayACmIFVBAroIJYARXECqggVkAFsQIqiBVQQayACmIFVBAroIJYARXECqggVkAFsQIqiBVQQayACmIFVJiufuHbsfF9b96Obf/yxEpse9/OSWx7NotND7u25n73nF3KnSe7k5se5g4czm3fWIxt794WfEes3olNr+Qu5HlZAR38GQhUECugglgBFcQKqCBWQAWxAiqIFVBBrIAKYgVUECugglgBFcQKqCBWQAWxAiqIFVBBrIAKYgVUECugglgBFcQKqCBWQIXp+PY/YuPPHdsb2/7RU5ti228t5G5DzT+0Lrb93mLuc19fyd0Qu+fmQmx7uHY5Nj3bczC2/c93cjet1p48EtvelPt6e1kBHfwZCFQQK6CCWAEVxAqoIFZABbECKogVUEGsgApiBVQQK6CCWAEVxAqoIFZABbECKogVUEGsgApiBVQQK6CCWAEVxAqoIFZAhXH/D9+J3Vh65Wtvp6aH2d5PxbYnf/9FbHv14JOx7fHm1dj2bOee2PbK3L2x7eeOLce2v3JgfWz7yNqJ2PbyRz8X256MsWkvK6CDPwOBCmIFVBAroIJYARXECqggVkAFsQIqiBVQQayACmIFVBAroIJYARXECqggVkAFsQIqiBVQQayACmIFVBAroIJYARXEChga/A+LA/tFrVKhUQAAAABJRU5ErkJggg==" id="image994fb681d1" transform="scale(1 -1) translate(0 -216)" x="113.04" y="-2.88" width="215.28" height="216"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 7.5px; font-family: 'Segoe UI'; fill: #1f2933" transform="translate(123.207502 276.718119) rotate(-90)">WorldQuant 101</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 7.5px; font-family: 'Segoe UI'; fill: #1f2933" transform="translate(139.900556 258.755619) rotate(-90)">Rủi ro thấp</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 7.5px; font-family: 'Segoe UI'; fill: #1f2933" transform="translate(156.557428 275.051713) rotate(-90)">Đà và đảo chiều</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 7.5px; font-family: 'Segoe UI'; fill: #1f2933" transform="translate(172.919427 256.998979) rotate(-90)">Đường giá</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="font-size: 7.5px; font-family: 'Segoe UI'; fill: #1f2933" transform="translate(189.556304 262.513823) rotate(-90)">Tăng trưởng</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6"/>
+     <g id="text_6">
+      <text style="font-size: 7.5px; font-family: 'Segoe UI'; fill: #1f2933" transform="translate(206.214861 258.753276) rotate(-90)">Chất lượng</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_7"/>
+     <g id="text_7">
+      <text style="font-size: 7.5px; font-family: 'Segoe UI'; fill: #1f2933" transform="translate(222.798418 279.879838) rotate(-90)">Khối lượng và giá</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_8"/>
+     <g id="text_8">
+      <text style="font-size: 7.5px; font-family: 'Segoe UI'; fill: #1f2933" transform="translate(239.354509 271.240776) rotate(-90)">Sự kiện, nội bộ</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_9"/>
+     <g id="text_9">
+      <text style="font-size: 7.5px; font-family: 'Segoe UI'; fill: #1f2933" transform="translate(255.844828 292.19976) rotate(-90)">Trong ngày, qua đêm</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_10"/>
+     <g id="text_10">
+      <text style="font-size: 7.5px; font-family: 'Segoe UI'; fill: #1f2933" transform="translate(272.420768 249.754447) rotate(-90)">Định giá</text>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_11"/>
+     <g id="text_11">
+      <text style="font-size: 7.5px; font-family: 'Segoe UI'; fill: #1f2933" transform="translate(289.150882 265.046244) rotate(-90)">Thanh khoản</text>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_12"/>
+     <g id="text_12">
+      <text style="font-size: 7.5px; font-family: 'Segoe UI'; fill: #1f2933" transform="translate(305.809439 280.655619) rotate(-90)">Phát hành, đầu tư</text>
+     </g>
+    </g>
+    <g id="xtick_13">
+     <g id="line2d_13"/>
+     <g id="text_13">
+      <text style="font-size: 7.5px; font-family: 'Segoe UI'; fill: #1f2933" transform="translate(322.264676 246.773197) rotate(-90)">Mùa vụ</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_14"/>
+     <g id="text_14">
+      <text style="font-size: 7.5px; font-family: 'Segoe UI'; text-anchor: end; fill: #1f2933" x="109.428736" y="14.06819" transform="rotate(-0 109.428736 14.06819)">WorldQuant 101</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_15"/>
+     <g id="text_15">
+      <text style="font-size: 7.5px; font-family: 'Segoe UI'; text-anchor: end; fill: #1f2933" x="109.428736" y="30.83456" transform="rotate(-0 109.428736 30.83456)">Rủi ro thấp</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_16"/>
+     <g id="text_16">
+      <text style="font-size: 7.5px; font-family: 'Segoe UI'; text-anchor: end; fill: #1f2933" x="109.428736" y="47.418116" transform="rotate(-0 109.428736 47.418116)">Đà và đảo chiều</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_17"/>
+     <g id="text_17">
+      <text style="font-size: 7.5px; font-family: 'Segoe UI'; text-anchor: end; fill: #1f2933" x="109.428736" y="63.873353" transform="rotate(-0 109.428736 63.873353)">Đường giá</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_18"/>
+     <g id="text_18">
+      <text style="font-size: 7.5px; font-family: 'Segoe UI'; text-anchor: end; fill: #1f2933" x="109.428736" y="80.51023" transform="rotate(-0 109.428736 80.51023)">Tăng trưởng</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_19"/>
+     <g id="text_19">
+      <text style="font-size: 7.5px; font-family: 'Segoe UI'; text-anchor: end; fill: #1f2933" x="109.428736" y="97.168787" transform="rotate(-0 109.428736 97.168787)">Chất lượng</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_20"/>
+     <g id="text_20">
+      <text style="font-size: 7.5px; font-family: 'Segoe UI'; text-anchor: end; fill: #1f2933" x="109.428736" y="113.752344" transform="rotate(-0 109.428736 113.752344)">Khối lượng và giá</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_21"/>
+     <g id="text_21">
+      <text style="font-size: 7.5px; font-family: 'Segoe UI'; text-anchor: end; fill: #1f2933" x="109.428736" y="130.215197" transform="rotate(-0 109.428736 130.215197)">Sự kiện, nội bộ</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_22"/>
+     <g id="text_22">
+      <text style="font-size: 7.5px; font-family: 'Segoe UI'; text-anchor: end; fill: #1f2933" x="109.428736" y="146.798754" transform="rotate(-0 109.428736 146.798754)">Trong ngày, qua đêm</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_23"/>
+     <g id="text_23">
+      <text style="font-size: 7.5px; font-family: 'Segoe UI'; text-anchor: end; fill: #1f2933" x="109.428736" y="163.374694" transform="rotate(-0 109.428736 163.374694)">Định giá</text>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_24"/>
+     <g id="text_24">
+      <text style="font-size: 7.5px; font-family: 'Segoe UI'; text-anchor: end; fill: #1f2933" x="109.428736" y="180.011571" transform="rotate(-0 109.428736 180.011571)">Thanh khoản</text>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_25"/>
+     <g id="text_25">
+      <text style="font-size: 7.5px; font-family: 'Segoe UI'; text-anchor: end; fill: #1f2933" x="109.428736" y="196.670128" transform="rotate(-0 109.428736 196.670128)">Phát hành, đầu tư</text>
+     </g>
+    </g>
+    <g id="ytick_13">
+     <g id="line2d_26"/>
+     <g id="text_26">
+      <text style="font-size: 7.5px; font-family: 'Segoe UI'; text-anchor: end; fill: #1f2933" x="109.428736" y="213.125364" transform="rotate(-0 109.428736 213.125364)">Mùa vụ</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 112.928736 218.586479 
+L 112.928736 3.00024 
+" style="fill: none; stroke: #b8bfc7; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 112.928736 218.586479 
+L 328.514975 218.586479 
+" style="fill: none; stroke: #b8bfc7; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_5">
+    <path d="M 343.819474 191.638199 
+L 351.903958 191.638199 
+L 351.903958 29.94852 
+L 343.819474 29.94852 
+L 343.819474 191.638199 
+z
+" style="fill: none"/>
+   </g>
+   <g id="matplotlib.axis_3"/>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_14">
+     <g id="line2d_27"/>
+     <g id="text_27">
+      <text style="font-size: 9px; font-family: 'Segoe UI'; text-anchor: start; fill: #1f2933" x="355.403958" y="194.914322" transform="rotate(-0 355.403958 194.914322)">−1,0</text>
+     </g>
+    </g>
+    <g id="ytick_15">
+     <g id="line2d_28"/>
+     <g id="text_28">
+      <text style="font-size: 9px; font-family: 'Segoe UI'; text-anchor: start; fill: #1f2933" x="355.403958" y="154.491902" transform="rotate(-0 355.403958 154.491902)">−0,5</text>
+     </g>
+    </g>
+    <g id="ytick_16">
+     <g id="line2d_29"/>
+     <g id="text_29">
+      <text style="font-size: 9px; font-family: 'Segoe UI'; text-anchor: start; fill: #1f2933" x="355.403958" y="114.069482" transform="rotate(-0 355.403958 114.069482)">0,0</text>
+     </g>
+    </g>
+    <g id="ytick_17">
+     <g id="line2d_30"/>
+     <g id="text_30">
+      <text style="font-size: 9px; font-family: 'Segoe UI'; text-anchor: start; fill: #1f2933" x="355.403958" y="73.647063" transform="rotate(-0 355.403958 73.647063)">0,5</text>
+     </g>
+    </g>
+    <g id="ytick_18">
+     <g id="line2d_31"/>
+     <g id="text_31">
+      <text style="font-size: 9px; font-family: 'Segoe UI'; text-anchor: start; fill: #1f2933" x="355.403958" y="33.224643" transform="rotate(-0 355.403958 33.224643)">1,0</text>
+     </g>
+    </g>
+   </g>
+   <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAAsAAADgCAYAAADVL5xnAAABBUlEQVR4nO2Ywa0EMQhDDZOCfm2/9j1u8LYQDowMypzRk+MYgsY+/3/E4bdgflqLBX8SxWYokmH9yLzWvXMp/rTLBkRkeL/u5rWuPfnRkOEaMkxh1lHkgNbPOogc0Dpa5/3csLK28htRwYjacLKvKrJNf4BcZJOxfmS/1r3zY8GHB8n6PRNEppjHtVhRVsyEjrWjTgaKyIEqNyIjY2esY8NsRIoMKKQuRNwgFFIXGO5GFDYsFTolCsOP8+Idw7NB1KWO/dxgHZkJMjB7k2HZkIlURJko5nQ3WPccU6JTQuO6t4h1TJGRIKOK/BXZZIh25H3deGeTAdoN89AYMrtuMKKMLNFWP1kw8wINB3eSAAAAAElFTkSuQmCC" id="imagea95db88eb4" transform="scale(1 -1) translate(0 -161.28)" x="344.16" y="-29.52" width="7.92" height="161.28"/>
+   <g id="LineCollection_1"/>
+   <g id="patch_6">
+    <path d="M 343.819474 191.638199 
+L 347.861716 191.638199 
+L 351.903958 191.638199 
+L 351.903958 29.94852 
+L 347.861716 29.94852 
+L 343.819474 29.94852 
+L 343.819474 191.638199 
+z
+" style="fill: none; stroke: #b8bfc7; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pad0d86f260">
+   <rect x="112.928736" y="3.00024" width="215.586239" height="215.586239"/>
+  </clipPath>
+ </defs>
+</svg>

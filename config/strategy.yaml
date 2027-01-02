@@ -1,0 +1,59 @@
+stocks:
+  weights: {momentum: 0.4, quality: 0.3, value: 0.3}
+  momentum: {lookback_months: 12, skip_months: 1}
+  quality: {quarters: 4, metrics: [roe, fcf_margin]}
+  value: {metric: earnings_yield, negative_earnings: lowest_rank}
+  rebalance: quarterly      # ngày tín hiệu = phiên cuối quý
+  n_holdings: 15
+  buffer_rank: 25
+  watchlist_size: 20
+  benchmark: "^SP500TR"
+crypto:
+  trend_ma_days: 200
+  momentum_months: 6
+  rebalance: monthly        # ngày tín hiệu = ngày cuối tháng (UTC)
+  n_holdings: 5
+  max_weight: 0.20
+  watchlist_size: 20
+  benchmark: BTCUSDT
+preprocess:
+  winsorize: [0.01, 0.99]
+  neutralize_stocks: [sector, log_market_cap]
+portfolio:
+  methods: [equal, inverse_vol, optimize]
+  optimize:
+    risk_aversion: 5.0        # giả định
+    turnover_penalty: 0.01    # giả định
+ml:
+  target_months: 3
+  min_train_years: 4
+  test_years: 1
+  purge_months: 3
+  embargo_months: 3
+  max_param_sets: 20
+  seed: 42                  # giả định
+  start: 2015-01-01         # đặc trưng tài chính đủ từ tháng này (hồ sơ tải từ 2014)
+# Chiến lược đang chọn cho watchlist, paper, monitor (DECISIONS D21-D23). name:
+#   goc       công thức gốc (method: equal | inverse_vol | optimize)
+#   ml        điểm walk-forward (model: ridge | lgbm, method như trên)
+#   benchmark giữ mốc, không chọn mã
+#   trend     giữ từng mã trong symbols khi trên trung bình 200 ngày (rebalance: weekly | monthly)
+# note: câu cảnh báo in ở đầu trang.
+active_model:
+  stocks: {name: ml, model: ridge, method: optimize, note: "Ngang S&P 500, không có bằng chứng hơn: mô hình không dự báo được trên dữ liệu chưa học (IC ngoài mẫu bằng 0). Kết luận của dự án là giữ S&P 500."}
+  crypto: {name: trend, symbols: [BTCUSDT, ETHUSDT], rebalance: weekly, note: "Chưa đủ bằng chứng thống kê hơn BTC; mức giảm sâu 59-73% tùy thứ trong tuần được chọn để cân."}
+robustness:
+  n_holdings: [10, 15, 20]
+# Danh sách kiểm của `run.py holdout` (chạy một lần), theo D21. Tham số khóa cứng ở đây; hash ghi vào sổ.
+# Cổ phiếu và phối hợp: không phương án nào đạt quy tắc nên lấy Sharpe cao nhất, KHÔNG có bằng chứng hơn mốc.
+holdout:
+  plans:
+    - {id: sp500, group: stocks, kind: benchmark, label: "Mốc: S&P 500 (tính cả cổ tức)"}
+    - {id: ridge_optimize, group: stocks, kind: ml, model: ridge, method: optimize, label: "Ridge, tối ưu (Sharpe cao nhất; chưa hơn mốc)"}
+    - {id: lgbm_inverse_vol, group: stocks, kind: ml, model: lgbm, method: inverse_vol, label: "LightGBM, nghịch đảo biến động (tham chiếu)"}
+    - {id: formula_equal, group: stocks, kind: formula, method: equal, label: "Công thức gốc, chia đều (tham chiếu)"}
+    - {id: btc, group: crypto, kind: benchmark, label: "Mốc: chỉ giữ BTC"}
+    - {id: C2, group: crypto, kind: trend, symbols: [BTCUSDT, ETHUSDT], label: "C2. BTC + ETH, lọc 200 ngày (đạt quy tắc)"}
+    - {id: crypto_formula_equal, group: crypto, kind: formula, method: equal, label: "Công thức gốc crypto (tham chiếu)"}
+    - {id: "6040", group: mixed, kind: mix, weights: {sp500: 0.6}, benchmark: true, label: "Mốc: 60% S&P 500, 40% tiền mặt"}
+    - {id: P2, group: mixed, kind: mix, risk_parity: [ridge_optimize, C2], window: 252, label: "P2. Ridge tối ưu + C2 theo rủi ro (chưa hơn mốc)"}

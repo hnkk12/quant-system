@@ -1,0 +1,565 @@
+stage,market,name,config,sharpe,cagr,max_drawdown,data,note
+baseline,stocks,equal,596fb4a096,0.409567,0.085499,0.440321,,
+baseline,stocks,inverse_vol,2d93f9aab5,0.418195,0.084701,0.427320,,
+baseline,stocks,optimize,a11cea1c53,0.395439,0.077077,0.388255,,
+baseline,crypto,equal,596fb4a096,0.032728,-0.032429,0.689101,,
+baseline,crypto,inverse_vol,2d93f9aab5,0.032728,-0.032429,0.689101,,
+baseline,crypto,optimize,a11cea1c53,0.093872,0.028996,0.268624,,
+E2,stocks,ridge_equal,60e745229f,0.520682,0.124342,0.308065,,
+E2,stocks,ridge_inverse_vol,f59c3ae289,0.556412,0.131675,0.303845,,
+E2,stocks,ridge_optimize,70de6daff7,0.610653,0.142262,0.309204,,
+E2,stocks,lgbm_equal,830286eb5a,0.675565,0.179321,0.356105,,
+E2,stocks,lgbm_inverse_vol,6dde792e17,0.683274,0.179213,0.364276,,
+E2,stocks,lgbm_optimize,3ac9533828,0.579887,0.145952,0.344241,,
+E2,stocks,ridge_set0,a002cbdabb,0.508292,0.119470,0.303915,,
+E2,stocks,ridge_set1,9ad445f8db,0.519562,0.122558,0.308921,,
+E2,stocks,ridge_set2,be2591d3e3,0.468886,0.111052,0.324344,,
+E2,stocks,ridge_set3,3a2f36c20e,0.332102,0.076867,0.331205,,
+E2,stocks,lgbm_set4,e55944d8f3,0.847655,0.226652,0.343335,,
+E2,stocks,lgbm_set5,79f50ccd1c,0.622943,0.161673,0.396478,,
+E2,stocks,lgbm_set6,1076d1730d,0.632966,0.166942,0.396977,,
+E2,stocks,lgbm_set7,e37651d527,0.798429,0.220436,0.380627,,
+E2,stocks,lgbm_set8,e26e8439f2,0.675936,0.183340,0.378388,,
+E2,stocks,lgbm_set9,7d2ff9e985,0.734339,0.195823,0.370090,,
+E2,stocks,lgbm_set10,521375c902,0.619014,0.168835,0.379701,,
+E2,stocks,lgbm_set11,87e14c734b,0.561397,0.146913,0.388691,,
+E2,stocks,lgbm_set12,00fe2d7a6b,0.543700,0.143091,0.387723,,
+E2,stocks,lgbm_set13,7b43b2d740,0.655126,0.170031,0.351050,,
+E2,stocks,lgbm_set14,7f7411c6fa,0.575981,0.155592,0.388581,,
+E2,stocks,lgbm_set15,f5fd6b210a,0.515914,0.132104,0.374371,,
+F0,stocks,S1,b2d9b8f491,0.368288,0.076340,0.361995,,
+F0,stocks,S2,a5972cd26b,0.326846,0.067921,0.303489,,
+F0,stocks,S3,e133b12802,0.513098,0.117535,0.374889,,
+F0,stocks,S4,c01b20c87e,0.640305,0.105043,0.247464,,
+F0,stocks,S5,4930cc7d7d,0.472948,0.113692,0.421482,,
+F0,stocks,S6,1c94977de7,0.675565,0.179321,0.356105,,
+F0,crypto,C1,d002e7a101,0.979379,0.448996,0.562342,,
+F0,crypto,C2,e03e15d1f8,0.989261,0.485240,0.602132,,
+F0,crypto,C3,1be3b081b4,0.674056,0.228785,0.556060,,
+F0,crypto,C4,c3a79f9126,0.827620,0.341421,0.649432,,
+F0,mixed,P1,6be6fc2470,0.934335,0.214778,0.310266,,
+F0,mixed,P2,2bd6e241e0,1.209313,0.410306,0.342518,,
+robustness,stocks,lgbm_inverse_vol: 10 mã,d9713f07e8,0.608037,0.161150,0.376594,,
+robustness,stocks,lgbm_inverse_vol: 20 mã,c9a8569338,0.685165,0.177352,0.366789,,
+robustness,stocks,lgbm_inverse_vol: 50 mã,22c27d2221,0.621930,0.150715,0.325161,,
+robustness,stocks,lgbm_inverse_vol: cân muộn 5 phiên,517f561dc1,0.632360,0.164106,0.380092,,
+robustness,stocks,lgbm_inverse_vol: cân muộn 10 phiên,d26f321d96,0.603160,0.155455,0.370522,,
+robustness,stocks,formula_equal: 10 mã,7eaf0c8334,0.300752,0.070555,0.392610,,
+robustness,stocks,formula_equal: 20 mã,389b5cedc2,0.413536,0.100760,0.425746,,
+robustness,stocks,formula_equal: 50 mã,6d35033755,0.472948,0.113692,0.421482,,
+robustness,stocks,formula_equal: cân muộn 5 phiên,fbad2ed77b,0.398051,0.096995,0.442981,,
+robustness,stocks,formula_equal: cân muộn 10 phiên,d224af9c9f,0.419549,0.103235,0.444652,,
+robustness,crypto,C2: cân thứ Ba,b3459f8ab5,0.992671,0.489590,0.624527,,
+robustness,crypto,C2: cân thứ Năm,b543099bd5,1.001221,0.500334,0.729760,,
+robustness,crypto,formula_equal: cân muộn 7 ngày,76e4f51af6,0.056239,-0.022461,0.628346,,
+robustness,crypto,formula_equal: cân muộn 14 ngày,87e308ac6c,0.243746,0.048112,0.582355,,
+baseline,stocks,equal,424d9d4d84,0.439056,0.092691,0.416573,4ef90a35e8,
+baseline,stocks,inverse_vol,5229f42142,0.443032,0.090796,0.403632,4ef90a35e8,
+baseline,stocks,optimize,e47fb0c487,0.373101,0.073020,0.406009,4ef90a35e8,
+baseline,crypto,equal,424d9d4d84,0.032728,-0.032429,0.689101,a71229e054,
+baseline,crypto,inverse_vol,5229f42142,0.032728,-0.032429,0.689101,a71229e054,
+baseline,crypto,optimize,e47fb0c487,0.093872,0.028996,0.268624,a71229e054,
+E2,stocks,ridge_equal,60e745229f,0.597787,0.143371,0.296607,4ef90a35e8,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+E2,stocks,ridge_inverse_vol,f59c3ae289,0.560407,0.132386,0.300393,4ef90a35e8,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+E2,stocks,ridge_optimize,70de6daff7,0.648861,0.152180,0.305428,4ef90a35e8,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+E2,stocks,lgbm_equal,830286eb5a,0.451974,0.112351,0.373237,4ef90a35e8,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+E2,stocks,lgbm_inverse_vol,6dde792e17,0.506254,0.126389,0.367311,4ef90a35e8,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+E2,stocks,lgbm_optimize,3ac9533828,0.332747,0.077460,0.369869,4ef90a35e8,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+E2,stocks,ridge_set0,a002cbdabb,0.561751,0.133606,0.284341,4ef90a35e8,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+E2,stocks,ridge_set1,9ad445f8db,0.519744,0.122495,0.285039,4ef90a35e8,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+E2,stocks,ridge_set2,be2591d3e3,0.529907,0.125251,0.296607,4ef90a35e8,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+E2,stocks,ridge_set3,3a2f36c20e,0.381360,0.089473,0.320671,4ef90a35e8,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+E2,stocks,lgbm_set4,e55944d8f3,0.819364,0.220865,0.363045,4ef90a35e8,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+E2,stocks,lgbm_set5,79f50ccd1c,0.687569,0.180796,0.367571,4ef90a35e8,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+E2,stocks,lgbm_set6,1076d1730d,0.738201,0.201944,0.365897,4ef90a35e8,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+E2,stocks,lgbm_set7,e37651d527,0.701692,0.184883,0.348860,4ef90a35e8,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+E2,stocks,lgbm_set8,e26e8439f2,0.686217,0.182122,0.387726,4ef90a35e8,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+E2,stocks,lgbm_set9,7d2ff9e985,0.674701,0.175774,0.351702,4ef90a35e8,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+E2,stocks,lgbm_set10,521375c902,0.530256,0.139205,0.379706,4ef90a35e8,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+E2,stocks,lgbm_set11,87e14c734b,0.573821,0.148805,0.387981,4ef90a35e8,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+E2,stocks,lgbm_set12,00fe2d7a6b,0.561347,0.144573,0.368206,4ef90a35e8,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+E2,stocks,lgbm_set13,7b43b2d740,0.561286,0.142188,0.371871,4ef90a35e8,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+E2,stocks,lgbm_set14,7f7411c6fa,0.456572,0.117759,0.404507,4ef90a35e8,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+E2,stocks,lgbm_set15,f5fd6b210a,0.418188,0.102985,0.385689,4ef90a35e8,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+F0,stocks,S1,b2d9b8f491,0.367323,0.076135,0.361995,4ef90a35e8,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+F0,stocks,S2,a5972cd26b,0.339316,0.070261,0.300938,4ef90a35e8,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+F0,stocks,S3,e133b12802,0.507743,0.116450,0.378615,4ef90a35e8,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+F0,stocks,S4,c01b20c87e,0.640305,0.105043,0.247464,4ef90a35e8,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+F0,stocks,S5,4930cc7d7d,0.483278,0.116140,0.415333,4ef90a35e8,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+F0,stocks,S6,1c94977de7,0.597787,0.143371,0.296607,4ef90a35e8,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+F0,stocks,S7,16313f88a1,0.564475,0.139412,0.349418,4ef90a35e8,
+F0,crypto,C1,d002e7a101,0.979379,0.448996,0.562342,a71229e054,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+F0,crypto,C2,e03e15d1f8,0.989261,0.485240,0.602132,a71229e054,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+F0,crypto,C3,1be3b081b4,0.674056,0.228785,0.556060,a71229e054,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+F0,crypto,C4,c3a79f9126,0.827620,0.341421,0.649432,a71229e054,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+F0,mixed,P1,6be6fc2470,0.934335,0.214778,0.310266,99256d7fc2,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+F0,mixed,P2,2bd6e241e0,1.231840,0.386602,0.344221,99256d7fc2,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+F0,mixed,P3,e637d0894d,0.999703,0.178238,0.246159,99256d7fc2,
+robustness,stocks,ridge_optimize: 10 mã,fb7faba674,0.408442,0.096984,0.352850,4ef90a35e8,
+robustness,stocks,ridge_optimize: 20 mã,f7cc939554,0.582858,0.133331,0.302140,4ef90a35e8,
+robustness,stocks,ridge_optimize: 50 mã,64f88276c7,0.574120,0.122655,0.300333,4ef90a35e8,
+robustness,stocks,ridge_optimize: cân muộn 5 phiên,d9375e096a,0.664412,0.157040,0.321898,4ef90a35e8,
+robustness,stocks,ridge_optimize: cân muộn 10 phiên,346150243f,0.665622,0.157408,0.328099,4ef90a35e8,
+robustness,stocks,formula_equal: 10 mã,7eaf0c8334,0.258077,0.058392,0.427971,4ef90a35e8,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+robustness,stocks,formula_equal: 20 mã,389b5cedc2,0.424719,0.103883,0.425746,4ef90a35e8,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+robustness,stocks,formula_equal: 50 mã,6d35033755,0.483278,0.116140,0.415333,4ef90a35e8,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+robustness,stocks,formula_equal: cân muộn 5 phiên,fbad2ed77b,0.462894,0.115623,0.418394,4ef90a35e8,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+robustness,stocks,formula_equal: cân muộn 10 phiên,d224af9c9f,0.488667,0.123186,0.418877,4ef90a35e8,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+robustness,crypto,C2: cân thứ Ba,b3459f8ab5,0.992671,0.489590,0.624527,a71229e054,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+robustness,crypto,C2: cân thứ Năm,b543099bd5,1.001221,0.500334,0.729760,a71229e054,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+robustness,crypto,formula_equal: cân muộn 7 ngày,76e4f51af6,0.056239,-0.022461,0.628346,a71229e054,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+robustness,crypto,formula_equal: cân muộn 14 ngày,87e308ac6c,0.243746,0.048112,0.582355,a71229e054,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+Q1,multi,B-1b0c0b78a5,1b0c0b78a5,0.870417,0.066015,0.060554,,
+Q1,multi,B-04d3934f5f,04d3934f5f,1.045161,0.065353,0.047967,,
+Q1,multi,B-e95eb14ef0,e95eb14ef0,1.034920,0.063463,0.055106,,
+Q1,multi,B-4b272b4318,4b272b4318,1.003585,0.061665,0.056031,,
+Q1,multi,B-c68ba2a451,c68ba2a451,1.016467,0.072184,0.062422,,
+Q1,multi,B-79db5a1034,79db5a1034,1.020044,0.071234,0.068074,,
+Q1,multi,B-74039631dd,74039631dd,1.005037,0.070042,0.068166,,
+Q1,multi,B-16b60c2428,16b60c2428,0.854028,0.066774,0.066094,,
+Q1,multi,B-59e758c3a8,59e758c3a8,1.029382,0.065641,0.054475,,
+Q1,multi,B-9b2ce1cdd9,9b2ce1cdd9,0.994286,0.063255,0.066357,,
+Q1,multi,B-f99cae256c,f99cae256c,0.969287,0.061737,0.066516,,
+Q1,multi,B-41b23a3a37,41b23a3a37,0.997490,0.072408,0.067489,,
+Q1,multi,B-3d82fd9162,3d82fd9162,0.974361,0.070471,0.071393,,
+Q1,multi,B-4f34832bd0,4f34832bd0,0.968263,0.069939,0.069147,,
+Q1,multi,B-922a9c5e88,922a9c5e88,0.830524,0.067715,0.075027,,
+Q1,multi,B-a9cf248616,a9cf248616,0.996766,0.065248,0.060208,,
+Q1,multi,B-6da1096f87,6da1096f87,0.971917,0.063307,0.065349,,
+Q1,multi,B-8f380e687f,8f380e687f,0.933227,0.061494,0.065671,,
+Q1,multi,B-88c94a7976,88c94a7976,0.980055,0.072450,0.067766,,
+Q1,multi,B-e318ee9ea6,e318ee9ea6,0.957419,0.070534,0.068777,,
+Q1,multi,B-a7e3928dbd,a7e3928dbd,0.936701,0.069550,0.068687,,
+Q1,multi,B-856bce82af,856bce82af,0.811772,0.068797,0.077922,,
+Q1,multi,B-17c4fca4d0,17c4fca4d0,0.972503,0.065450,0.066811,,
+Q1,multi,B-6606328701,6606328701,0.967293,0.064331,0.067924,,
+Q1,multi,B-5452ce6621,5452ce6621,0.916072,0.062171,0.068961,,
+Q1,multi,B-2d4ab955e0,2d4ab955e0,0.944131,0.071937,0.073740,,
+Q1,multi,B-826c394642,826c394642,0.945336,0.071250,0.073824,,
+Q1,multi,B-d3ea1eb4b6,d3ea1eb4b6,0.914242,0.069804,0.074244,,
+Q1,multi,B-ecc5895ad3,ecc5895ad3,0.893159,0.070791,0.067018,,
+Q1,multi,B-3ed6cf48be,3ed6cf48be,1.056673,0.068448,0.051650,,
+Q1,multi,B-7e7c9c452b,7e7c9c452b,1.046970,0.066553,0.061726,,
+Q1,multi,B-0ff0281cb1,0ff0281cb1,1.022240,0.064935,0.062718,,
+Q1,multi,B-00d707a617,00d707a617,1.027539,0.075614,0.067133,,
+Q1,multi,B-66d4c38c60,66d4c38c60,1.035257,0.074829,0.073452,,
+Q1,multi,B-9b9a78d934,9b9a78d934,1.020920,0.073655,0.073453,,
+Q1,multi,B-c616c2e3cd,c616c2e3cd,0.877134,0.071637,0.072337,,
+Q1,multi,B-5e4b2c8010,5e4b2c8010,1.030648,0.068292,0.061001,,
+Q1,multi,B-8f22881b97,8f22881b97,1.008920,0.066306,0.069973,,
+Q1,multi,B-8293cede80,8293cede80,0.989243,0.064968,0.070188,,
+Q1,multi,B-dc7424728e,dc7424728e,1.000684,0.075497,0.071834,,
+Q1,multi,B-0089d6210d,0089d6210d,0.986470,0.073750,0.074818,,
+Q1,multi,B-83d689b110,83d689b110,0.980544,0.073190,0.074142,,
+Q1,multi,B-ca0e0059a6,ca0e0059a6,0.855189,0.072768,0.080686,,
+Q1,multi,B-ffdb284817,ffdb284817,1.019888,0.068552,0.066630,,
+Q1,multi,B-6cb439f8af,6cb439f8af,1.001213,0.066807,0.069992,,
+Q1,multi,B-ddbde0ae19,ddbde0ae19,0.962852,0.064957,0.070405,,
+Q1,multi,B-444ba1b448,444ba1b448,0.995342,0.075947,0.072643,,
+Q1,multi,B-fa6665a513,fa6665a513,0.978401,0.074103,0.074736,,
+Q1,multi,B-aefa71e923,aefa71e923,0.965518,0.073351,0.074753,,
+Q1,multi,B-7db5f2644b,7db5f2644b,0.840413,0.074144,0.083793,,
+Q1,multi,B-1946521f02,1946521f02,1.001573,0.068799,0.067477,,
+Q1,multi,B-81fd3e6943,81fd3e6943,1.009217,0.068140,0.070406,,
+Q1,multi,B-2e18323bd8,2e18323bd8,0.950795,0.065695,0.071433,,
+Q1,multi,B-e58400c737,e58400c737,0.975014,0.075858,0.074777,,
+Q1,multi,B-d913352995,d913352995,0.986852,0.075569,0.076644,,
+Q1,multi,B-3162c5eac5,3162c5eac5,0.957343,0.074161,0.076561,,
+Q1,multi,C-1da733913a,1da733913a,0.858042,0.058305,0.111227,,
+Q1,multi,C-b047ca37ad,b047ca37ad,0.987673,0.055347,0.048653,,
+Q1,multi,C-b255bee753,b255bee753,0.984647,0.056674,0.046939,,
+Q1,multi,C-99487a148f,99487a148f,0.811108,0.056887,0.116486,,
+Q1,multi,C-1f6cbc363a,1f6cbc363a,0.934006,0.054144,0.050954,,
+Q1,multi,C-5ac3df430f,5ac3df430f,0.935082,0.055306,0.047078,,
+Q1,multi,C-b2b829cf0c,b2b829cf0c,0.793300,0.056709,0.117801,,
+Q1,multi,C-e11b340ea1,e11b340ea1,0.918168,0.054015,0.052357,,
+Q1,multi,C-fb1ebdc348,fb1ebdc348,0.913635,0.054634,0.046071,,
+Q1,multi,C-32ea706a65,32ea706a65,0.532994,0.065098,0.207638,,
+Q1,multi,C-495d6b73bb,495d6b73bb,0.600271,0.058977,0.086705,,
+Q1,multi,C-9fcb89acbb,9fcb89acbb,0.602265,0.059853,0.099006,,
+Q1,multi,C-06e2985ab6,06e2985ab6,0.640042,0.072510,0.169804,,
+Q1,multi,C-d7e3f18d29,d7e3f18d29,0.794600,0.068377,0.077320,,
+Q1,multi,C-8f3e105370,8f3e105370,0.755914,0.067692,0.076596,,
+Q1,multi,C-6afcfb78c3,6afcfb78c3,0.687073,0.072676,0.136539,,
+Q1,multi,C-be57230993,be57230993,0.695938,0.063861,0.092172,,
+Q1,multi,C-7ed7c4da8c,7ed7c4da8c,0.657086,0.062569,0.092466,,
+Q1,multi,C-a9fff418d0,a9fff418d0,0.891736,0.062811,0.136311,,
+Q1,multi,C-401003172c,401003172c,1.023888,0.058565,0.050904,,
+Q1,multi,C-0803ac6d93,0803ac6d93,1.010098,0.059642,0.049103,,
+Q1,multi,C-cd1dbda8d6,cd1dbda8d6,0.848132,0.061459,0.141059,,
+Q1,multi,C-774b1a26d7,774b1a26d7,0.973034,0.057375,0.055399,,
+Q1,multi,C-4ca6c7216a,4ca6c7216a,0.963955,0.058312,0.049684,,
+Q1,multi,C-cb1c9453bd,cb1c9453bd,0.825959,0.061155,0.143329,,
+Q1,multi,C-2c0b19b17a,2c0b19b17a,0.956955,0.057250,0.056529,,
+Q1,multi,C-7e2098914c,7e2098914c,0.940683,0.057537,0.048891,,
+Q1,multi,C-fde30731a8,fde30731a8,0.547481,0.062893,0.250781,,
+Q1,multi,C-2b1e9c4e03,2b1e9c4e03,0.792022,0.063004,0.096819,,
+Q1,multi,C-59c1648c8a,59c1648c8a,0.742805,0.060167,0.094604,,
+Q1,multi,C-45547f4848,45547f4848,0.610947,0.066473,0.255872,,
+Q1,multi,C-d59cd9e05f,d59cd9e05f,0.887869,0.063903,0.075683,,
+Q1,multi,C-7f9032aef1,7f9032aef1,0.788585,0.058511,0.076102,,
+Q1,multi,C-166b546799,166b546799,0.757332,0.076278,0.249908,,
+Q1,multi,C-4ff24e7776,4ff24e7776,1.031023,0.066972,0.070475,,
+Q1,multi,C-f9111b8fa6,f9111b8fa6,0.899544,0.063756,0.077125,,
+Q1,multi,C-11272a38d0,11272a38d0,0.874948,0.079097,0.213414,,
+Q1,multi,C-5a15fed158,5a15fed158,1.005034,0.070748,0.068449,,
+Q1,multi,C-7396bc1c99,7396bc1c99,1.024930,0.072974,0.065965,,
+Q1,multi,C-16c81ab79b,16c81ab79b,0.842321,0.077538,0.217689,,
+Q1,multi,C-e942492c4e,e942492c4e,0.964430,0.069429,0.073303,,
+Q1,multi,C-69a4018194,69a4018194,0.991744,0.071584,0.064563,,
+Q1,multi,C-9384b23836,9384b23836,0.807834,0.076204,0.222476,,
+Q1,multi,C-678590649d,678590649d,0.938043,0.068707,0.072802,,
+Q1,multi,C-048e805de9,048e805de9,0.959576,0.069902,0.066033,,
+Q1,multi,C-95189d9647,95189d9647,0.564108,0.071069,0.304686,,
+Q1,multi,C-d01437f0af,d01437f0af,0.819830,0.070108,0.089717,,
+Q1,multi,C-2eed8b0106,2eed8b0106,0.767116,0.067164,0.107546,,
+Q1,multi,C-6f22f9dd59,6f22f9dd59,0.641798,0.077692,0.305686,,
+Q1,multi,C-21ee2ddc5f,21ee2ddc5f,0.840337,0.068650,0.100591,,
+Q1,multi,C-b483e33587,b483e33587,0.803867,0.066438,0.093885,,
+Q1,multi,C-1b230ce44d,1b230ce44d,0.668816,0.082227,0.363334,,
+Q1,multi,C-26a6e1bf59,26a6e1bf59,0.966028,0.073985,0.072668,,
+Q1,multi,C-9decfc41dc,9decfc41dc,0.895127,0.071932,0.112905,,
+Q1,crypto,D-52b9ef82f0,52b9ef82f0,0.571496,0.109668,0.285452,,
+Q1,crypto,D-6f3485d6f5,6f3485d6f5,0.473982,0.088247,0.276391,,
+Q1,crypto,D-2527a65bfa,2527a65bfa,0.777439,0.249484,0.421121,,
+Q1,crypto,D-7329d71934,7329d71934,0.664986,0.200046,0.415084,,
+Q1,crypto,D-50913309ac,50913309ac,0.566696,0.107664,0.300251,,
+Q1,crypto,D-7db605090e,7db605090e,0.491673,0.090994,0.294196,,
+Q1,crypto,D-90209cc461,90209cc461,0.765583,0.242270,0.475297,,
+Q1,crypto,D-8bbc2d7a91,8bbc2d7a91,0.624360,0.183132,0.480852,,
+Q1,crypto,D-2e21474e05,2e21474e05,0.730144,0.137700,0.295454,,
+Q1,crypto,D-886e985aba,886e985aba,0.642349,0.119088,0.280168,,
+Q1,crypto,D-f9e156a476,f9e156a476,0.883928,0.289204,0.470952,,
+Q1,crypto,D-cc6ebeb22c,cc6ebeb22c,0.709184,0.217589,0.501664,,
+Q1,crypto,D-609f7298df,609f7298df,1.003056,0.231136,0.302592,,
+Q1,crypto,D-6ef023a8f3,6ef023a8f3,0.874419,0.187273,0.278018,,
+Q1,crypto,D-a607219872,a607219872,1.127449,0.438876,0.399775,,
+Q1,crypto,D-d6a2a1498b,d6a2a1498b,1.064253,0.400420,0.395559,,
+Q1,crypto,D-48f18d2245,48f18d2245,0.992243,0.221682,0.306514,,
+Q1,crypto,D-44d94d1158,44d94d1158,0.828294,0.172018,0.294066,,
+Q1,crypto,D-4ec4e4e9ae,4ec4e4e9ae,1.070374,0.401269,0.446953,,
+Q1,crypto,D-569b03ffd7,569b03ffd7,0.995006,0.360374,0.447946,,
+Q1,crypto,D-4aafa6c5ab,4aafa6c5ab,1.068686,0.233868,0.298272,,
+Q1,crypto,D-2e3f1826a9,2e3f1826a9,0.893183,0.181957,0.281443,,
+Q1,crypto,D-e0a739a20b,e0a739a20b,1.031522,0.376381,0.491918,,
+Q1,crypto,D-9bc4789f7d,9bc4789f7d,0.946771,0.336271,0.507623,,
+Q1,crypto,D-a89736e828,a89736e828,0.989915,0.227345,0.257524,,
+Q1,crypto,D-2853a2c7ae,2853a2c7ae,0.714975,0.148434,0.230588,,
+Q1,crypto,D-d3672a31c5,d3672a31c5,1.114777,0.436288,0.346038,,
+Q1,crypto,D-a632dee64a,a632dee64a,0.884644,0.310683,0.338796,,
+Q1,crypto,D-785da795d5,785da795d5,1.035405,0.231616,0.239722,,
+Q1,crypto,D-29c6792ede,29c6792ede,0.708179,0.143575,0.250283,,
+Q1,crypto,D-623a79cfc3,623a79cfc3,1.091326,0.414784,0.384291,,
+Q1,crypto,D-47b8ff2909,47b8ff2909,0.876314,0.300724,0.384014,,
+Q1,crypto,D-d34892a5a7,d34892a5a7,1.127523,0.246080,0.246557,,
+Q1,crypto,D-fd53fee741,fd53fee741,0.769827,0.152313,0.255487,,
+Q1,crypto,D-c04c1290b0,c04c1290b0,1.050377,0.387272,0.439581,,
+Q1,crypto,D-f867bf78d5,f867bf78d5,0.813229,0.271329,0.461196,,
+Q1,multi,E-bbc719433c,bbc719433c,0.727863,0.050262,0.079807,,
+Q1,multi,E-40fadba358,40fadba358,0.583301,0.056711,0.126376,,
+Q1,multi,E-600e1c6b5a,600e1c6b5a,0.780253,0.052865,0.078137,,
+Q1,multi,E-91710895c1,91710895c1,0.595009,0.056290,0.095597,,
+Q1,multi,E-ea80b09082,ea80b09082,0.823259,0.053426,0.061421,,
+Q1,multi,E-fc560f685b,fc560f685b,0.558467,0.057526,0.119359,,
+Q1,multi,E-91ccfc8871,91ccfc8871,0.810487,0.054412,0.059430,,
+Q1,multi,E-5b93027912,5b93027912,0.666313,0.059265,0.080231,,
+Q1,multi,E-64b772f799,64b772f799,0.725472,0.053177,0.103615,,
+Q1,multi,E-cd5cd50f2c,cd5cd50f2c,0.620191,0.058542,0.122574,,
+Q1,multi,E-45fe44b398,45fe44b398,0.769571,0.055915,0.105810,,
+Q1,multi,E-33ddc24d18,33ddc24d18,0.550345,0.054232,0.113879,,
+Q1,multi,E-b8aa1be9b3,b8aa1be9b3,0.785003,0.055762,0.067780,,
+Q1,multi,E-6339f6a41f,6339f6a41f,0.581050,0.063262,0.182058,,
+Q1,multi,E-4c61c28c3a,4c61c28c3a,0.605946,0.050095,0.103356,,
+Q1,multi,E-47b8b4305b,47b8b4305b,0.583831,0.058628,0.102829,,
+Q2,multi,B-3ed6cf48be,3ed6cf48be,0.385804,0.023979,0.064608,,
+Q2,multi,B-66d4c38c60,66d4c38c60,0.347527,0.024671,0.084211,,
+Q2,multi,C-4ff24e7776,4ff24e7776,0.429731,0.021828,0.040254,,
+Q2,multi,C-7396bc1c99,7396bc1c99,0.707706,0.035681,0.049317,,
+Q2,multi,E-ea80b09082,ea80b09082,0.676274,0.032027,0.047230,,
+Q2,multi,E-91ccfc8871,91ccfc8871,0.743633,0.032707,0.040484,,
+Q2,crypto,D-a607219872,a607219872,0.230526,0.061604,0.454466,,
+Q2,crypto,D-d34892a5a7,d34892a5a7,0.000426,0.016647,0.374031,,
+Q1,factor,G1-c9d5ad9846,c9d5ad9846,0.477690,0.118927,0.537754,,
+Q1,factor,G3-36711c58d7,36711c58d7,0.424916,0.109001,0.542008,,
+Q1,factor,G4-91ecc3b026,91ecc3b026,0.485278,0.119349,0.519800,,
+Q1,factor,G5-f76f92a2a0,f76f92a2a0,0.700245,0.097261,0.309503,,
+Q2,factor,G5-f76f92a2a0,f76f92a2a0,0.896188,0.078147,0.109917,,
+Q2,factor,G4-91ecc3b026,91ecc3b026,0.736446,0.107310,0.201147,,
+V2,stocks,V5,e5e46d530d,0.801741,0.126731,0.216369,631812ec61,
+V2,stocks,V1,6b7c2d5485,0.472097,0.094432,0.308328,631812ec61,
+V2,stocks,V2,5258288c53,0.558011,0.118955,0.327656,631812ec61,
+V2,stocks,V3,f020579c37,0.558149,0.111400,0.318103,631812ec61,
+V2,stocks,V4,f1be11c667,0.700938,0.141603,0.331217,631812ec61,
+V2,stocks,V6,df36c7e91c,0.718883,0.113983,0.214232,631812ec61,
+V2,stocks,V1_khong_moi,1ec3409cf8,0.735753,0.150638,0.268155,631812ec61,
+V2,stocks,V2_khong_moi,49f1c87045,0.632709,0.132873,0.301142,631812ec61,
+V2,stocks,V3_khong_moi,999fd027d8,0.539892,0.112167,0.353230,631812ec61,
+V2,stocks,V4_khong_moi,f7dac19ec3,0.730676,0.148896,0.356574,631812ec61,
+V2,stocks,V6_khong_moi,6f82c46ea9,0.776958,0.122740,0.227620,631812ec61,
+V2,stocks,V12_ridge_set0,23052a17f9,0.568753,0.121169,0.302504,631812ec61,
+V2,stocks,V12_ridge_set1,c4fa7e52f7,0.557159,0.118588,0.302320,631812ec61,
+V2,stocks,V12_ridge_set2,44a223fed3,0.537351,0.113686,0.284974,631812ec61,
+V2,stocks,V12_ridge_set3,59ea349262,0.564285,0.119489,0.286621,631812ec61,
+V2,stocks,V12_lgbm_set4,789bb915a5,0.522856,0.115493,0.365885,631812ec61,
+V2,stocks,V12_lgbm_set5,98153255e9,0.527449,0.116922,0.343449,631812ec61,
+V2,stocks,V12_lgbm_set6,536e16758b,0.569600,0.127973,0.365813,631812ec61,
+V2,stocks,V12_lgbm_set7,98c650b2c8,0.574818,0.127060,0.316387,631812ec61,
+V2,stocks,V12_lgbm_set8,7098b2322f,0.564406,0.126704,0.336721,631812ec61,
+V2,stocks,V12_lgbm_set9,89730e6f7a,0.433626,0.095172,0.370485,631812ec61,
+V2,stocks,V12_lgbm_set10,3c0afcf807,0.425690,0.096589,0.391172,631812ec61,
+V2,stocks,V12_lgbm_set11,c1df555ea1,0.483175,0.106584,0.346470,631812ec61,
+V2,stocks,V12_lgbm_set12,5d29b9eac2,0.520430,0.116567,0.354713,631812ec61,
+V2,stocks,V12_lgbm_set13,2e5021889d,0.358078,0.077711,0.337905,631812ec61,
+V2,stocks,V12_lgbm_set14,fc92461bb2,0.351991,0.078737,0.409423,631812ec61,
+V2,stocks,V12_lgbm_set15,ce896ec578,0.545969,0.123462,0.368178,631812ec61,
+V2,stocks,V3_ridge_set0,3725f7149e,0.494447,0.105598,0.332815,631812ec61,
+V2,stocks,V3_ridge_set1,64953727da,0.501244,0.106820,0.320957,631812ec61,
+V2,stocks,V3_ridge_set2,422ee2a92f,0.483763,0.102605,0.301938,631812ec61,
+V2,stocks,V3_ridge_set3,178863e287,0.512255,0.107883,0.288532,631812ec61,
+V2,stocks,V3_lgbm_set4,b68d5a3cd2,0.518653,0.115016,0.389795,631812ec61,
+V2,stocks,V3_lgbm_set5,dfeb77a821,0.557947,0.127618,0.402556,631812ec61,
+V2,stocks,V3_lgbm_set6,c3938c05e3,0.617179,0.142625,0.426250,631812ec61,
+V2,stocks,V3_lgbm_set7,e35827f2de,0.587820,0.134868,0.412028,631812ec61,
+V2,stocks,V3_lgbm_set8,a00c6fea08,0.694706,0.161874,0.371213,631812ec61,
+V2,stocks,V3_lgbm_set9,ce74be90d0,0.565224,0.128091,0.397778,631812ec61,
+V2,stocks,V3_lgbm_set10,85cd99febf,0.454606,0.105741,0.479512,631812ec61,
+V2,stocks,V3_lgbm_set11,f21a34dcbe,0.298863,0.065099,0.436420,631812ec61,
+V2,stocks,V3_lgbm_set12,3b8f9dd0ae,0.506261,0.117428,0.438387,631812ec61,
+V2,stocks,V3_lgbm_set13,768ab07148,0.368672,0.081030,0.415643,631812ec61,
+V2,stocks,V3_lgbm_set14,f59cd56baf,0.416683,0.098529,0.530552,631812ec61,
+V2,stocks,V3_lgbm_set15,e80a320309,0.330948,0.072839,0.443584,631812ec61,
+V2,stocks,V12_ridge_set0_khong_moi,2210bcc974,0.511095,0.110318,0.325923,631812ec61,
+V2,stocks,V12_ridge_set1_khong_moi,ba1f5b654a,0.475786,0.102186,0.325923,631812ec61,
+V2,stocks,V12_ridge_set2_khong_moi,3c0e184930,0.523679,0.112008,0.311300,631812ec61,
+V2,stocks,V12_ridge_set3_khong_moi,fca2a636b0,0.520221,0.110950,0.290744,631812ec61,
+V2,stocks,V12_lgbm_set4_khong_moi,998879c2c9,0.769195,0.178827,0.336195,631812ec61,
+V2,stocks,V12_lgbm_set5_khong_moi,5392c41970,0.820514,0.192489,0.357628,631812ec61,
+V2,stocks,V12_lgbm_set6_khong_moi,854443311d,0.695375,0.159430,0.357355,631812ec61,
+V2,stocks,V12_lgbm_set7_khong_moi,dd8136ce7d,0.629888,0.143541,0.358135,631812ec61,
+V2,stocks,V12_lgbm_set8_khong_moi,06a6b167b8,0.653078,0.150025,0.350937,631812ec61,
+V2,stocks,V12_lgbm_set9_khong_moi,f61ff34900,0.594767,0.134448,0.358073,631812ec61,
+V2,stocks,V12_lgbm_set10_khong_moi,8aac0d8d3d,0.491814,0.112831,0.436507,631812ec61,
+V2,stocks,V12_lgbm_set11_khong_moi,1cd617a308,0.632799,0.148507,0.404183,631812ec61,
+V2,stocks,V12_lgbm_set12_khong_moi,f14e5cfe16,0.617426,0.144637,0.388626,631812ec61,
+V2,stocks,V12_lgbm_set13_khong_moi,6b61939660,0.687010,0.156324,0.384970,631812ec61,
+V2,stocks,V12_lgbm_set14_khong_moi,d2937f3c5a,0.482474,0.110972,0.463585,631812ec61,
+V2,stocks,V12_lgbm_set15_khong_moi,e49053ebe5,0.564476,0.128065,0.388645,631812ec61,
+V2,stocks,V3_ridge_set0_khong_moi,335753a62c,0.482078,0.105439,0.348274,631812ec61,
+V2,stocks,V3_ridge_set1_khong_moi,c6ca7bf4f7,0.433432,0.094170,0.356216,631812ec61,
+V2,stocks,V3_ridge_set2_khong_moi,1e6a9845c3,0.444058,0.096200,0.347493,631812ec61,
+V2,stocks,V3_ridge_set3_khong_moi,40663d2b04,0.516052,0.111818,0.319160,631812ec61,
+V2,stocks,V3_lgbm_set4_khong_moi,714e6a7772,0.595421,0.132741,0.335032,631812ec61,
+V2,stocks,V3_lgbm_set5_khong_moi,78f14d6b84,0.750278,0.173829,0.365067,631812ec61,
+V2,stocks,V3_lgbm_set6_khong_moi,af78405f34,0.638523,0.144226,0.371320,631812ec61,
+V2,stocks,V3_lgbm_set7_khong_moi,50e993bb7d,0.578105,0.129732,0.347993,631812ec61,
+V2,stocks,V3_lgbm_set8_khong_moi,686b35c502,0.701366,0.158422,0.365438,631812ec61,
+V2,stocks,V3_lgbm_set9_khong_moi,d75e7cb5d9,0.615533,0.139668,0.353830,631812ec61,
+V2,stocks,V3_lgbm_set10_khong_moi,97d3bddbeb,0.546725,0.124549,0.387242,631812ec61,
+V2,stocks,V3_lgbm_set11_khong_moi,0f5d7b75e1,0.526660,0.118116,0.346916,631812ec61,
+V2,stocks,V3_lgbm_set12_khong_moi,d6daf62db6,0.553855,0.128935,0.416035,631812ec61,
+V2,stocks,V3_lgbm_set13_khong_moi,76e1d7fbe1,0.517347,0.114450,0.350003,631812ec61,
+V2,stocks,V3_lgbm_set14_khong_moi,c4edd0c640,0.512953,0.119537,0.437812,631812ec61,
+V2,stocks,V3_lgbm_set15_khong_moi,79f00a4fe5,0.557854,0.126213,0.364329,631812ec61,
+V2,stocks,D31_ridge_cu_tren_bang_v2,95c48c3df5,0.600773,0.139902,0.320560,631812ec61,
+Q1,carry,H1-7566a46963,7566a46963,1.959081,0.136529,0.091826,,
+Q1,carry,H2-41a9081683,41a9081683,1.900795,0.132284,0.090992,,
+Q1,carry,H3-c4d9e19c29,c4d9e19c29,2.658107,0.130069,0.050280,,
+Q2,carry,H3-c4d9e19c29,c4d9e19c29,-1.720999,0.014031,0.028119,,
+Q2,carry,H1-7566a46963,7566a46963,0.790498,0.042334,0.006884,,
+Q1,events,I1-fe689878a7,fe689878a7,0.449199,0.094116,0.552588,,
+Q1,events,I2-f0188161a9,f0188161a9,0.727902,0.099265,0.214571,,
+Q2,events,I1-fe689878a7,fe689878a7,0.733436,0.112023,0.220751,,
+Q2,events,I2-f0188161a9,f0188161a9,0.813020,0.117878,0.202203,,
+N,methods,N6-markov,dang-ky,0.525215,0.076093,0.336512,8065fd6f57,
+N,methods,N6-ma200,dang-ky,0.456723,0.066997,0.270172,8065fd6f57,
+N,methods,N2-lw,dang-ky,,,,8065fd6f57,
+N,methods,N2-mp,dang-ky,,,,8065fd6f57,
+N,methods,N2-pca,dang-ky,,,,8065fd6f57,
+N,methods,N4-res_mom,dang-ky,,,,8065fd6f57,
+N,methods,N4-ou_reversal,dang-ky,,,,8065fd6f57,
+N,methods,N4-kalman,dang-ky,,,,8065fd6f57,
+N,methods,N4-low_idio,dang-ky,,,,8065fd6f57,
+N,methods,N4-sue_eps,dang-ky,,,,8065fd6f57,
+N,methods,N4-rev_growth,dang-ky,,,,8065fd6f57,
+N,methods,N4-margin_up,dang-ky,,,,8065fd6f57,
+N,methods,N4-elastic,dang-ky,,,,8065fd6f57,
+N,methods,N5-static,dang-ky,0.297063,0.006834,0.058361,8065fd6f57,
+N,methods,N5-kalman,dang-ky,-0.015155,-0.000740,0.076976,8065fd6f57,
+N,methods,N3-inverse_vol,dang-ky,0.155312,0.035611,0.328606,8065fd6f57,
+N,methods,N3-erc,dang-ky,0.139975,0.032932,0.331815,8065fd6f57,
+N,methods,N3-hrp,dang-ky,0.176131,0.039376,0.333939,8065fd6f57,
+N,methods,N3-min_variance,dang-ky,0.127003,0.030834,0.338205,8065fd6f57,
+N,methods,N3-min_cvar,dang-ky,0.199306,0.043504,0.339091,8065fd6f57,
+N,methods,N7-a,dang-ky,0.363776,0.058961,0.321898,8065fd6f57,
+N,methods,N7-b,dang-ky,0.599677,0.108124,0.321898,8065fd6f57,
+N,methods,N7-c,dang-ky,0.815179,0.150191,0.298443,8065fd6f57,
+N,methods,N7-d,dang-ky,0.766695,0.138219,0.305477,8065fd6f57,
+baseline,stocks,equal,424d9d4d84,0.439056,0.092691,0.416573,04061da4c3,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+baseline,stocks,inverse_vol,5229f42142,0.443032,0.090796,0.403632,04061da4c3,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+baseline,stocks,optimize,e47fb0c487,0.373100,0.073020,0.406009,04061da4c3,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+baseline,crypto,equal,424d9d4d84,0.032728,-0.032429,0.689101,ca0baaa3cf,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+baseline,crypto,inverse_vol,5229f42142,0.032728,-0.032429,0.689101,ca0baaa3cf,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+baseline,crypto,optimize,e47fb0c487,0.093872,0.028996,0.268624,ca0baaa3cf,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+E2,stocks,ridge_equal,60e745229f,0.597787,0.143371,0.296607,04061da4c3,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+E2,stocks,ridge_inverse_vol,f59c3ae289,0.560407,0.132386,0.300393,04061da4c3,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+E2,stocks,ridge_optimize,70de6daff7,0.648861,0.152180,0.305428,04061da4c3,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+E2,stocks,lgbm_equal,830286eb5a,0.360276,0.087139,0.357868,04061da4c3,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+E2,stocks,lgbm_inverse_vol,6dde792e17,0.399856,0.097536,0.371775,04061da4c3,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+E2,stocks,lgbm_optimize,3ac9533828,0.394527,0.094280,0.353828,04061da4c3,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+E2,stocks,ridge_set0,a002cbdabb,0.561751,0.133606,0.284341,04061da4c3,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+E2,stocks,ridge_set1,9ad445f8db,0.519744,0.122495,0.285039,04061da4c3,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+E2,stocks,ridge_set2,be2591d3e3,0.529907,0.125251,0.296607,04061da4c3,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+E2,stocks,ridge_set3,3a2f36c20e,0.381360,0.089473,0.320671,04061da4c3,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+E2,stocks,lgbm_set4,e55944d8f3,0.829776,0.222943,0.347234,04061da4c3,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+E2,stocks,lgbm_set5,79f50ccd1c,0.784795,0.210277,0.361251,04061da4c3,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+E2,stocks,lgbm_set6,1076d1730d,0.614651,0.159296,0.386153,04061da4c3,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+E2,stocks,lgbm_set7,e37651d527,0.808953,0.216425,0.364619,04061da4c3,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+E2,stocks,lgbm_set8,e26e8439f2,0.658905,0.174450,0.387790,04061da4c3,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+E2,stocks,lgbm_set9,7d2ff9e985,0.618094,0.159283,0.372574,04061da4c3,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+E2,stocks,lgbm_set10,521375c902,0.462665,0.118262,0.406821,04061da4c3,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+E2,stocks,lgbm_set11,87e14c734b,0.447632,0.112467,0.395237,04061da4c3,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+E2,stocks,lgbm_set12,00fe2d7a6b,0.481924,0.123166,0.384962,04061da4c3,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+E2,stocks,lgbm_set13,7b43b2d740,0.512049,0.128196,0.385716,04061da4c3,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+E2,stocks,lgbm_set14,7f7411c6fa,0.462217,0.119639,0.381021,04061da4c3,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+E2,stocks,lgbm_set15,f5fd6b210a,0.571202,0.146989,0.378290,04061da4c3,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+F0,stocks,S1,b2d9b8f491,0.367323,0.076135,0.361995,04061da4c3,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+F0,stocks,S2,a5972cd26b,0.339316,0.070261,0.300938,04061da4c3,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+F0,stocks,S3,e133b12802,0.507743,0.116450,0.378615,04061da4c3,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+F0,stocks,S4,c01b20c87e,0.640305,0.105043,0.247464,04061da4c3,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+F0,stocks,S5,4930cc7d7d,0.483278,0.116140,0.415333,04061da4c3,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+F0,stocks,S6,1c94977de7,0.597787,0.143371,0.296607,04061da4c3,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+F0,stocks,S7,16313f88a1,0.406942,0.097496,0.333859,04061da4c3,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+F0,crypto,C1,d002e7a101,0.979379,0.448996,0.562342,ca0baaa3cf,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+F0,crypto,C2,e03e15d1f8,0.989261,0.485240,0.602132,ca0baaa3cf,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+F0,crypto,C3,1be3b081b4,0.674056,0.228785,0.556060,ca0baaa3cf,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+F0,crypto,C4,c3a79f9126,0.827620,0.341421,0.649432,ca0baaa3cf,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+F0,mixed,P1,6be6fc2470,0.934335,0.214778,0.310266,8065fd6f57,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+F0,mixed,P2,2bd6e241e0,1.231840,0.386603,0.344221,8065fd6f57,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+F0,mixed,P3,e637d0894d,0.999703,0.178238,0.246159,8065fd6f57,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+robustness,stocks,ridge_optimize: 10 mã,fb7faba674,0.408442,0.096984,0.352850,04061da4c3,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+robustness,stocks,ridge_optimize: 20 mã,f7cc939554,0.582859,0.133331,0.302141,04061da4c3,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+robustness,stocks,ridge_optimize: 50 mã,64f88276c7,0.574119,0.122655,0.300333,04061da4c3,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+robustness,stocks,ridge_optimize: cân muộn 5 phiên,d9375e096a,0.664412,0.157040,0.321899,04061da4c3,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+robustness,stocks,ridge_optimize: cân muộn 10 phiên,346150243f,0.665622,0.157408,0.328099,04061da4c3,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+robustness,stocks,formula_equal: 10 mã,7eaf0c8334,0.258078,0.058393,0.427971,04061da4c3,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+robustness,stocks,formula_equal: 20 mã,389b5cedc2,0.424719,0.103883,0.425746,04061da4c3,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+robustness,stocks,formula_equal: 50 mã,6d35033755,0.483278,0.116140,0.415333,04061da4c3,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+robustness,stocks,formula_equal: cân muộn 5 phiên,fbad2ed77b,0.462894,0.115623,0.418394,04061da4c3,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+robustness,stocks,formula_equal: cân muộn 10 phiên,d224af9c9f,0.488667,0.123186,0.418877,04061da4c3,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+robustness,crypto,C2: cân thứ Ba,b3459f8ab5,0.992671,0.489590,0.624527,ca0baaa3cf,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+robustness,crypto,C2: cân thứ Năm,b543099bd5,1.001221,0.500334,0.729760,ca0baaa3cf,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+robustness,crypto,formula_equal: cân muộn 7 ngày,76e4f51af6,0.056239,-0.022461,0.628346,ca0baaa3cf,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+robustness,crypto,formula_equal: cân muộn 14 ngày,87e308ac6c,0.243746,0.048112,0.582355,ca0baaa3cf,"chạy lại (dữ liệu đổi), không tính thêm lần thử"
+L,stocks,L1a_US_top10,top10,0.382028,0.091831,0.820418,,mọi lần chạy ở report/lab/lich-su/trials.csv
+L,stocks,L1a_US_top20,top20,0.388417,0.093786,0.828456,,mọi lần chạy ở report/lab/lich-su/trials.csv
+L,stocks,L1a_US_top30,top30,0.392449,0.095034,0.830416,,mọi lần chạy ở report/lab/lich-su/trials.csv
+L,stocks,L1a_Developed_ex_US_big,big,0.254004,0.055330,0.557908,,mọi lần chạy ở report/lab/lich-su/trials.csv
+L,stocks,L1a_Developed_ex_US_me5,me5,0.249638,0.054651,0.558057,,mọi lần chạy ở report/lab/lich-su/trials.csv
+L,stocks,L1a_Europe_big,big,0.334165,0.070475,0.585365,,mọi lần chạy ở report/lab/lich-su/trials.csv
+L,stocks,L1a_Europe_me5,me5,0.329482,0.069581,0.580667,,mọi lần chạy ở report/lab/lich-su/trials.csv
+L,stocks,L1a_Japan_big,big,0.070425,0.021536,0.599251,,mọi lần chạy ở report/lab/lich-su/trials.csv
+L,stocks,L1a_Japan_me5,me5,0.072115,0.021729,0.630267,,mọi lần chạy ở report/lab/lich-su/trials.csv
+L,stocks,L1a_Asia_Pacific_ex_Japan_big,big,0.384397,0.085358,0.589418,,mọi lần chạy ở report/lab/lich-su/trials.csv
+L,stocks,L1a_Asia_Pacific_ex_Japan_me5,me5,0.383493,0.085198,0.575559,,mọi lần chạy ở report/lab/lich-su/trials.csv
+L,stocks,L1b_da_tang,"{""momentum"": 1.0} phi x2",0.471497,0.130584,0.422695,,mọi lần chạy ở report/lab/lich-su/trials.csv
+L,stocks,L1b_loi_nhuan,"{""profit"": 1.0} phi x2",0.394523,0.111944,0.481153,,mọi lần chạy ở report/lab/lich-su/trials.csv
+L,stocks,L1b_gia_tri,Asia_Pacific_ex_Japan phi x2,0.424353,0.101929,0.605722,,mọi lần chạy ở report/lab/lich-su/trials.csv
+L,stocks,L1b_than_trong,"{""invest"": 1.0} phi x2",0.495731,0.128409,0.383225,,mọi lần chạy ở report/lab/lich-su/trials.csv
+L,stocks,L1b_da_tang+loi_nhuan,"{""momentum"": 0.5, ""profit"": 0.5} phi x2",0.444082,0.121757,0.446461,,mọi lần chạy ở report/lab/lich-su/trials.csv
+L,stocks,L1b_ca_bon,Asia_Pacific_ex_Japan phi x2,0.428452,0.093371,0.582028,,mọi lần chạy ở report/lab/lich-su/trials.csv
+L,stocks,L1b_50tt+da_tang+loi_nhuan,"{""momentum"": 0.25, ""profit"": 0.25, ""market"": 0.5} phi x2",0.411371,0.114930,0.455736,,mọi lần chạy ở report/lab/lich-su/trials.csv
+L,stocks,L1b_50tt+ca_bon,"{""momentum"": 0.125, ""profit"": 0.125, ""value"": 0.125, ""invest"": 0.125, ""market"": 0.5} phi x2",0.438047,0.118290,0.427311,,mọi lần chạy ở report/lab/lich-su/trials.csv
+L,stocks,L1b_gia_tri_o_5x5_tot_nhat,Asia_Pacific_ex_Japan lân cận,0.355983,0.087876,0.653460,,mọi lần chạy ở report/lab/lich-su/trials.csv
+L,stocks,L1b_gia_tri_o_5x5_hai_tot_nhat,Asia_Pacific_ex_Japan lân cận,0.389961,0.091670,0.563752,,mọi lần chạy ở report/lab/lich-su/trials.csv
+L,stocks,L1b_gia_tri_can_lai_12_thang,Asia_Pacific_ex_Japan lân cận,0.441786,0.106384,0.603478,,mọi lần chạy ở report/lab/lich-su/trials.csv
+L,stocks,L1b_gia_tri_them_20%_thi_truong,Asia_Pacific_ex_Japan lân cận,0.438181,0.103053,0.602646,,mọi lần chạy ở report/lab/lich-su/trials.csv
+L,stocks,L1b_ca_bon_o_5x5_tot_nhat,Asia_Pacific_ex_Japan lân cận,0.435117,0.095481,0.553775,,mọi lần chạy ở report/lab/lich-su/trials.csv
+L,stocks,L1b_ca_bon_o_5x5_hai_tot_nhat,Asia_Pacific_ex_Japan lân cận,0.438196,0.094780,0.559247,,mọi lần chạy ở report/lab/lich-su/trials.csv
+L,stocks,L1b_ca_bon_can_lai_12_thang,Asia_Pacific_ex_Japan lân cận,0.460432,0.100038,0.577551,,mọi lần chạy ở report/lab/lich-su/trials.csv
+L,stocks,L1b_ca_bon_them_20%_thi_truong,Asia_Pacific_ex_Japan lân cận,0.449202,0.097817,0.582755,,mọi lần chạy ở report/lab/lich-su/trials.csv
+L,stocks,L1b_ca_bon_bo_momentum,Asia_Pacific_ex_Japan lân cận,0.449816,0.098072,0.570376,,mọi lần chạy ở report/lab/lich-su/trials.csv
+L,stocks,L1b_ca_bon_bo_profit,Asia_Pacific_ex_Japan lân cận,0.464493,0.102789,0.568051,,mọi lần chạy ở report/lab/lich-su/trials.csv
+L,stocks,L1b_ca_bon_bo_value,Asia_Pacific_ex_Japan lân cận,0.452876,0.096920,0.570211,,mọi lần chạy ở report/lab/lich-su/trials.csv
+L,stocks,L1b_ca_bon_bo_invest,Asia_Pacific_ex_Japan lân cận,0.465089,0.102571,0.603980,,mọi lần chạy ở report/lab/lich-su/trials.csv
+L,stocks,L1c_dt_1,VWforce tat_ca top 1/3,0.871459,0.041162,0.077480,,mọi lần chạy ở report/lab/lich-su/trials.csv
+L,stocks,L1c_dt_12,ME20 cong_bo top 1/3,0.443658,0.029451,0.142898,,mọi lần chạy ở report/lab/lich-su/trials.csv
+L,stocks,L1c_ridge_100,VWforce tat_ca top 1/3,1.220547,0.056238,0.066805,,mọi lần chạy ở report/lab/lich-su/trials.csv
+L,stocks,L1c_ridge_10000,ME20 cong_bo top 1/3,0.418291,0.021379,0.135253,,mọi lần chạy ở report/lab/lich-su/trials.csv
+L,stocks,L1c_mlp_16,VWforce tat_ca top 1/3,1.314646,0.057268,0.048859,,mọi lần chạy ở report/lab/lich-su/trials.csv
+L,stocks,L1c_mlp_32_16,ME20 cong_bo top 1/3,0.462412,0.024347,0.127821,,mọi lần chạy ở report/lab/lich-su/trials.csv
+L,stocks,L3a-har,har,,,,,mọi lần chạy ở report/lab/bien-dong/trials.csv
+L,stocks,L3a-loghar_r,loghar,,,,,mọi lần chạy ở report/lab/bien-dong/trials.csv
+L,stocks,L3a-loghar_g,loghar,,,,,mọi lần chạy ở report/lab/bien-dong/trials.csv
+L,stocks,L3a-lev_level,harlev,,,,,mọi lần chạy ở report/lab/bien-dong/trials.csv
+L,stocks,L3a-lev_log,harlev,,,,,mọi lần chạy ở report/lab/bien-dong/trials.csv
+L,stocks,L3a-lev_log_g,harlev,,,,,mọi lần chạy ở report/lab/bien-dong/trials.csv
+L,stocks,L3a-vix_level,harvix,,,,,mọi lần chạy ở report/lab/bien-dong/trials.csv
+L,stocks,L3a-vix_log,harvix,,,,,mọi lần chạy ở report/lab/bien-dong/trials.csv
+L,stocks,L3a-vix_log_g,harvix,,,,,mọi lần chạy ở report/lab/bien-dong/trials.csv
+L,stocks,L3a-vix_log_g_lev,harvix,,,,,mọi lần chạy ở report/lab/bien-dong/trials.csv
+L,stocks,L3a-gjr_all,gjr,,,,,mọi lần chạy ở report/lab/bien-dong/trials.csv
+L,stocks,L3a-gjr_1000,gjr,,,,,mọi lần chạy ở report/lab/bien-dong/trials.csv
+L,stocks,L3a-lgb_r_7,lgb,,,,,mọi lần chạy ở report/lab/bien-dong/trials.csv
+L,stocks,L3a-lgb_r_31,lgb,,,,,mọi lần chạy ở report/lab/bien-dong/trials.csv
+L,stocks,L3a-lgb_f_7,lgb,,,,,mọi lần chạy ở report/lab/bien-dong/trials.csv
+L,stocks,L3a-lgb_f_31,lgb,,,,,mọi lần chạy ở report/lab/bien-dong/trials.csv
+L,stocks,L3a-lstm_r,lstm,,,,,mọi lần chạy ở report/lab/bien-dong/trials.csv
+L,stocks,L3a-lstm_f,lstm,,,,,mọi lần chạy ở report/lab/bien-dong/trials.csv
+L,stocks,L3a-har_web,web,,,,,mọi lần chạy ở report/lab/bien-dong/trials.csv
+L,stocks,L3a-avg,avg,,,,,mọi lần chạy ở report/lab/bien-dong/trials.csv
+L,stocks,L3b-block_10y,lai gia dinh lich_su,,,,,mọi lần chạy ở report/lab/bien-dong/trials.csv
+L,stocks,L3b-block_all,lai gia dinh lich_su,,,,,mọi lần chạy ở report/lab/bien-dong/trials.csv
+L,stocks,L3b-fhs_direct,lai gia dinh lich_su,,,,,mọi lần chạy ở report/lab/bien-dong/trials.csv
+L,stocks,L3b-fhs_gjr,lai gia dinh lich_su,,,,,mọi lần chạy ở report/lab/bien-dong/trials.csv
+L,stocks,L3b-normal_gjr,lai gia dinh lich_su,,,,,mọi lần chạy ở report/lab/bien-dong/trials.csv
+L,stocks,L3b-normal_har,lai gia dinh lich_su,,,,,mọi lần chạy ở report/lab/bien-dong/trials.csv
+L,stocks,L3c-french-har-15%,muc tieu 15%,0.470260,0.087250,0.669150,,mọi lần chạy ở report/lab/bien-dong/trials.csv
+L,stocks,L3c-french-har-20%,muc tieu 20%,0.460570,0.093510,0.765470,,mọi lần chạy ở report/lab/bien-dong/trials.csv
+L,stocks,L3c-french-loghar_r-15%,muc tieu 15%,0.493800,0.090350,0.621780,,mọi lần chạy ở report/lab/bien-dong/trials.csv
+L,stocks,L3c-french-loghar_r-20%,muc tieu 20%,0.472220,0.093930,0.715980,,mọi lần chạy ở report/lab/bien-dong/trials.csv
+L,stocks,L3c-french-lev_log-15%,muc tieu 15%,0.496210,0.090260,0.614750,,mọi lần chạy ở report/lab/bien-dong/trials.csv
+L,stocks,L3c-french-lev_log-20%,muc tieu 20%,0.469860,0.093160,0.709420,,mọi lần chạy ở report/lab/bien-dong/trials.csv
+L,stocks,L3c-sp500-har-15%,muc tieu 15%,0.526270,0.093910,0.434530,,mọi lần chạy ở report/lab/bien-dong/trials.csv
+L,stocks,L3c-sp500-har-20%,muc tieu 20%,0.534990,0.104820,0.488500,,mọi lần chạy ở report/lab/bien-dong/trials.csv
+L,stocks,L3c-sp500-loghar_r-15%,muc tieu 15%,0.551000,0.096140,0.405660,,mọi lần chạy ở report/lab/bien-dong/trials.csv
+L,stocks,L3c-sp500-loghar_r-20%,muc tieu 20%,0.534060,0.102750,0.474420,,mọi lần chạy ở report/lab/bien-dong/trials.csv
+L,stocks,L3c-sp500-lev_log-15%,muc tieu 15%,0.526580,0.091800,0.418590,,mọi lần chạy ở report/lab/bien-dong/trials.csv
+L,stocks,L3c-sp500-lev_log-20%,muc tieu 20%,0.520210,0.099500,0.489600,,mọi lần chạy ở report/lab/bien-dong/trials.csv
+L,stocks,L3c-sp500-vix_log-15%,muc tieu 15%,0.528590,0.089050,0.414400,,mọi lần chạy ở report/lab/bien-dong/trials.csv
+L,stocks,L3c-sp500-vix_log-20%,muc tieu 20%,0.528150,0.097900,0.477420,,mọi lần chạy ở report/lab/bien-dong/trials.csv
+L,stocks,L3c-sp500-de_cu:lev_log_g-15%,muc tieu 15%,0.612070,0.090470,0.333710,,mọi lần chạy ở report/lab/bien-dong/trials.csv
+L,stocks,L3c-sp500-de_cu:lev_log_g-20%,muc tieu 20%,0.605900,0.099720,0.404690,,mọi lần chạy ở report/lab/bien-dong/trials.csv
+L,stocks,L2-ridgeA-1t,"k=ln2, trần 10%, phí 20 bps",0.939831,0.125512,0.156748,,mọi lần chạy ở report/lab/ml/trials.csv
+L,stocks,L2-ridgeA-3t,"k=ln2, trần 10%, phí 20 bps",0.935533,0.127536,0.176207,,mọi lần chạy ở report/lab/ml/trials.csv
+L,stocks,L2-ridgeB-1t,"k=ln2, trần 10%, phí 20 bps",0.958629,0.127704,0.157549,,mọi lần chạy ở report/lab/ml/trials.csv
+L,stocks,L2-ridgeB-3t,"k=ln2, trần 10%, phí 20 bps",0.944505,0.128072,0.170945,,mọi lần chạy ở report/lab/ml/trials.csv
+L,stocks,L2-ridgeC-1t,"k=ln2, trần 10%, phí 20 bps",0.926357,0.124027,0.163243,,mọi lần chạy ở report/lab/ml/trials.csv
+L,stocks,L2-ridgeC-3t,"k=ln2, trần 10%, phí 20 bps",0.930512,0.127204,0.177732,,mọi lần chạy ở report/lab/ml/trials.csv
+L,stocks,L2-lgbmA-1t,"k=ln2, trần 10%, phí 20 bps",0.729552,0.171678,0.323895,,mọi lần chạy ở report/lab/ml/trials.csv
+L,stocks,L2-lgbmA-3t,"k=ln2, trần 10%, phí 20 bps",0.946866,0.130290,0.189747,,mọi lần chạy ở report/lab/ml/trials.csv
+L,stocks,L2-lgbmB-1t,"k=ln2, trần 10%, phí 20 bps",1.005253,0.136155,0.166408,,mọi lần chạy ở report/lab/ml/trials.csv
+L,stocks,L2-lgbmB-3t,"k=ln2, trần 10%, phí 20 bps",0.964035,0.132884,0.188268,,mọi lần chạy ở report/lab/ml/trials.csv
+L,stocks,L2-lgbmC-1t,"k=ln2, trần 10%, phí 20 bps",1.002808,0.135646,0.163626,,mọi lần chạy ở report/lab/ml/trials.csv
+L,stocks,L2-lgbmC-3t,"k=ln2, trần 10%, phí 20 bps",0.970817,0.133579,0.189954,,mọi lần chạy ở report/lab/ml/trials.csv
+L,stocks,L2-trung_binh-1t,"k=ln2, trần 10%, phí 20 bps",0.988127,0.132835,0.160188,,mọi lần chạy ở report/lab/ml/trials.csv
+L,stocks,L2-trung_binh-3t,"k=ln2, trần 10%, phí 20 bps",0.735954,0.171665,0.318945,,mọi lần chạy ở report/lab/ml/trials.csv
+M,stocks,M-C1-ls,lượt 1 (còn lỗi tách cổ phiếu),-0.297090,-0.014390,0.110880,04061da4c3,
+M,stocks,M-C1-lo,lượt 1 (còn lỗi tách cổ phiếu),1.260360,0.153570,,04061da4c3,
+M,stocks,M-C2-ls,lượt 1 (còn lỗi tách cổ phiếu),-0.571140,-0.026630,0.172690,04061da4c3,
+M,stocks,M-C2-lo,lượt 1 (còn lỗi tách cổ phiếu),1.267200,0.154920,,04061da4c3,
+M,stocks,M-C3-ls,lượt 1 (còn lỗi tách cổ phiếu),-0.563770,-0.032090,0.161280,04061da4c3,
+M,stocks,M-C3-lo,lượt 1 (còn lỗi tách cổ phiếu),1.111620,0.134850,,04061da4c3,
+M,stocks,M-C4-ls,lượt 1 (còn lỗi tách cổ phiếu),-0.455390,-0.025380,0.135040,04061da4c3,
+M,stocks,M-C4-lo,lượt 1 (còn lỗi tách cổ phiếu),1.146900,0.140170,,04061da4c3,
+M,stocks,M-C5-ls,lượt 1 (còn lỗi tách cổ phiếu),-0.181810,-0.009170,0.096830,04061da4c3,
+M,stocks,M-C5-lo,lượt 1 (còn lỗi tách cổ phiếu),1.168120,0.140940,,04061da4c3,
+M,stocks,M-C1-ls,lượt 2 (đã sửa),-0.531490,-0.024860,0.147440,04061da4c3,
+M,stocks,M-C1-lo,lượt 2 (đã sửa),1.228390,0.149220,,04061da4c3,
+M,stocks,M-C2-ls,lượt 2 (đã sửa),-0.547950,-0.025790,0.169310,04061da4c3,
+M,stocks,M-C2-lo,lượt 2 (đã sửa),1.244780,0.151730,,04061da4c3,
+M,stocks,M-C3-ls,lượt 2 (đã sửa),-0.766520,-0.042610,0.200730,04061da4c3,
+M,stocks,M-C3-lo,lượt 2 (đã sửa),1.073350,0.129390,,04061da4c3,
+M,stocks,M-C4-ls,lượt 2 (đã sửa),-0.679600,-0.037800,0.179450,04061da4c3,
+M,stocks,M-C4-lo,lượt 2 (đã sửa),1.077170,0.130040,,04061da4c3,
+M,stocks,M-C5-ls,lượt 2 (đã sửa),-0.251380,-0.012440,0.090710,04061da4c3,
+M,stocks,M-C5-lo,lượt 2 (đã sửa),1.132110,0.135820,,04061da4c3,

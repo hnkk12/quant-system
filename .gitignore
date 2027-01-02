@@ -1,0 +1,15 @@
+.venv/
+.wt/
+.cache/
+.local/
+data/raw/
+data/processed/
+__pycache__/
+.pytest_cache/
+*.pyc
+report/*.html
+report/en/
+data/data_quality.md
+report/plotly.min.js
+track/
+report/lab/m/lan_1/track/

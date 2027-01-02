@@ -1,0 +1,15 @@
+{
+ "khoa": {
+  "chuẩn": "normal_har",
+  "FHS": "fhs_direct",
+  "khối": "block_10y"
+ },
+ "ti_so_crps": {
+  "block_10y": 0.9901,
+  "block_all": 1.0,
+  "fhs_direct": 0.98709,
+  "fhs_gjr": 1.01766,
+  "normal_gjr": 0.98627,
+  "normal_har": 0.98148
+ }
+}

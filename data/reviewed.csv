@@ -1,0 +1,798 @@
+gate,table,symbol,date,verdict,evidence
+jump,crypto_futures,ACEUSDT,2026-08-06,that,"+54.8%; nến 1h Binance: 24/24 giờ có giao dịch, 296,273 lệnh, giờ biến động mạnh nhất 24% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,ACEUSDT,2026-08-14,that,"+107.8%; nến 1h Binance: 24/24 giờ có giao dịch, 1,228,114 lệnh, giờ biến động mạnh nhất 28% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,ACHUSDT,2025-01-27,that,+69.2%; Coinbase (sàn độc lập) cùng ngày +68.0%
+jump,crypto_futures,ADAUSDT,2025-03-02,that,+72.0%; Coinbase (sàn độc lập) cùng ngày +72.4%
+jump,crypto_futures,ALGOUSDT,2021-09-08,that,+50.2%; Coinbase (sàn độc lập) cùng ngày +49.9%
+jump,crypto_futures,ALLOUSDT,2026-05-28,that,+76.8%; Coinbase (sàn độc lập) cùng ngày +75.7%
+jump,crypto_futures,ALLOUSDT,2026-05-29,that,+57.6%; Coinbase (sàn độc lập) cùng ngày +57.9%
+jump,crypto_futures,ALLOUSDT,2026-06-06,that,+95.9%; Coinbase (sàn độc lập) cùng ngày +95.5%
+jump,crypto_futures,ALLOUSDT,2026-07-02,that,+50.2%; Coinbase (sàn độc lập) cùng ngày +49.7%
+jump,crypto_futures,ALPACAUSDT,2025-04-25,that,"+163.3%; nến 1h Binance: 24/24 giờ có giao dịch, 817,909 lệnh, giờ biến động mạnh nhất 22% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,ALPACAUSDT,2025-04-26,that,"+74.2%; nến 1h Binance: 24/24 giờ có giao dịch, 782,939 lệnh, giờ biến động mạnh nhất 20% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,ALPACAUSDT,2025-04-30,that,"+520.2%; nến 1h Binance: 24/24 giờ có giao dịch, 2,222,499 lệnh, giờ biến động mạnh nhất 78% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,APEUSDT,2022-03-18,that,+53.2%; Coinbase (sàn độc lập) cùng ngày +52.0%
+jump,crypto_futures,APEUSDT,2024-10-20,that,+71.0%; Coinbase (sàn độc lập) cùng ngày +71.1%
+jump,crypto_futures,APEUSDT,2026-04-24,that,+77.0%; Coinbase (sàn độc lập) cùng ngày +75.7%
+jump,crypto_futures,API3USDT,2023-08-06,that,+63.2%; Coinbase (sàn độc lập) cùng ngày +62.5%
+jump,crypto_futures,API3USDT,2024-01-20,that,+60.6%; Coinbase (sàn độc lập) cùng ngày +62.4%
+jump,crypto_futures,API3USDT,2025-03-22,that,+50.4%; Coinbase (sàn độc lập) cùng ngày +50.6%
+jump,crypto_futures,API3USDT,2025-08-19,that,+57.3%; Coinbase (sàn độc lập) cùng ngày +57.7%
+jump,crypto_futures,ARPAUSDT,2023-05-24,that,+60.9%; Coinbase (sàn độc lập) cùng ngày +62.1%
+jump,crypto_futures,ARPAUSDT,2026-01-19,that,+56.3%; Coinbase (sàn độc lập) cùng ngày +55.9%
+jump,crypto_futures,AVAXUSDT,2021-02-10,that,"+72.1%; nến 1h Binance: 24/24 giờ có giao dịch, 656,159 lệnh, giờ biến động mạnh nhất 22% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,AXSUSDT,2021-04-05,that,"+58.3%; nến 1h Binance: 24/24 giờ có giao dịch, 740,232 lệnh, giờ biến động mạnh nhất 54% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,AXSUSDT,2021-07-23,that,"+71.4%; nến 1h Binance: 24/24 giờ có giao dịch, 2,208,033 lệnh, giờ biến động mạnh nhất 23% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,BAKEUSDT,2022-03-31,that,"+86.6%; nến 1h Binance: 24/24 giờ có giao dịch, 1,557,062 lệnh, giờ biến động mạnh nhất 14% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,BAKEUSDT,2023-12-05,that,"+77.1%; nến 1h Binance: 24/24 giờ có giao dịch, 856,307 lệnh, giờ biến động mạnh nhất 24% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,BAKEUSDT,2023-12-20,that,"+55.2%; nến 1h Binance: 24/24 giờ có giao dịch, 564,927 lệnh, giờ biến động mạnh nhất 19% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,BAKEUSDT,2023-12-24,that,"+57.5%; nến 1h Binance: 24/24 giờ có giao dịch, 1,226,582 lệnh, giờ biến động mạnh nhất 19% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,BAKEUSDT,2025-02-12,that,"+100.1%; nến 1h Binance: 24/24 giờ có giao dịch, 639,290 lệnh, giờ biến động mạnh nhất 54% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,BAKEUSDT,2025-09-10,that,"+240.5%; nến 1h Binance: 24/24 giờ có giao dịch, 957,343 lệnh, giờ biến động mạnh nhất 88% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,BANDUSDT,2022-11-03,that,+113.0%; Coinbase (sàn độc lập) cùng ngày +130.2%
+jump,crypto_futures,BANDUSDT,2022-11-10,that,+65.0%; Coinbase (sàn độc lập) cùng ngày +64.6%
+jump,crypto_futures,BANKUSDT,2026-07-18,that,"+57.7%; nến 1h Binance: 24/24 giờ có giao dịch, 410,922 lệnh, giờ biến động mạnh nhất 41% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,BANKUSDT,2026-07-19,that,"+103.3%; nến 1h Binance: 24/24 giờ có giao dịch, 1,105,426 lệnh, giờ biến động mạnh nhất 26% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,BANKUSDT,2026-07-30,that,"-64.6%; nến 1h Binance: 24/24 giờ có giao dịch, 968,333 lệnh, giờ biến động mạnh nhất 25% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,BARDUSDT,2025-09-23,that,+60.1%; Coinbase (sàn độc lập) cùng ngày +60.6%
+jump,crypto_futures,BARDUSDT,2026-03-05,that,+56.2%; Coinbase (sàn độc lập) cùng ngày +55.1%
+jump,crypto_futures,BCHUSDT,2021-05-05,that,+52.9%; Coinbase (sàn độc lập) cùng ngày +53.0%
+jump,crypto_futures,BCHUSDT,2024-03-02,that,+58.5%; Coinbase (sàn độc lập) cùng ngày +58.6%
+jump,crypto_futures,BELUSDT,2022-05-29,that,"+141.3%; nến 1h Binance: 24/24 giờ có giao dịch, 670,499 lệnh, giờ biến động mạnh nhất 32% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,BELUSDT,2022-06-07,that,"+71.4%; nến 1h Binance: 24/24 giờ có giao dịch, 668,323 lệnh, giờ biến động mạnh nhất 58% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,BELUSDT,2023-02-20,that,"+53.5%; nến 1h Binance: 24/24 giờ có giao dịch, 277,494 lệnh, giờ biến động mạnh nhất 39% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,BIOUSDT,2026-04-15,that,+56.4%; Coinbase (sàn độc lập) cùng ngày +57.0%
+jump,crypto_futures,BLZUSDT,2023-08-13,that,+55.7%; Coinbase (sàn độc lập) cùng ngày +59.1%
+jump,crypto_futures,BNBUSDT,2021-02-19,that,"+70.8%; nến 1h Binance: 24/24 giờ có giao dịch, 4,491,728 lệnh, giờ biến động mạnh nhất 12% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,BNXUSDT,2023-02-22,that,"+85.2%; nến 1h Binance: 24/24 giờ có giao dịch, 298,055 lệnh, giờ biến động mạnh nhất 14% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,BNXUSDT,2025-02-08,that,"+123.7%; nến 1h Binance: 24/24 giờ có giao dịch, 1,514,304 lệnh, giờ biến động mạnh nhất 44% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,BONDUSDT,2023-12-24,that,"+76.1%; nến 1h Binance: 24/24 giờ có giao dịch, 788,941 lệnh, giờ biến động mạnh nhất 23% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,BONKUSDT,2023-12-14,that,"+88.2%; nến 1h Binance: 24/24 giờ có giao dịch, 1,828,811 lệnh, giờ biến động mạnh nhất 52% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,CELOUSDT,2024-03-11,that,"+51.1%; nến 1h Binance: 24/24 giờ có giao dịch, 964,338 lệnh, giờ biến động mạnh nhất 35% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,CFXUSDT,2025-07-20,that,"+107.5%; nến 1h Binance: 24/24 giờ có giao dịch, 1,084,444 lệnh, giờ biến động mạnh nhất 31% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,CHRUSDT,2021-11-02,that,"+50.3%; nến 1h Binance: 24/24 giờ có giao dịch, 1,260,272 lệnh, giờ biến động mạnh nhất 18% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,CHZUSDT,2021-03-08,that,"+70.8%; nến 1h Binance: 24/24 giờ có giao dịch, 1,361,817 lệnh, giờ biến động mạnh nhất 18% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,CHZUSDT,2021-03-12,that,"+103.6%; nến 1h Binance: 24/24 giờ có giao dịch, 3,660,771 lệnh, giờ biến động mạnh nhất 20% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,CKBUSDT,2024-02-13,that,"+54.0%; nến 1h Binance: 24/24 giờ có giao dịch, 1,347,012 lệnh, giờ biến động mạnh nhất 10% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,CKBUSDT,2026-12-05,that,"+90.7%; nến 1h Binance: 24/24 giờ có giao dịch, 388,325 lệnh, giờ biến động mạnh nhất 32% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,CRVUSDT,2020-10-27,that,"+54.1%; nến 1h Binance: 24/24 giờ có giao dịch, 87,314 lệnh, giờ biến động mạnh nhất 17% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,CRVUSDT,2021-01-17,that,"+52.6%; nến 1h Binance: 24/24 giờ có giao dịch, 273,110 lệnh, giờ biến động mạnh nhất 25% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,CVCUSDT,2021-01-07,that,"+90.7%; nến 1h Binance: 24/24 giờ có giao dịch, 168,353 lệnh, giờ biến động mạnh nhất 33% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,CVCUSDT,2021-05-20,that,"+58.0%; nến 1h Binance: 24/24 giờ có giao dịch, 153,452 lệnh, giờ biến động mạnh nhất 12% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,CVCUSDT,2021-09-04,that,"+137.8%; nến 1h Binance: 24/24 giờ có giao dịch, 1,015,980 lệnh, giờ biến động mạnh nhất 19% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,DARUSDT,2024-08-18,that,+57.1%; Coinbase (sàn độc lập) cùng ngày +58.1%
+jump,crypto_futures,DASHUSDT,2021-02-13,that,+57.6%; Coinbase (sàn độc lập) cùng ngày +57.3%
+jump,crypto_futures,DENTUSDT,2026-02-26,that,"+61.9%; nến 1h Binance: 24/24 giờ có giao dịch, 166,024 lệnh, giờ biến động mạnh nhất 23% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,DENTUSDT,2026-04-21,that,"+58.1%; nến 1h Binance: 24/24 giờ có giao dịch, 63,210 lệnh, giờ biến động mạnh nhất 42% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,DEXEUSDT,2025-10-10,that,"-51.0%; nến 1h Binance: 24/24 giờ có giao dịch, 190,558 lệnh, giờ biến động mạnh nhất 49% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,DEXEUSDT,2026-07-21,that,"-83.6%; nến 1h Binance: 24/24 giờ có giao dịch, 4,019,190 lệnh, giờ biến động mạnh nhất 34% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,DEXEUSDT,2026-07-23,that,"-64.1%; nến 1h Binance: 24/24 giờ có giao dịch, 573,241 lệnh, giờ biến động mạnh nhất 18% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,DEXEUSDT,2026-07-24,that,"+159.5%; nến 1h Binance: 24/24 giờ có giao dịch, 1,278,734 lệnh, giờ biến động mạnh nhất 32% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,DOGEUSDT,2021-01-02,that,"+85.6%; nến 1h Binance: 24/24 giờ có giao dịch, 852,634 lệnh, giờ biến động mạnh nhất 23% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,DOGEUSDT,2021-01-28,that,"+389.8%; nến 1h Binance: 24/24 giờ có giao dịch, 2,652,895 lệnh, giờ biến động mạnh nhất 49% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,DOGEUSDT,2021-04-16,that,"+101.2%; nến 1h Binance: 24/24 giờ có giao dịch, 15,330,777 lệnh, giờ biến động mạnh nhất 21% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,EDENUSDT,2026-05-19,that,"+69.1%; nến 1h Binance: 24/24 giờ có giao dịch, 224,020 lệnh, giờ biến động mạnh nhất 19% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,EDENUSDT,2026-08-13,that,"+56.9%; nến 1h Binance: 24/24 giờ có giao dịch, 155,061 lệnh, giờ biến động mạnh nhất 13% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,EDENUSDT,2026-12-08,that,"+117.3%; nến 1h Binance: 24/24 giờ có giao dịch, 427,011 lệnh, giờ biến động mạnh nhất 16% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,EDENUSDT,2026-12-15,that,"-64.7%; nến 1h Binance: 24/24 giờ có giao dịch, 992,305 lệnh, giờ biến động mạnh nhất 31% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,ENJUSDT,2021-05-26,that,+56.1%; Coinbase (sàn độc lập) cùng ngày +56.0%
+jump,crypto_futures,ENJUSDT,2026-04-15,that,"+52.9%; nến 1h Binance: 24/24 giờ có giao dịch, 987,371 lệnh, giờ biến động mạnh nhất 15% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,ENSUSDT,2024-11-27,that,+51.7%; Coinbase (sàn độc lập) cùng ngày +52.0%
+jump,crypto_futures,EOSUSDT,2021-05-11,that,+56.7%; Coinbase (sàn độc lập) cùng ngày +56.7%
+jump,crypto_futures,EULUSDT,2026-07-25,that,+79.2%; Coinbase (sàn độc lập) cùng ngày +78.8%
+jump,crypto_futures,EULUSDT,2026-11-30,that,+76.0%; Coinbase (sàn độc lập) cùng ngày +93.3%
+jump,crypto_futures,FETUSDT,2025-11-07,that,+58.0%; Coinbase (sàn độc lập) cùng ngày +58.0%
+jump,crypto_futures,FILUSDT,2021-02-09,that,+59.6%; Coinbase (sàn độc lập) cùng ngày +59.3%
+jump,crypto_futures,FILUSDT,2025-11-07,that,+78.4%; Coinbase (sàn độc lập) cùng ngày +78.0%
+jump,crypto_futures,FLMUSDT,2023-09-05,that,"+61.5%; nến 1h Binance: 24/24 giờ có giao dịch, 715,640 lệnh, giờ biến động mạnh nhất 27% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,FLMUSDT,2025-04-30,that,"+63.5%; nến 1h Binance: 24/24 giờ có giao dịch, 149,948 lệnh, giờ biến động mạnh nhất 12% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,FLOKIUSDT,2024-03-01,that,"+63.3%; nến 1h Binance: 24/24 giờ có giao dịch, 1,215,368 lệnh, giờ biến động mạnh nhất 17% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,FLOKIUSDT,2024-03-02,that,"+52.3%; nến 1h Binance: 24/24 giờ có giao dịch, 2,954,630 lệnh, giờ biến động mạnh nhất 20% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,FLOKIUSDT,2024-03-08,that,"+66.3%; nến 1h Binance: 24/24 giờ có giao dịch, 4,834,387 lệnh, giờ biến động mạnh nhất 14% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,FRONTUSDT,2024-03-14,that,"+56.3%; nến 1h Binance: 24/24 giờ có giao dịch, 892,761 lệnh, giờ biến động mạnh nhất 9% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,FTTUSDT,2022-11-08,that,"-75.2%; nến 1h Binance: 24/24 giờ có giao dịch, 2,742,536 lệnh, giờ biến động mạnh nhất 39% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,FTTUSDT,2022-11-09,that,"-67.4%; nến 1h Binance: 24/24 giờ có giao dịch, 1,794,122 lệnh, giờ biến động mạnh nhất 22% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,FTTUSDT,2022-11-10,that,"+96.6%; nến 1h Binance: 24/24 giờ có giao dịch, 1,357,862 lệnh, giờ biến động mạnh nhất 21% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,GALAUSDT,2021-11-17,that,+100.5%; Coinbase (sàn độc lập) cùng ngày +99.8%
+jump,crypto_futures,GALAUSDT,2021-11-20,that,+51.2%; Coinbase (sàn độc lập) cùng ngày +51.2%
+jump,crypto_futures,GALAUSDT,2021-11-24,that,+54.5%; Coinbase (sàn độc lập) cùng ngày +54.6%
+jump,crypto_futures,GASUSDT,2023-11-04,that,"+55.6%; nến 1h Binance: 24/24 giờ có giao dịch, 945,705 lệnh, giờ biến động mạnh nhất 13% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,GASUSDT,2023-11-11,that,"-50.2%; nến 1h Binance: 24/24 giờ có giao dịch, 1,396,061 lệnh, giờ biến động mạnh nhất 21% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,GMTUSDT,2022-03-16,that,"+67.3%; nến 1h Binance: 24/24 giờ có giao dịch, 2,026,258 lệnh, giờ biến động mạnh nhất 18% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,GRTUSDT,2020-12-20,that,+57.4%; Coinbase (sàn độc lập) cùng ngày +55.8%
+jump,crypto_futures,GRTUSDT,2021-02-11,that,+60.5%; Coinbase (sàn độc lập) cùng ngày +60.5%
+jump,crypto_futures,GRTUSDT,2023-02-07,that,+61.4%; Coinbase (sàn độc lập) cùng ngày +61.3%
+jump,crypto_futures,HBARUSDT,2024-04-23,that,+72.2%; Coinbase (sàn độc lập) cùng ngày +73.6%
+jump,crypto_futures,HBARUSDT,2024-11-18,that,+59.6%; Coinbase (sàn độc lập) cùng ngày +59.9%
+jump,crypto_futures,HIFIUSDT,2025-09-12,that,"+440.3%; nến 1h Binance: 24/24 giờ có giao dịch, 885,578 lệnh, giờ biến động mạnh nhất 65% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,HIFIUSDT,2025-09-15,that,"-59.7%; nến 1h Binance: 24/24 giờ có giao dịch, 868,432 lệnh, giờ biến động mạnh nhất 26% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,HIGHUSDT,2026-04-18,that,+116.9%; Coinbase (sàn độc lập) cùng ngày +112.2%
+jump,crypto_futures,IOSTUSDT,2021-01-15,that,"+66.7%; nến 1h Binance: 24/24 giờ có giao dịch, 509,371 lệnh, giờ biến động mạnh nhất 22% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,IOSTUSDT,2026-09-09,that,"+116.8%; nến 1h Binance: 24/24 giờ có giao dịch, 960,010 lệnh, giờ biến động mạnh nhất 21% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,IOTXUSDT,2021-11-03,that,"+69.8%; nến 1h Binance: 24/24 giờ có giao dịch, 1,152,045 lệnh, giờ biến động mạnh nhất 23% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,IOTXUSDT,2021-11-10,that,"+120.4%; nến 1h Binance: 24/24 giờ có giao dịch, 2,765,514 lệnh, giờ biến động mạnh nhất 20% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,IOTXUSDT,2023-12-04,that,+51.0%; Coinbase (sàn độc lập) cùng ngày +51.8%
+jump,crypto_futures,IOTXUSDT,2026-12-09,that,"+116.0%; nến 1h Binance: 24/24 giờ có giao dịch, 341,713 lệnh, giờ biến động mạnh nhất 141% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,KAVAUSDT,2025-10-10,that,-50.3%; Coinbase (sàn độc lập) cùng ngày -36.2%
+jump,crypto_futures,KAVAUSDT,2026-11-14,that,"-59.0%; nến 1h Binance: 24/24 giờ có giao dịch, 521,871 lệnh, giờ biến động mạnh nhất 33% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,KSMUSDT,2024-11-23,that,+110.9%; Coinbase (sàn độc lập) cùng ngày +119.6%
+jump,crypto_futures,LINAUSDT,2025-03-21,that,"-51.9%; nến 1h Binance: 24/24 giờ có giao dịch, 208,719 lệnh, giờ biến động mạnh nhất 17% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,LPTUSDT,2024-02-16,that,+77.3%; Coinbase (sàn độc lập) cùng ngày +77.8%
+jump,crypto_futures,LPTUSDT,2025-05-30,that,+113.3%; Coinbase (sàn độc lập) cùng ngày +114.1%
+jump,crypto_futures,LRCUSDT,2021-01-03,that,+55.4%; Coinbase (sàn độc lập) cùng ngày +65.5%
+jump,crypto_futures,LRCUSDT,2021-08-22,that,+57.3%; Coinbase (sàn độc lập) cùng ngày +56.9%
+jump,crypto_futures,LRCUSDT,2021-11-01,that,+61.1%; Coinbase (sàn độc lập) cùng ngày +59.6%
+jump,crypto_futures,LUNA2USDT,2023-11-10,that,"+74.8%; nến 1h Binance: 24/24 giờ có giao dịch, 893,462 lệnh, giờ biến động mạnh nhất 16% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,LUNAUSDT,2021-02-08,that,"+88.2%; nến 1h Binance: 24/24 giờ có giao dịch, 399,898 lệnh, giờ biến động mạnh nhất 25% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,LUNAUSDT,2021-05-24,that,"+62.4%; nến 1h Binance: 24/24 giờ có giao dịch, 717,922 lệnh, giờ biến động mạnh nhất 17% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,LUNAUSDT,2022-05-09,that,"-53.1%; nến 1h Binance: 24/24 giờ có giao dịch, 2,310,016 lệnh, giờ biến động mạnh nhất 27% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,LUNAUSDT,2022-05-11,that,"-93.8%; nến 1h Binance: 24/24 giờ có giao dịch, 14,126,923 lệnh, giờ biến động mạnh nhất 283% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,LUNAUSDT,2022-05-12,that,"-99.3%; nến 1h Binance: 24/24 giờ có giao dịch, 14,889,819 lệnh, giờ biến động mạnh nhất 235% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,LUNCUSDT,2022-09-26,that,"+57.6%; nến 1h Binance: 24/24 giờ có giao dịch, 880,199 lệnh, giờ biến động mạnh nhất 35% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,LUNCUSDT,2025-12-05,that,"+81.1%; nến 1h Binance: 24/24 giờ có giao dịch, 1,897,966 lệnh, giờ biến động mạnh nhất 15% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,MANAUSDT,2021-10-29,that,+50.8%; Coinbase (sàn độc lập) cùng ngày +50.9%
+jump,crypto_futures,MANAUSDT,2021-10-30,that,+157.0%; Coinbase (sàn độc lập) cùng ngày +156.9%
+jump,crypto_futures,MASKUSDT,2021-09-12,that,+52.1%; Coinbase (sàn độc lập) cùng ngày +51.8%
+jump,crypto_futures,MASKUSDT,2022-10-29,that,+50.6%; Coinbase (sàn độc lập) cùng ngày +51.5%
+jump,crypto_futures,MASKUSDT,2022-11-02,that,+86.1%; Coinbase (sàn độc lập) cùng ngày +88.4%
+jump,crypto_futures,MATICUSDT,2021-04-27,that,+54.2%; Coinbase (sàn độc lập) cùng ngày +54.8%
+jump,crypto_futures,MATICUSDT,2021-05-24,that,+63.5%; Coinbase (sàn độc lập) cùng ngày +62.3%
+jump,crypto_futures,MKRUSDT,2021-01-09,that,+53.1%; Coinbase (sàn độc lập) cùng ngày +54.3%
+jump,crypto_futures,MKRUSDT,2021-05-24,that,+54.6%; Coinbase (sàn độc lập) cùng ngày +54.1%
+jump,crypto_futures,MMTUSDT,2025-11-05,that,"-71.4%; nến 1h Binance: 24/24 giờ có giao dịch, 3,132,090 lệnh, giờ biến động mạnh nhất 29% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,MMTUSDT,2026-11-18,that,"+57.4%; nến 1h Binance: 24/24 giờ có giao dịch, 674,131 lệnh, giờ biến động mạnh nhất 44% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,MOVRUSDT,2026-04-17,that,"+101.8%; nến 1h Binance: 24/24 giờ có giao dịch, 903,091 lệnh, giờ biến động mạnh nhất 91% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,MOVRUSDT,2026-04-23,that,"+58.5%; nến 1h Binance: 24/24 giờ có giao dịch, 429,272 lệnh, giờ biến động mạnh nhất 34% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,MOVRUSDT,2026-09-30,that,"+74.2%; nến 1h Binance: 24/24 giờ có giao dịch, 881,227 lệnh, giờ biến động mạnh nhất 15% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,MTLUSDT,2021-08-31,that,"+78.5%; nến 1h Binance: 24/24 giờ có giao dịch, 537,676 lệnh, giờ biến động mạnh nhất 87% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,MTLUSDT,2022-04-12,that,"+56.2%; nến 1h Binance: 24/24 giờ có giao dịch, 499,982 lệnh, giờ biến động mạnh nhất 27% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,NEIROUSDT,2024-09-17,that,"+91.8%; nến 1h Binance: 24/24 giờ có giao dịch, 1,200,660 lệnh, giờ biến động mạnh nhất 35% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,NEIROUSDT,2024-09-23,that,"+52.1%; nến 1h Binance: 24/24 giờ có giao dịch, 1,632,836 lệnh, giờ biến động mạnh nhất 10% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,NEIROUSDT,2024-11-06,that,"+54.9%; nến 1h Binance: 24/24 giờ có giao dịch, 2,138,431 lệnh, giờ biến động mạnh nhất 8% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,OGNUSDT,2021-05-25,that,+55.5%; Coinbase (sàn độc lập) cùng ngày +65.2%
+jump,crypto_futures,OGNUSDT,2023-07-23,that,+63.1%; Coinbase (sàn độc lập) cùng ngày +62.9%
+jump,crypto_futures,OGNUSDT,2026-03-11,that,+50.8%; Coinbase (sàn độc lập) cùng ngày +53.2%
+jump,crypto_futures,OGNUSDT,2026-10-08,that,+100.0%; Coinbase (sàn độc lập) cùng ngày +100.0%
+jump,crypto_futures,OMGUSDT,2020-08-20,that,+67.6%; Coinbase (sàn độc lập) cùng ngày +68.9%
+jump,crypto_futures,OMGUSDT,2023-03-19,that,+58.2%; Coinbase (sàn độc lập) cùng ngày +59.6%
+jump,crypto_futures,OMUSDT,2024-11-17,that,"+64.8%; nến 1h Binance: 24/24 giờ có giao dịch, 1,431,732 lệnh, giờ biến động mạnh nhất 16% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,OMUSDT,2025-04-13,that,"-83.9%; nến 1h Binance: 24/24 giờ có giao dịch, 4,324,006 lệnh, giờ biến động mạnh nhất 76% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,OMUSDT,2025-07-20,that,"+51.9%; nến 1h Binance: 24/24 giờ có giao dịch, 807,320 lệnh, giờ biến động mạnh nhất 13% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,ONEUSDT,2021-03-21,that,"+55.1%; nến 1h Binance: 24/24 giờ có giao dịch, 969,409 lệnh, giờ biến động mạnh nhất 7% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,ONEUSDT,2026-09-16,that,"+55.8%; nến 1h Binance: 24/24 giờ có giao dịch, 73,189 lệnh, giờ biến động mạnh nhất 43% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,ONEUSDT,2026-09-17,that,"+83.6%; nến 1h Binance: 24/24 giờ có giao dịch, 657,380 lệnh, giờ biến động mạnh nhất 39% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,ONEUSDT,2026-09-19,that,"+95.8%; nến 1h Binance: 24/24 giờ có giao dịch, 1,171,882 lệnh, giờ biến động mạnh nhất 23% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,ONEUSDT,2026-11-06,that,"+69.8%; nến 1h Binance: 24/24 giờ có giao dịch, 341,670 lệnh, giờ biến động mạnh nhất 10% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,ORDIUSDT,2023-11-09,that,"+53.5%; nến 1h Binance: 24/24 giờ có giao dịch, 795,184 lệnh, giờ biến động mạnh nhất 17% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,ORDIUSDT,2026-04-16,that,"+148.4%; nến 1h Binance: 24/24 giờ có giao dịch, 2,261,269 lệnh, giờ biến động mạnh nhất 27% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,PEOPLEUSDT,2022-01-29,that,"+60.1%; nến 1h Binance: 24/24 giờ có giao dịch, 266,047 lệnh, giờ biến động mạnh nhất 15% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,PEOPLEUSDT,2024-01-03,that,"+63.8%; nến 1h Binance: 24/24 giờ có giao dịch, 2,459,821 lệnh, giờ biến động mạnh nhất 47% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,PEOPLEUSDT,2024-01-05,that,"+69.8%; nến 1h Binance: 24/24 giờ có giao dịch, 1,584,899 lệnh, giờ biến động mạnh nhất 15% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,PEOPLEUSDT,2025-05-13,that,"+52.3%; nến 1h Binance: 24/24 giờ có giao dịch, 743,435 lệnh, giờ biến động mạnh nhất 14% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,PERPUSDT,2023-09-05,that,+62.7%; Coinbase (sàn độc lập) cùng ngày +63.6%
+jump,crypto_futures,PHAUSDT,2026-09-25,that,"+70.6%; nến 1h Binance: 24/24 giờ có giao dịch, 320,359 lệnh, giờ biến động mạnh nhất 14% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,PNUTUSDT,2024-11-13,that,"+282.1%; nến 1h Binance: 24/24 giờ có giao dịch, 6,462,318 lệnh, giờ biến động mạnh nhất 38% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,PNUTUSDT,2025-02-22,that,+52.2%; Coinbase (sàn độc lập) cùng ngày +52.5%
+jump,crypto_futures,PNUTUSDT,2025-05-09,that,+74.5%; Coinbase (sàn độc lập) cùng ngày +74.6%
+jump,crypto_futures,PUMPUSDT,2025-04-16,that,"+62.6%; nến 1h Binance: 24/24 giờ có giao dịch, 827,052 lệnh, giờ biến động mạnh nhất 23% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,PUMPUSDT,2025-04-23,that,"-57.5%; nến 1h Binance: 24/24 giờ có giao dịch, 827,052 lệnh, giờ biến động mạnh nhất 23% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,PUMPUSDT,2025-07-10,that,"-89.0%; nến 1h Binance: 24/24 giờ có giao dịch, 827,052 lệnh, giờ biến động mạnh nhất 23% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,PYTHUSDT,2025-08-28,that,+99.2%; Coinbase (sàn độc lập) cùng ngày +100.2%
+jump,crypto_futures,QNTUSDT,2026-09-26,that,+53.6%; Coinbase (sàn độc lập) cùng ngày +53.5%
+jump,crypto_futures,QNTUSDT,2026-09-27,that,+89.2%; Coinbase (sàn độc lập) cùng ngày +89.0%
+jump,crypto_futures,RAREUSDT,2026-04-17,that,+51.2%; Coinbase (sàn độc lập) cùng ngày +50.6%
+jump,crypto_futures,RENUSDT,2023-11-03,that,+63.1%; Coinbase (sàn độc lập) cùng ngày +59.1%
+jump,crypto_futures,RVNUSDT,2022-09-09,that,"+53.2%; nến 1h Binance: 24/24 giờ có giao dịch, 463,381 lệnh, giờ biến động mạnh nhất 11% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,SANDUSDT,2021-05-22,that,"+51.5%; nến 1h Binance: 24/24 giờ có giao dịch, 454,400 lệnh, giờ biến động mạnh nhất 20% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,SANDUSDT,2021-10-30,that,"+54.7%; nến 1h Binance: 24/24 giờ có giao dịch, 2,443,214 lệnh, giờ biến động mạnh nhất 12% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,SANDUSDT,2024-11-24,that,+76.4%; Coinbase (sàn độc lập) cùng ngày +76.4%
+jump,crypto_futures,SANDUSDT,2026-10-02,that,+52.6%; Coinbase (sàn độc lập) cùng ngày +53.6%
+jump,crypto_futures,SFPUSDT,2021-10-13,that,"+175.2%; nến 1h Binance: 24/24 giờ có giao dịch, 1,584,264 lệnh, giờ biến động mạnh nhất 26% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,SFPUSDT,2022-11-13,that,"+59.5%; nến 1h Binance: 24/24 giờ có giao dịch, 260,377 lệnh, giờ biến động mạnh nhất 17% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,SHIBUSDT,2021-10-04,that,+57.9%; Coinbase (sàn độc lập) cùng ngày +57.6%
+jump,crypto_futures,SHIBUSDT,2021-10-06,that,+60.0%; Coinbase (sàn độc lập) cùng ngày +61.1%
+jump,crypto_futures,SHIBUSDT,2021-10-27,that,+64.8%; Coinbase (sàn độc lập) cùng ngày +69.0%
+jump,crypto_futures,SHIBUSDT,2024-03-04,that,+59.3%; Coinbase (sàn độc lập) cùng ngày +59.7%
+jump,crypto_futures,SNXUSDT,2022-06-20,that,+56.3%; Coinbase (sàn độc lập) cùng ngày +55.8%
+jump,crypto_futures,SNXUSDT,2025-10-12,that,+81.0%; Coinbase (sàn độc lập) cùng ngày +80.9%
+jump,crypto_futures,SOLUSDT,2022-11-09,that,-50.9%; Coinbase (sàn độc lập) cùng ngày -42.6%
+jump,crypto_futures,SOLUSDT,2022-11-10,that,"+50.6%; nến 1h Binance: 24/24 giờ có giao dịch, 1,907,480 lệnh, giờ biến động mạnh nhất 13% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,SPKUSDT,2025-07-21,that,+66.5%; Coinbase (sàn độc lập) cùng ngày +63.0%
+jump,crypto_futures,SPKUSDT,2025-07-23,that,+94.7%; Coinbase (sàn độc lập) cùng ngày +96.3%
+jump,crypto_futures,STMXUSDT,2021-09-04,that,"+55.2%; nến 1h Binance: 24/24 giờ có giao dịch, 410,550 lệnh, giờ biến động mạnh nhất 23% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,STORJUSDT,2021-03-23,that,"+93.6%; nến 1h Binance: 24/24 giờ có giao dịch, 644,732 lệnh, giờ biến động mạnh nhất 25% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,STORJUSDT,2021-03-27,that,+99.9%; Coinbase (sàn độc lập) cùng ngày +105.5%
+jump,crypto_futures,STORJUSDT,2021-10-31,that,+53.7%; Coinbase (sàn độc lập) cùng ngày +53.5%
+jump,crypto_futures,STORJUSDT,2022-06-23,that,+52.6%; Coinbase (sàn độc lập) cùng ngày +51.6%
+jump,crypto_futures,STORJUSDT,2023-11-08,that,+50.7%; Coinbase (sàn độc lập) cùng ngày +50.7%
+jump,crypto_futures,STOUSDT,2025-05-02,that,"+62.6%; nến 1h Binance: 24/24 giờ có giao dịch, 620,283 lệnh, giờ biến động mạnh nhất 104% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,STOUSDT,2026-01-17,that,"+71.5%; nến 1h Binance: 24/24 giờ có giao dịch, 233,956 lệnh, giờ biến động mạnh nhất 55% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,STOUSDT,2026-04-01,that,"+125.1%; nến 1h Binance: 24/24 giờ có giao dịch, 895,399 lệnh, giờ biến động mạnh nhất 19% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,STOUSDT,2026-04-02,that,"-50.2%; nến 1h Binance: 24/24 giờ có giao dịch, 3,528,925 lệnh, giờ biến động mạnh nhất 53% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,STRAXUSDT,2024-03-28,that,"+900.0%; nến 1h Binance: 24/24 giờ có giao dịch, 181,534 lệnh, giờ biến động mạnh nhất 8% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,STRKUSDT,2026-09-18,that,+52.8%; Coinbase (sàn độc lập) cùng ngày +53.9%
+jump,crypto_futures,STRKUSDT,2026-12-05,that,+97.9%; Coinbase (sàn độc lập) cùng ngày +98.2%
+jump,crypto_futures,SUNUSDT,2024-12-03,that,"+63.9%; nến 1h Binance: 24/24 giờ có giao dịch, 383,562 lệnh, giờ biến động mạnh nhất 21% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,SUSHIUSDT,2020-09-05,that,"-58.6%; nến 1h Binance: 24/24 giờ có giao dịch, 368,360 lệnh, giờ biến động mạnh nhất 27% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,SUSHIUSDT,2020-09-06,that,"+68.3%; nến 1h Binance: 24/24 giờ có giao dịch, 572,235 lệnh, giờ biến động mạnh nhất 85% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,SXPUSDT,2023-03-29,that,"+70.2%; nến 1h Binance: 24/24 giờ có giao dịch, 600,752 lệnh, giờ biến động mạnh nhất 19% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,SYNUSDT,2026-01-30,that,"+59.4%; nến 1h Binance: 24/24 giờ có giao dịch, 116,040 lệnh, giờ biến động mạnh nhất 18% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,SYNUSDT,2026-06-17,that,"+61.5%; nến 1h Binance: 24/24 giờ có giao dịch, 107,111 lệnh, giờ biến động mạnh nhất 24% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,SYNUSDT,2026-06-18,that,"+65.2%; nến 1h Binance: 24/24 giờ có giao dịch, 242,244 lệnh, giờ biến động mạnh nhất 16% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,SYNUSDT,2026-06-22,that,"+61.8%; nến 1h Binance: 24/24 giờ có giao dịch, 422,343 lệnh, giờ biến động mạnh nhất 17% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,SYNUSDT,2026-08-05,that,"+50.7%; nến 1h Binance: 24/24 giờ có giao dịch, 250,865 lệnh, giờ biến động mạnh nhất 13% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,SYNUSDT,2026-09-16,that,"+77.2%; nến 1h Binance: 24/24 giờ có giao dịch, 756,680 lệnh, giờ biến động mạnh nhất 50% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,TNSRUSDT,2025-11-19,that,"+156.1%; nến 1h Binance: 24/24 giờ có giao dịch, 412,336 lệnh, giờ biến động mạnh nhất 55% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,TNSRUSDT,2025-11-20,that,+221.5%; Coinbase (sàn độc lập) cùng ngày +224.4%
+jump,crypto_futures,TNSRUSDT,2025-11-23,that,+64.6%; Coinbase (sàn độc lập) cùng ngày +66.3%
+jump,crypto_futures,TRBUSDT,2024-05-02,that,+57.5%; Coinbase (sàn độc lập) cùng ngày +57.3%
+jump,crypto_futures,TRBUSDT,2024-11-10,that,+50.2%; Coinbase (sàn độc lập) cùng ngày +50.2%
+jump,crypto_futures,TRBUSDT,2025-05-27,that,+51.5%; Coinbase (sàn độc lập) cùng ngày +51.3%
+jump,crypto_futures,TRUMPUSDT,2025-01-19,that,"+63.9%; nến 1h Binance: 24/24 giờ có giao dịch, 18,186,767 lệnh, giờ biến động mạnh nhất 116% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,TRXUSDT,2024-12-03,that,"+95.8%; nến 1h Binance: 24/24 giờ có giao dịch, 3,410,828 lệnh, giờ biến động mạnh nhất 20% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,TUTUSDT,2025-03-27,that,"+194.7%; nến 1h Binance: 24/24 giờ có giao dịch, 492,617 lệnh, giờ biến động mạnh nhất 243% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,TUTUSDT,2025-09-19,that,"+76.4%; nến 1h Binance: 24/24 giờ có giao dịch, 823,628 lệnh, giờ biến động mạnh nhất 19% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,TUTUSDT,2025-10-10,that,"-57.8%; nến 1h Binance: 24/24 giờ có giao dịch, 444,183 lệnh, giờ biến động mạnh nhất 54% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,TUTUSDT,2026-08-07,that,"+59.0%; nến 1h Binance: 24/24 giờ có giao dịch, 314,258 lệnh, giờ biến động mạnh nhất 10% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,TUTUSDT,2026-08-08,that,"+180.0%; nến 1h Binance: 24/24 giờ có giao dịch, 2,370,173 lệnh, giờ biến động mạnh nhất 17% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,TUTUSDT,2026-08-09,that,"+85.1%; nến 1h Binance: 24/24 giờ có giao dịch, 9,832,354 lệnh, giờ biến động mạnh nhất 22% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,UMAUSDT,2024-01-19,that,+102.7%; Coinbase (sàn độc lập) cùng ngày +99.1%
+jump,crypto_futures,UNFIUSDT,2021-02-24,that,"+52.8%; nến 1h Binance: 24/24 giờ có giao dịch, 193,539 lệnh, giờ biến động mạnh nhất 15% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,UNFIUSDT,2022-05-29,that,+57.1%; Coinbase (sàn độc lập) cùng ngày +59.5%
+jump,crypto_futures,UNFIUSDT,2022-06-07,that,+450.0%; Coinbase (sàn độc lập) cùng ngày +456.9%
+jump,crypto_futures,UNFIUSDT,2022-06-08,that,-57.0%; Coinbase (sàn độc lập) cùng ngày -57.7%
+jump,crypto_futures,UNFIUSDT,2022-07-29,that,+62.8%; Coinbase (sàn độc lập) cùng ngày +62.4%
+jump,crypto_futures,UNIUSDT,2024-02-23,that,+54.9%; Coinbase (sàn độc lập) cùng ngày +54.9%
+jump,crypto_futures,USTCUSDT,2025-12-06,that,"+70.9%; nến 1h Binance: 24/24 giờ có giao dịch, 444,346 lệnh, giờ biến động mạnh nhất 24% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,VIRTUALUSDT,2025-05-08,that,"+50.0%; nến 1h Binance: 24/24 giờ có giao dịch, 1,054,860 lệnh, giờ biến động mạnh nhất 11% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,WAVESUSDT,2020-08-13,that,"+54.1%; nến 1h Binance: 24/24 giờ có giao dịch, 214,941 lệnh, giờ biến động mạnh nhất 14% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,WAVESUSDT,2022-03-01,that,"+65.4%; nến 1h Binance: 24/24 giờ có giao dịch, 399,237 lệnh, giờ biến động mạnh nhất 11% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,WAVESUSDT,2022-05-30,that,"+70.7%; nến 1h Binance: 24/24 giờ có giao dịch, 388,887 lệnh, giờ biến động mạnh nhất 19% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,WAVESUSDT,2023-06-24,that,"+57.3%; nến 1h Binance: 24/24 giờ có giao dịch, 1,118,231 lệnh, giờ biến động mạnh nhất 16% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,WLDUSDT,2023-12-16,that,"+54.6%; nến 1h Binance: 24/24 giờ có giao dịch, 1,170,595 lệnh, giờ biến động mạnh nhất 21% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,WLDUSDT,2024-03-09,that,"+55.2%; nến 1h Binance: 24/24 giờ có giao dịch, 2,178,095 lệnh, giờ biến động mạnh nhất 11% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,WLDUSDT,2025-09-08,that,+52.1%; Coinbase (sàn độc lập) cùng ngày +52.3%
+jump,crypto_futures,XLMUSDT,2021-01-06,that,+77.5%; Coinbase (sàn độc lập) cùng ngày +80.5%
+jump,crypto_futures,XLMUSDT,2023-07-13,that,+61.4%; Coinbase (sàn độc lập) cùng ngày +61.3%
+jump,crypto_futures,XLMUSDT,2024-11-16,that,+51.5%; Coinbase (sàn độc lập) cùng ngày +51.6%
+jump,crypto_futures,XLMUSDT,2024-11-23,that,+53.5%; Coinbase (sàn độc lập) cùng ngày +53.4%
+jump,crypto_futures,XPLUSDT,2025-09-25,that,"+62.4%; nến 1h Binance: 24/24 giờ có giao dịch, 5,738,352 lệnh, giờ biến động mạnh nhất 641% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,XRPUSDT,2021-01-30,that,"+56.9%; nến 1h Binance: 24/24 giờ có giao dịch, 2,525,559 lệnh, giờ biến động mạnh nhất 10% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,XRPUSDT,2023-07-13,that,"+73.2%; nến 1h Binance: 24/24 giờ có giao dịch, 2,895,839 lệnh, giờ biến động mạnh nhất 25% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,XVGUSDT,2024-02-25,that,"+54.5%; nến 1h Binance: 24/24 giờ có giao dịch, 363,514 lệnh, giờ biến động mạnh nhất 18% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,XVGUSDT,2024-11-15,that,"+52.6%; nến 1h Binance: 24/24 giờ có giao dịch, 673,509 lệnh, giờ biến động mạnh nhất 14% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,XVGUSDT,2024-12-03,that,"+80.1%; nến 1h Binance: 24/24 giờ có giao dịch, 2,189,080 lệnh, giờ biến động mạnh nhất 32% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,XVGUSDT,2025-10-02,that,"+50.1%; nến 1h Binance: 24/24 giờ có giao dịch, 265,060 lệnh, giờ biến động mạnh nhất 26% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,ZECUSDT,2025-10-01,that,+62.9%; Coinbase (sàn độc lập) cùng ngày +63.0%
+jump,crypto_futures,ZENUSDT,2024-12-20,that,+65.0%; Coinbase (sàn độc lập) cùng ngày +64.9%
+jump,crypto_futures,ZILUSDT,2022-03-26,that,"+88.6%; nến 1h Binance: 24/24 giờ có giao dịch, 883,045 lệnh, giờ biến động mạnh nhất 24% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,ZILUSDT,2022-03-30,that,"+74.8%; nến 1h Binance: 24/24 giờ có giao dịch, 2,609,192 lệnh, giờ biến động mạnh nhất 17% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_futures,ZRXUSDT,2021-02-05,that,+54.0%; Coinbase (sàn độc lập) cùng ngày +54.0%
+jump,crypto_futures,ZRXUSDT,2023-11-11,that,+60.4%; Coinbase (sàn độc lập) cùng ngày +59.9%
+jump,crypto_spot,ACEUSDT,2026-08-06,that,+57.0%; futures Binance cùng ngày +54.8%
+jump,crypto_spot,ACEUSDT,2026-08-14,that,+107.8%; futures Binance cùng ngày +107.8%
+jump,crypto_spot,ACHUSDT,2025-01-27,that,+68.9%; futures Binance cùng ngày +69.2%
+jump,crypto_spot,ADAUSDT,2025-03-02,that,+72.2%; futures Binance cùng ngày +72.0%
+jump,crypto_spot,ALGOUSDT,2020-03-12,that,-50.4%; Coinbase (sàn độc lập) cùng ngày -48.4%
+jump,crypto_spot,ALGOUSDT,2021-09-08,that,+50.0%; futures Binance cùng ngày +50.2%
+jump,crypto_spot,ALLOUSDT,2026-05-28,that,+76.7%; futures Binance cùng ngày +76.8%
+jump,crypto_spot,ALLOUSDT,2026-05-29,that,+57.7%; futures Binance cùng ngày +57.6%
+jump,crypto_spot,ALLOUSDT,2026-06-06,that,+95.7%; futures Binance cùng ngày +95.9%
+jump,crypto_spot,ALLOUSDT,2026-07-02,that,+50.1%; futures Binance cùng ngày +50.2%
+jump,crypto_spot,ALPACAUSDT,2023-07-31,that,"+54.7%; nến 1h Binance: 24/24 giờ có giao dịch, 240,180 lệnh, giờ biến động mạnh nhất 19% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,ALPACAUSDT,2024-08-22,that,"+77.2%; nến 1h Binance: 24/24 giờ có giao dịch, 484,507 lệnh, giờ biến động mạnh nhất 65% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,ALPACAUSDT,2025-04-25,that,+164.2%; futures Binance cùng ngày +163.3%
+jump,crypto_spot,ALPACAUSDT,2025-04-26,that,+73.8%; futures Binance cùng ngày +74.2%
+jump,crypto_spot,ALPACAUSDT,2025-04-30,that,"+195.3%; nến 1h Binance: 24/24 giờ có giao dịch, 2,222,499 lệnh, giờ biến động mạnh nhất 78% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,APEUSDT,2022-03-18,that,+53.5%; futures Binance cùng ngày +53.2%
+jump,crypto_spot,APEUSDT,2024-10-20,that,+71.2%; futures Binance cùng ngày +71.0%
+jump,crypto_spot,APEUSDT,2026-04-24,that,+77.5%; futures Binance cùng ngày +77.0%
+jump,crypto_spot,API3USDT,2023-08-06,that,+62.6%; futures Binance cùng ngày +63.2%
+jump,crypto_spot,API3USDT,2024-01-20,that,+62.8%; futures Binance cùng ngày +60.6%
+jump,crypto_spot,API3USDT,2025-03-22,that,+50.2%; futures Binance cùng ngày +50.4%
+jump,crypto_spot,API3USDT,2025-08-19,that,+57.8%; futures Binance cùng ngày +57.3%
+jump,crypto_spot,ARPAUSDT,2020-03-12,that,"-51.5%; nến 1h Binance: 24/24 giờ có giao dịch, 5,807 lệnh, giờ biến động mạnh nhất 22% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,ARPAUSDT,2020-07-09,that,"+75.8%; nến 1h Binance: 24/24 giờ có giao dịch, 64,602 lệnh, giờ biến động mạnh nhất 16% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,ARPAUSDT,2023-05-24,that,+62.7%; futures Binance cùng ngày +60.9%
+jump,crypto_spot,ARPAUSDT,2026-01-19,that,+56.0%; futures Binance cùng ngày +56.3%
+jump,crypto_spot,AUCTIONUSDT,2022-03-19,that,+65.2%; Coinbase (sàn độc lập) cùng ngày +64.9%
+jump,crypto_spot,AUCTIONUSDT,2026-01-25,that,+66.2%; Coinbase (sàn độc lập) cùng ngày +63.7%
+jump,crypto_spot,AVAXUSDT,2021-02-10,that,+71.3%; futures Binance cùng ngày +72.1%
+jump,crypto_spot,AXSUSDT,2021-04-05,that,+58.2%; futures Binance cùng ngày +58.3%
+jump,crypto_spot,AXSUSDT,2021-07-23,that,+71.5%; futures Binance cùng ngày +71.4%
+jump,crypto_spot,BAKEUSDT,2021-05-01,that,"+52.1%; nến 1h Binance: 24/24 giờ có giao dịch, 568,053 lệnh, giờ biến động mạnh nhất 17% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,BAKEUSDT,2022-03-31,that,+86.8%; futures Binance cùng ngày +86.6%
+jump,crypto_spot,BAKEUSDT,2023-12-05,that,+77.4%; futures Binance cùng ngày +77.1%
+jump,crypto_spot,BAKEUSDT,2023-12-20,that,+54.7%; futures Binance cùng ngày +55.2%
+jump,crypto_spot,BAKEUSDT,2023-12-24,that,+57.5%; futures Binance cùng ngày +57.5%
+jump,crypto_spot,BAKEUSDT,2025-02-12,that,+100.3%; futures Binance cùng ngày +100.1%
+jump,crypto_spot,BAKEUSDT,2025-09-10,that,+239.0%; futures Binance cùng ngày +240.5%
+jump,crypto_spot,BANDUSDT,2020-03-10,that,"+76.8%; nến 1h Binance: 24/24 giờ có giao dịch, 20,434 lệnh, giờ biến động mạnh nhất 23% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,BANDUSDT,2022-11-03,that,+128.6%; futures Binance cùng ngày +113.0%
+jump,crypto_spot,BANDUSDT,2022-11-10,that,+65.0%; futures Binance cùng ngày +65.0%
+jump,crypto_spot,BANKUSDT,2026-07-18,that,+57.7%; futures Binance cùng ngày +57.7%
+jump,crypto_spot,BANKUSDT,2026-07-19,that,+103.4%; futures Binance cùng ngày +103.3%
+jump,crypto_spot,BANKUSDT,2026-07-30,that,-62.9%; futures Binance cùng ngày -64.6%
+jump,crypto_spot,BARDUSDT,2025-09-23,that,+60.0%; futures Binance cùng ngày +60.1%
+jump,crypto_spot,BARDUSDT,2026-03-05,that,+55.3%; futures Binance cùng ngày +56.2%
+jump,crypto_spot,BARDUSDT,2026-11-12,that,+51.9%; futures Binance cùng ngày +48.3%
+jump,crypto_spot,BCHABCUSDT,2018-12-20,that,"+51.5%; nến 1h Binance: 24/24 giờ có giao dịch, 287,502 lệnh, giờ biến động mạnh nhất 10% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,BCHUSDT,2021-05-05,that,+52.9%; futures Binance cùng ngày +52.9%
+jump,crypto_spot,BCHUSDT,2024-03-02,that,+58.4%; futures Binance cùng ngày +58.5%
+jump,crypto_spot,BELUSDT,2020-09-19,that,"+53.1%; nến 1h Binance: 24/24 giờ có giao dịch, 153,836 lệnh, giờ biến động mạnh nhất 18% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,BELUSDT,2022-05-28,that,"+65.1%; nến 1h Binance: 24/24 giờ có giao dịch, 28,099 lệnh, giờ biến động mạnh nhất 47% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,BELUSDT,2022-05-29,that,"+85.1%; nến 1h Binance: 24/24 giờ có giao dịch, 670,499 lệnh, giờ biến động mạnh nhất 32% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,BELUSDT,2022-06-07,that,+71.4%; futures Binance cùng ngày +71.4%
+jump,crypto_spot,BELUSDT,2023-02-20,that,+56.8%; futures Binance cùng ngày +53.5%
+jump,crypto_spot,BIOUSDT,2026-04-15,that,+56.1%; futures Binance cùng ngày +56.4%
+jump,crypto_spot,BLZUSDT,2023-08-13,that,+58.2%; futures Binance cùng ngày +55.7%
+jump,crypto_spot,BNBUSDT,2018-01-05,that,"+62.9%; nến 1h Binance: 24/24 giờ có giao dịch, 51,841 lệnh, giờ biến động mạnh nhất 19% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,BNBUSDT,2018-01-06,that,"+51.8%; nến 1h Binance: 24/24 giờ có giao dịch, 70,041 lệnh, giờ biến động mạnh nhất 12% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,BNBUSDT,2021-02-19,that,+70.3%; futures Binance cùng ngày +70.8%
+jump,crypto_spot,BNXUSDT,2025-02-08,that,+125.4%; futures Binance cùng ngày +123.7%
+jump,crypto_spot,BONDUSDT,2022-07-16,that,+115.8%; Coinbase (sàn độc lập) cùng ngày +116.5%
+jump,crypto_spot,BONDUSDT,2022-07-20,that,+54.2%; Coinbase (sàn độc lập) cùng ngày +53.8%
+jump,crypto_spot,BONDUSDT,2023-10-13,that,"+66.9%; nến 1h Binance: 24/24 giờ có giao dịch, 385,718 lệnh, giờ biến động mạnh nhất 19% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,BONDUSDT,2023-10-14,that,"+97.5%; nến 1h Binance: 24/24 giờ có giao dịch, 713,224 lệnh, giờ biến động mạnh nhất 20% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,BONDUSDT,2023-12-24,that,+76.0%; futures Binance cùng ngày +76.1%
+jump,crypto_spot,BTTUSDT,2021-02-08,that,"+114.7%; nến 1h Binance: 24/24 giờ có giao dịch, 621,914 lệnh, giờ biến động mạnh nhất 50% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,BURGERUSDT,2021-05-02,that,"+67.9%; nến 1h Binance: 24/24 giờ có giao dịch, 500,756 lệnh, giờ biến động mạnh nhất 14% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,BURGERUSDT,2021-05-24,that,"+86.2%; nến 1h Binance: 24/24 giờ có giao dịch, 72,158 lệnh, giờ biến động mạnh nhất 17% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,BURGERUSDT,2022-05-24,that,"+59.9%; nến 1h Binance: 24/24 giờ có giao dịch, 91,994 lệnh, giờ biến động mạnh nhất 24% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,BURGERUSDT,2022-06-04,that,"+63.8%; nến 1h Binance: 24/24 giờ có giao dịch, 266,528 lệnh, giờ biến động mạnh nhất 28% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,BURGERUSDT,2022-07-06,that,"+68.5%; nến 1h Binance: 24/24 giờ có giao dịch, 476,294 lệnh, giờ biến động mạnh nhất 17% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,BURGERUSDT,2025-03-21,that,"-54.1%; nến 1h Binance: 24/24 giờ có giao dịch, 218,402 lệnh, giờ biến động mạnh nhất 28% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,BURGERUSDT,2025-03-27,that,"-51.5%; nến 1h Binance: 24/24 giờ có giao dịch, 57,131 lệnh, giờ biến động mạnh nhất 26% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,CELOUSDT,2021-08-30,that,"+67.1%; nến 1h Binance: 24/24 giờ có giao dịch, 729,951 lệnh, giờ biến động mạnh nhất 122% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,CELOUSDT,2024-03-11,that,+51.0%; futures Binance cùng ngày +51.1%
+jump,crypto_spot,CFXUSDT,2021-09-18,that,"+141.0%; nến 1h Binance: 24/24 giờ có giao dịch, 911,650 lệnh, giờ biến động mạnh nhất 51% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,CFXUSDT,2023-01-26,that,"+91.5%; nến 1h Binance: 24/24 giờ có giao dịch, 267,712 lệnh, giờ biến động mạnh nhất 46% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,CFXUSDT,2023-02-15,that,"+64.8%; nến 1h Binance: 24/24 giờ có giao dịch, 346,561 lệnh, giờ biến động mạnh nhất 22% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,CFXUSDT,2025-07-20,that,+107.3%; futures Binance cùng ngày +107.5%
+jump,crypto_spot,CHRUSDT,2021-03-08,that,"+55.6%; nến 1h Binance: 24/24 giờ có giao dịch, 223,639 lệnh, giờ biến động mạnh nhất 12% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,CHRUSDT,2021-03-09,that,"+70.2%; nến 1h Binance: 24/24 giờ có giao dịch, 661,537 lệnh, giờ biến động mạnh nhất 15% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,CHRUSDT,2021-11-02,that,+50.1%; futures Binance cùng ngày +50.3%
+jump,crypto_spot,CHZUSDT,2020-03-12,that,"-52.3%; nến 1h Binance: 24/24 giờ có giao dịch, 18,454 lệnh, giờ biến động mạnh nhất 22% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,CHZUSDT,2021-03-08,that,+70.9%; futures Binance cùng ngày +70.8%
+jump,crypto_spot,CHZUSDT,2021-03-12,that,+103.4%; futures Binance cùng ngày +103.6%
+jump,crypto_spot,CKBUSDT,2024-02-13,that,+54.1%; futures Binance cùng ngày +54.0%
+jump,crypto_spot,CKBUSDT,2024-09-13,that,+51.1%; futures Binance cùng ngày +50.0%
+jump,crypto_spot,CKBUSDT,2026-12-05,that,+91.6%; futures Binance cùng ngày +90.7%
+jump,crypto_spot,COCOSUSDT,2021-01-15,that,"+108.2%; nến 1h Binance: 24/24 giờ có giao dịch, 94,731 lệnh, giờ biến động mạnh nhất 48% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,COCOSUSDT,2021-03-11,that,"+57.6%; nến 1h Binance: 24/24 giờ có giao dịch, 176,902 lệnh, giờ biến động mạnh nhất 16% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,COCOSUSDT,2021-11-19,that,"+125.7%; nến 1h Binance: 24/24 giờ có giao dịch, 717,327 lệnh, giờ biến động mạnh nhất 37% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,COCOSUSDT,2021-11-20,that,"+172.1%; nến 1h Binance: 24/24 giờ có giao dịch, 3,480,484 lệnh, giờ biến động mạnh nhất 48% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,COCOSUSDT,2021-11-24,that,"+74.2%; nến 1h Binance: 24/24 giờ có giao dịch, 1,637,492 lệnh, giờ biến động mạnh nhất 29% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,COCOSUSDT,2022-11-26,that,"+107.6%; nến 1h Binance: 24/24 giờ có giao dịch, 181,469 lệnh, giờ biến động mạnh nhất 27% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,COCOSUSDT,2023-02-18,that,"+76.2%; nến 1h Binance: 24/24 giờ có giao dịch, 518,437 lệnh, giờ biến động mạnh nhất 22% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,CRVUSDT,2020-10-27,that,+62.2%; futures Binance cùng ngày +54.1%
+jump,crypto_spot,CRVUSDT,2021-01-17,that,+52.6%; futures Binance cùng ngày +52.6%
+jump,crypto_spot,CVCUSDT,2020-11-06,that,"+63.7%; nến 1h Binance: 24/24 giờ có giao dịch, 81,697 lệnh, giờ biến động mạnh nhất 23% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,CVCUSDT,2020-11-08,that,"+62.4%; nến 1h Binance: 24/24 giờ có giao dịch, 49,391 lệnh, giờ biến động mạnh nhất 14% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,CVCUSDT,2020-11-09,that,"+95.1%; nến 1h Binance: 24/24 giờ có giao dịch, 155,460 lệnh, giờ biến động mạnh nhất 16% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,CVCUSDT,2021-01-07,that,+97.0%; futures Binance cùng ngày +90.7%
+jump,crypto_spot,CVCUSDT,2021-05-20,that,+57.4%; futures Binance cùng ngày +58.0%
+jump,crypto_spot,CVCUSDT,2021-09-04,that,+139.7%; futures Binance cùng ngày +137.8%
+jump,crypto_spot,DARUSDT,2022-04-28,that,"+79.9%; nến 1h Binance: 24/24 giờ có giao dịch, 1,308,165 lệnh, giờ biến động mạnh nhất 22% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,DARUSDT,2024-08-18,that,+57.7%; futures Binance cùng ngày +57.1%
+jump,crypto_spot,DASHUSDT,2021-02-13,that,+57.6%; futures Binance cùng ngày +57.6%
+jump,crypto_spot,DENTUSDT,2021-02-11,that,"+149.1%; nến 1h Binance: 23/24 giờ có giao dịch, 326,057 lệnh, giờ biến động mạnh nhất 40% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,DENTUSDT,2021-03-22,that,"+50.4%; nến 1h Binance: 24/24 giờ có giao dịch, 973,872 lệnh, giờ biến động mạnh nhất 21% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,DENTUSDT,2026-02-26,that,+60.5%; futures Binance cùng ngày +61.9%
+jump,crypto_spot,DEXEUSDT,2021-07-24,that,"+172.4%; nến 1h Binance: 24/24 giờ có giao dịch, 559,728 lệnh, giờ biến động mạnh nhất 70% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,DEXEUSDT,2025-10-10,that,-50.9%; futures Binance cùng ngày -51.0%
+jump,crypto_spot,DEXEUSDT,2026-07-21,that,-82.5%; futures Binance cùng ngày -83.6%
+jump,crypto_spot,DEXEUSDT,2026-07-23,that,-62.4%; futures Binance cùng ngày -64.1%
+jump,crypto_spot,DEXEUSDT,2026-07-24,that,+134.5%; futures Binance cùng ngày +159.5%
+jump,crypto_spot,DOGEUSDT,2020-07-08,that,"+52.0%; nến 1h Binance: 24/24 giờ có giao dịch, 249,147 lệnh, giờ biến động mạnh nhất 26% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,DOGEUSDT,2021-01-02,that,+85.3%; futures Binance cùng ngày +85.6%
+jump,crypto_spot,DOGEUSDT,2021-01-28,that,+392.4%; futures Binance cùng ngày +389.8%
+jump,crypto_spot,DOGEUSDT,2021-04-15,that,+50.2%; futures Binance cùng ngày +49.2%
+jump,crypto_spot,DOGEUSDT,2021-04-16,that,+100.4%; futures Binance cùng ngày +101.2%
+jump,crypto_spot,DOTUSDT,2020-08-22,that,"+57.2%; nến 1h Binance: 24/24 giờ có giao dịch, 289,179 lệnh, giờ biến động mạnh nhất 15% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,EDENUSDT,2026-05-19,that,+69.0%; futures Binance cùng ngày +69.1%
+jump,crypto_spot,EDENUSDT,2026-08-13,that,+56.9%; futures Binance cùng ngày +56.9%
+jump,crypto_spot,EDENUSDT,2026-12-08,that,+116.9%; futures Binance cùng ngày +117.3%
+jump,crypto_spot,EDENUSDT,2026-12-15,that,-64.3%; futures Binance cùng ngày -64.7%
+jump,crypto_spot,ENJUSDT,2021-05-26,that,+56.0%; futures Binance cùng ngày +56.1%
+jump,crypto_spot,ENJUSDT,2026-04-15,that,+50.1%; futures Binance cùng ngày +52.9%
+jump,crypto_spot,ENSUSDT,2024-11-27,that,+51.7%; futures Binance cùng ngày +51.7%
+jump,crypto_spot,EOSUSDT,2021-05-11,that,+56.6%; futures Binance cùng ngày +56.7%
+jump,crypto_spot,EULUSDT,2026-07-25,that,+79.0%; futures Binance cùng ngày +79.2%
+jump,crypto_spot,EULUSDT,2026-11-30,that,+92.1%; futures Binance cùng ngày +76.0%
+jump,crypto_spot,FETUSDT,2020-03-12,that,"-62.2%; nến 1h Binance: 24/24 giờ có giao dịch, 19,131 lệnh, giờ biến động mạnh nhất 24% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,FETUSDT,2025-11-07,that,+57.8%; futures Binance cùng ngày +58.0%
+jump,crypto_spot,FILUSDT,2021-02-09,that,+59.5%; futures Binance cùng ngày +59.6%
+jump,crypto_spot,FILUSDT,2025-11-07,that,+79.2%; futures Binance cùng ngày +78.4%
+jump,crypto_spot,FLMUSDT,2023-09-05,that,+62.0%; futures Binance cùng ngày +61.5%
+jump,crypto_spot,FLMUSDT,2025-04-30,that,+63.8%; futures Binance cùng ngày +63.5%
+jump,crypto_spot,FLOKIUSDT,2024-03-01,that,+63.0%; futures Binance cùng ngày +63.3%
+jump,crypto_spot,FLOKIUSDT,2024-03-02,that,+52.2%; futures Binance cùng ngày +52.3%
+jump,crypto_spot,FLOKIUSDT,2024-03-08,that,+66.4%; futures Binance cùng ngày +66.3%
+jump,crypto_spot,FRONTUSDT,2023-09-22,that,"+69.1%; nến 1h Binance: 24/24 giờ có giao dịch, 395,804 lệnh, giờ biến động mạnh nhất 24% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,FRONTUSDT,2024-03-14,that,+56.4%; futures Binance cùng ngày +56.3%
+jump,crypto_spot,FTMUSDT,2020-03-12,that,"-56.3%; nến 1h Binance: 24/24 giờ có giao dịch, 5,522 lệnh, giờ biến động mạnh nhất 22% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,FTTUSDT,2022-11-08,that,-75.1%; futures Binance cùng ngày -75.2%
+jump,crypto_spot,FTTUSDT,2022-11-09,that,-58.7%; futures Binance cùng ngày -67.4%
+jump,crypto_spot,FTTUSDT,2022-11-10,that,"+54.3%; nến 1h Binance: 24/24 giờ có giao dịch, 1,357,862 lệnh, giờ biến động mạnh nhất 21% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,FTTUSDT,2023-11-09,that,"+62.2%; nến 1h Binance: 24/24 giờ có giao dịch, 686,043 lệnh, giờ biến động mạnh nhất 36% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,FTTUSDT,2023-11-10,that,"+96.7%; nến 1h Binance: 24/24 giờ có giao dịch, 1,255,030 lệnh, giờ biến động mạnh nhất 16% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,FTTUSDT,2024-09-29,that,"+57.1%; nến 1h Binance: 24/24 giờ có giao dịch, 818,146 lệnh, giờ biến động mạnh nhất 47% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,GALAUSDT,2021-09-16,that,"+94.8%; nến 1h Binance: 24/24 giờ có giao dịch, 2,187,122 lệnh, giờ biến động mạnh nhất 21% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,GALAUSDT,2021-11-17,that,+100.6%; futures Binance cùng ngày +100.5%
+jump,crypto_spot,GALAUSDT,2021-11-20,that,+51.1%; futures Binance cùng ngày +51.2%
+jump,crypto_spot,GALAUSDT,2021-11-24,that,+54.5%; futures Binance cùng ngày +54.5%
+jump,crypto_spot,GASUSDT,2023-11-04,that,+56.2%; futures Binance cùng ngày +55.6%
+jump,crypto_spot,GASUSDT,2023-11-11,that,-52.0%; futures Binance cùng ngày -50.2%
+jump,crypto_spot,GMTUSDT,2022-03-12,that,"+78.4%; nến 1h Binance: 24/24 giờ có giao dịch, 1,748,490 lệnh, giờ biến động mạnh nhất 32% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,GMTUSDT,2022-03-16,that,+67.5%; futures Binance cùng ngày +67.3%
+jump,crypto_spot,GMTUSDT,2022-03-17,that,+51.1%; futures Binance cùng ngày +49.6%
+jump,crypto_spot,GRTUSDT,2020-12-18,that,+112.8%; Coinbase (sàn độc lập) cùng ngày +113.3%
+jump,crypto_spot,GRTUSDT,2020-12-19,that,+82.8%; Coinbase (sàn độc lập) cùng ngày +82.8%
+jump,crypto_spot,GRTUSDT,2020-12-20,that,+54.6%; futures Binance cùng ngày +57.4%
+jump,crypto_spot,GRTUSDT,2021-02-11,that,+60.8%; futures Binance cùng ngày +60.5%
+jump,crypto_spot,GRTUSDT,2023-02-07,that,+61.6%; futures Binance cùng ngày +61.4%
+jump,crypto_spot,GXSUSDT,2021-12-02,that,"+350.9%; nến 1h Binance: 24/24 giờ có giao dịch, 2,010,131 lệnh, giờ biến động mạnh nhất 75% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,GXSUSDT,2021-12-16,that,"+109.2%; nến 1h Binance: 24/24 giờ có giao dịch, 1,092,793 lệnh, giờ biến động mạnh nhất 23% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,HBARUSDT,2020-02-11,that,"+79.3%; nến 1h Binance: 24/24 giờ có giao dịch, 38,583 lệnh, giờ biến động mạnh nhất 68% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,HBARUSDT,2020-02-12,that,"+101.7%; nến 1h Binance: 24/24 giờ có giao dịch, 137,796 lệnh, giờ biến động mạnh nhất 27% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,HBARUSDT,2021-01-08,that,"+59.3%; nến 1h Binance: 24/24 giờ có giao dịch, 210,075 lệnh, giờ biến động mạnh nhất 38% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,HBARUSDT,2024-04-23,that,+72.9%; futures Binance cùng ngày +72.2%
+jump,crypto_spot,HBARUSDT,2024-11-18,that,+59.9%; futures Binance cùng ngày +59.6%
+jump,crypto_spot,HIFIUSDT,2023-09-17,that,-61.1%; futures Binance cùng ngày -49.9%
+jump,crypto_spot,HIFIUSDT,2025-09-12,that,+440.5%; futures Binance cùng ngày +440.3%
+jump,crypto_spot,HIFIUSDT,2025-09-15,that,-59.3%; futures Binance cùng ngày -59.7%
+jump,crypto_spot,HIGHUSDT,2022-03-19,that,+84.2%; Coinbase (sàn độc lập) cùng ngày +83.7%
+jump,crypto_spot,HIGHUSDT,2023-01-29,that,+115.3%; Coinbase (sàn độc lập) cùng ngày +115.3%
+jump,crypto_spot,HIGHUSDT,2025-04-19,that,+50.8%; futures Binance cùng ngày +49.9%
+jump,crypto_spot,HIGHUSDT,2026-04-18,that,+113.6%; futures Binance cùng ngày +116.9%
+jump,crypto_spot,HOTUSDT,2021-02-21,that,"+66.0%; nến 1h Binance: 24/24 giờ có giao dịch, 422,864 lệnh, giờ biến động mạnh nhất 15% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,HOTUSDT,2021-03-13,that,"+55.9%; nến 1h Binance: 24/24 giờ có giao dịch, 613,072 lệnh, giờ biến động mạnh nhất 25% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,HOTUSDT,2021-03-14,that,"+57.5%; nến 1h Binance: 24/24 giờ có giao dịch, 950,826 lệnh, giờ biến động mạnh nhất 15% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,IDEXUSDT,2021-09-11,that,"+71.9%; nến 1h Binance: 24/24 giờ có giao dịch, 566,693 lệnh, giờ biến động mạnh nhất 38% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,IDEXUSDT,2022-02-02,that,+60.9%; Coinbase (sàn độc lập) cùng ngày +60.8%
+jump,crypto_spot,IDEXUSDT,2022-05-17,that,+115.7%; Coinbase (sàn độc lập) cùng ngày +114.8%
+jump,crypto_spot,IDEXUSDT,2024-12-08,that,+62.0%; Coinbase (sàn độc lập) cùng ngày +68.8%
+jump,crypto_spot,INJUSDT,2020-10-23,that,"+50.9%; nến 1h Binance: 24/24 giờ có giao dịch, 64,424 lệnh, giờ biến động mạnh nhất 10% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,IOSTUSDT,2021-01-15,that,+67.6%; futures Binance cùng ngày +66.7%
+jump,crypto_spot,IOSTUSDT,2026-09-09,that,+120.6%; futures Binance cùng ngày +116.8%
+jump,crypto_spot,IOTXUSDT,2021-04-30,that,"+52.7%; nến 1h Binance: 24/24 giờ có giao dịch, 636,569 lệnh, giờ biến động mạnh nhất 48% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,IOTXUSDT,2021-08-10,that,"+77.3%; nến 1h Binance: 24/24 giờ có giao dịch, 604,690 lệnh, giờ biến động mạnh nhất 44% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,IOTXUSDT,2021-08-11,that,"+93.9%; nến 1h Binance: 24/24 giờ có giao dịch, 2,370,759 lệnh, giờ biến động mạnh nhất 20% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,IOTXUSDT,2021-11-03,that,+70.0%; futures Binance cùng ngày +69.8%
+jump,crypto_spot,IOTXUSDT,2021-11-10,that,+121.0%; futures Binance cùng ngày +120.4%
+jump,crypto_spot,IOTXUSDT,2023-12-04,that,+52.2%; futures Binance cùng ngày +51.0%
+jump,crypto_spot,IOTXUSDT,2026-12-09,that,+128.7%; futures Binance cùng ngày +116.0%
+jump,crypto_spot,JASMYUSDT,2021-12-21,that,+50.5%; Coinbase (sàn độc lập) cùng ngày +49.1%
+jump,crypto_spot,JASMYUSDT,2022-03-14,that,+54.3%; Coinbase (sàn độc lập) cùng ngày +53.1%
+jump,crypto_spot,JASMYUSDT,2022-03-18,that,+81.7%; Coinbase (sàn độc lập) cùng ngày +82.4%
+jump,crypto_spot,KAVAUSDT,2020-03-12,that,"-56.9%; nến 1h Binance: 24/24 giờ có giao dịch, 10,577 lệnh, giờ biến động mạnh nhất 23% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,KAVAUSDT,2026-11-14,that,-58.9%; futures Binance cùng ngày -59.0%
+jump,crypto_spot,KSMUSDT,2024-11-23,that,+119.7%; futures Binance cùng ngày +110.9%
+jump,crypto_spot,LEVERUSDT,2022-07-14,that,"+116.7%; nến 1h Binance: 24/24 giờ có giao dịch, 532,892 lệnh, giờ biến động mạnh nhất 40% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,LEVERUSDT,2022-11-22,that,"+54.1%; nến 1h Binance: 24/24 giờ có giao dịch, 157,219 lệnh, giờ biến động mạnh nhất 17% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,LEVERUSDT,2022-12-11,that,"+71.5%; nến 1h Binance: 24/24 giờ có giao dịch, 179,100 lệnh, giờ biến động mạnh nhất 26% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,LINAUSDT,2025-03-21,that,-52.0%; futures Binance cùng ngày -51.9%
+jump,crypto_spot,LINKUSDT,2019-06-13,that,"+63.2%; nến 1h Binance: 24/24 giờ có giao dịch, 121,167 lệnh, giờ biến động mạnh nhất 54% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,LOOMUSDT,2023-09-22,that,"+63.2%; nến 1h Binance: 24/24 giờ có giao dịch, 428,242 lệnh, giờ biến động mạnh nhất 17% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,LPTUSDT,2024-02-16,that,+77.7%; futures Binance cùng ngày +77.3%
+jump,crypto_spot,LPTUSDT,2025-05-30,that,+114.5%; futures Binance cùng ngày +113.3%
+jump,crypto_spot,LRCUSDT,2021-01-03,that,+56.7%; futures Binance cùng ngày +55.4%
+jump,crypto_spot,LRCUSDT,2021-08-22,that,+56.7%; futures Binance cùng ngày +57.3%
+jump,crypto_spot,LRCUSDT,2021-11-01,that,+61.2%; futures Binance cùng ngày +61.1%
+jump,crypto_spot,LUNA2USDT,2022-09-09,that,"+167.6%; nến 1h Binance: 24/24 giờ có giao dịch, 2,465,032 lệnh, giờ biến động mạnh nhất 120% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,LUNA2USDT,2023-11-10,that,+74.9%; futures Binance cùng ngày +74.8%
+jump,crypto_spot,LUNAUSDT,2021-02-08,that,+87.4%; futures Binance cùng ngày +88.2%
+jump,crypto_spot,LUNAUSDT,2021-05-24,that,+62.4%; futures Binance cùng ngày +62.4%
+jump,crypto_spot,LUNAUSDT,2022-05-09,that,-52.9%; futures Binance cùng ngày -53.1%
+jump,crypto_spot,LUNAUSDT,2022-05-11,that,-93.8%; futures Binance cùng ngày -93.8%
+jump,crypto_spot,LUNAUSDT,2022-05-12,that,-100.0%; futures Binance cùng ngày -99.3%
+jump,crypto_spot,LUNAUSDT,2022-05-13,that,"-84.4%; nến 1h Binance: 24/24 giờ có giao dịch, 2,274,232 lệnh, giờ biến động mạnh nhất 756% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,LUNCUSDT,2022-09-26,that,+57.6%; futures Binance cùng ngày +57.6%
+jump,crypto_spot,LUNCUSDT,2025-12-05,that,+80.7%; futures Binance cùng ngày +81.1%
+jump,crypto_spot,MANAUSDT,2021-10-29,that,+50.9%; futures Binance cùng ngày +50.8%
+jump,crypto_spot,MANAUSDT,2021-10-30,that,+157.1%; futures Binance cùng ngày +157.0%
+jump,crypto_spot,MASKUSDT,2021-07-13,that,"+54.7%; nến 1h Binance: 24/24 giờ có giao dịch, 95,746 lệnh, giờ biến động mạnh nhất 23% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,MASKUSDT,2021-09-12,that,+52.3%; futures Binance cùng ngày +52.1%
+jump,crypto_spot,MASKUSDT,2022-10-29,that,+50.8%; futures Binance cùng ngày +50.6%
+jump,crypto_spot,MASKUSDT,2022-11-02,that,+88.0%; futures Binance cùng ngày +86.1%
+jump,crypto_spot,MATICUSDT,2019-05-13,that,"+63.8%; nến 1h Binance: 24/24 giờ có giao dịch, 48,430 lệnh, giờ biến động mạnh nhất 14% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,MATICUSDT,2019-05-19,that,"+63.4%; nến 1h Binance: 24/24 giờ có giao dịch, 108,635 lệnh, giờ biến động mạnh nhất 14% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,MATICUSDT,2020-03-12,that,"-51.9%; nến 1h Binance: 24/24 giờ có giao dịch, 54,471 lệnh, giờ biến động mạnh nhất 26% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,MATICUSDT,2021-04-27,that,+54.3%; futures Binance cùng ngày +54.2%
+jump,crypto_spot,MATICUSDT,2021-05-24,that,+62.9%; futures Binance cùng ngày +63.5%
+jump,crypto_spot,MDXUSDT,2022-10-14,that,"+63.0%; nến 1h Binance: 24/24 giờ có giao dịch, 656,079 lệnh, giờ biến động mạnh nhất 24% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,MDXUSDT,2024-07-12,that,"+143.7%; nến 1h Binance: 24/24 giờ có giao dịch, 483,999 lệnh, giờ biến động mạnh nhất 49% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,MKRUSDT,2021-01-09,that,+53.7%; futures Binance cùng ngày +53.1%
+jump,crypto_spot,MKRUSDT,2021-05-24,that,+54.0%; futures Binance cùng ngày +54.6%
+jump,crypto_spot,MMTUSDT,2025-11-05,that,-71.6%; futures Binance cùng ngày -71.4%
+jump,crypto_spot,MMTUSDT,2026-11-18,that,+57.4%; futures Binance cùng ngày +57.4%
+jump,crypto_spot,MOVRUSDT,2023-12-23,that,"+146.8%; nến 1h Binance: 24/24 giờ có giao dịch, 1,200,568 lệnh, giờ biến động mạnh nhất 25% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,MOVRUSDT,2026-04-17,that,+101.9%; futures Binance cùng ngày +101.8%
+jump,crypto_spot,MOVRUSDT,2026-04-23,that,+58.3%; futures Binance cùng ngày +58.5%
+jump,crypto_spot,MOVRUSDT,2026-09-30,that,+73.7%; futures Binance cùng ngày +74.2%
+jump,crypto_spot,MTLUSDT,2020-03-25,that,"+56.0%; nến 1h Binance: 24/24 giờ có giao dịch, 12,696 lệnh, giờ biến động mạnh nhất 15% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,MTLUSDT,2021-02-05,that,"+51.4%; nến 1h Binance: 24/24 giờ có giao dịch, 126,422 lệnh, giờ biến động mạnh nhất 22% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,MTLUSDT,2021-03-29,that,"+218.9%; nến 1h Binance: 24/24 giờ có giao dịch, 1,174,164 lệnh, giờ biến động mạnh nhất 99% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,MTLUSDT,2021-08-31,that,+79.8%; futures Binance cùng ngày +78.5%
+jump,crypto_spot,MTLUSDT,2022-04-12,that,+57.4%; futures Binance cùng ngày +56.2%
+jump,crypto_spot,MULTIUSDT,2023-09-04,that,+115.8%; Coinbase (sàn độc lập) cùng ngày +87.9%
+jump,crypto_spot,MULTIUSDT,2024-01-23,that,"+92.9%; nến 1h Binance: 24/24 giờ có giao dịch, 1,307,538 lệnh, giờ biến động mạnh nhất 72% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,NEIROUSDT,2024-09-17,that,+91.6%; futures Binance cùng ngày +91.8%
+jump,crypto_spot,NEIROUSDT,2024-09-23,that,+52.3%; futures Binance cùng ngày +52.1%
+jump,crypto_spot,NEIROUSDT,2024-11-06,that,+54.7%; futures Binance cùng ngày +54.9%
+jump,crypto_spot,NULSUSDT,2021-12-02,that,"+111.3%; nến 1h Binance: 24/24 giờ có giao dịch, 1,133,032 lệnh, giờ biến động mạnh nhất 85% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,NULSUSDT,2024-03-18,that,"+59.5%; nến 1h Binance: 24/24 giờ có giao dịch, 507,740 lệnh, giờ biến động mạnh nhất 29% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,NULSUSDT,2024-03-24,that,"+50.0%; nến 1h Binance: 24/24 giờ có giao dịch, 737,676 lệnh, giờ biến động mạnh nhất 13% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,OGNUSDT,2020-02-06,that,"+107.4%; nến 1h Binance: 24/24 giờ có giao dịch, 41,455 lệnh, giờ biến động mạnh nhất 34% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,OGNUSDT,2020-03-12,that,"-56.2%; nến 1h Binance: 24/24 giờ có giao dịch, 15,122 lệnh, giờ biến động mạnh nhất 24% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,OGNUSDT,2020-06-18,that,"+64.4%; nến 1h Binance: 24/24 giờ có giao dịch, 101,110 lệnh, giờ biến động mạnh nhất 28% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,OGNUSDT,2021-03-15,that,"+57.2%; nến 1h Binance: 24/24 giờ có giao dịch, 250,429 lệnh, giờ biến động mạnh nhất 20% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,OGNUSDT,2021-05-25,that,+55.6%; futures Binance cùng ngày +55.5%
+jump,crypto_spot,OGNUSDT,2023-07-23,that,+63.1%; futures Binance cùng ngày +63.1%
+jump,crypto_spot,OGNUSDT,2026-03-11,that,+52.8%; futures Binance cùng ngày +50.8%
+jump,crypto_spot,OGNUSDT,2026-10-08,that,+99.9%; futures Binance cùng ngày +100.0%
+jump,crypto_spot,OGUSDT,2021-01-13,that,"+106.1%; nến 1h Binance: 24/24 giờ có giao dịch, 50,048 lệnh, giờ biến động mạnh nhất 61% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,OGUSDT,2022-05-23,that,"+64.5%; nến 1h Binance: 24/24 giờ có giao dịch, 365,646 lệnh, giờ biến động mạnh nhất 42% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,OGUSDT,2023-04-07,that,"+86.8%; nến 1h Binance: 24/24 giờ có giao dịch, 221,379 lệnh, giờ biến động mạnh nhất 19% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,OGUSDT,2023-04-08,that,"+135.7%; nến 1h Binance: 24/24 giờ có giao dịch, 2,084,124 lệnh, giờ biến động mạnh nhất 65% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,OGUSDT,2023-08-17,that,"+62.3%; nến 1h Binance: 24/24 giờ có giao dịch, 618,198 lệnh, giờ biến động mạnh nhất 17% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,OGUSDT,2024-10-05,that,"+55.2%; nến 1h Binance: 24/24 giờ có giao dịch, 406,235 lệnh, giờ biến động mạnh nhất 19% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,OGUSDT,2024-10-07,that,"+151.4%; nến 1h Binance: 24/24 giờ có giao dịch, 1,246,950 lệnh, giờ biến động mạnh nhất 40% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,OMGUSDT,2020-08-20,that,+68.0%; futures Binance cùng ngày +67.6%
+jump,crypto_spot,OMGUSDT,2023-03-19,that,+60.1%; futures Binance cùng ngày +58.2%
+jump,crypto_spot,OMUSDT,2021-03-14,that,"+71.7%; nến 1h Binance: 24/24 giờ có giao dịch, 104,664 lệnh, giờ biến động mạnh nhất 43% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,OMUSDT,2024-11-17,that,+64.7%; futures Binance cùng ngày +64.8%
+jump,crypto_spot,OMUSDT,2025-04-13,that,-83.9%; futures Binance cùng ngày -83.9%
+jump,crypto_spot,OMUSDT,2025-07-20,that,+52.0%; futures Binance cùng ngày +51.9%
+jump,crypto_spot,ONEUSDT,2020-03-12,that,"-52.7%; nến 1h Binance: 24/24 giờ có giao dịch, 10,075 lệnh, giờ biến động mạnh nhất 21% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,ONEUSDT,2021-02-09,that,"+59.5%; nến 1h Binance: 24/24 giờ có giao dịch, 193,992 lệnh, giờ biến động mạnh nhất 15% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,ONEUSDT,2021-03-14,that,"+52.9%; nến 1h Binance: 24/24 giờ có giao dịch, 436,132 lệnh, giờ biến động mạnh nhất 11% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,ONEUSDT,2021-03-21,that,+55.8%; futures Binance cùng ngày +55.1%
+jump,crypto_spot,ONEUSDT,2026-09-16,that,+55.5%; futures Binance cùng ngày +55.8%
+jump,crypto_spot,ONEUSDT,2026-09-17,that,+80.0%; futures Binance cùng ngày +83.6%
+jump,crypto_spot,ONEUSDT,2026-09-19,that,+94.8%; futures Binance cùng ngày +95.8%
+jump,crypto_spot,ONEUSDT,2026-11-06,that,+70.2%; futures Binance cùng ngày +69.8%
+jump,crypto_spot,ONTUSDT,2018-08-17,that,"+56.7%; nến 1h Binance: 24/24 giờ có giao dịch, 86,885 lệnh, giờ biến động mạnh nhất 13% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,ORDIUSDT,2023-11-09,that,+53.2%; futures Binance cùng ngày +53.5%
+jump,crypto_spot,ORDIUSDT,2026-04-16,that,+147.3%; futures Binance cùng ngày +148.4%
+jump,crypto_spot,PEOPLEUSDT,2022-01-29,that,+60.0%; futures Binance cùng ngày +60.1%
+jump,crypto_spot,PEOPLEUSDT,2024-01-03,that,+64.3%; futures Binance cùng ngày +63.8%
+jump,crypto_spot,PEOPLEUSDT,2024-01-05,that,+70.1%; futures Binance cùng ngày +69.8%
+jump,crypto_spot,PEOPLEUSDT,2025-05-13,that,+52.2%; futures Binance cùng ngày +52.3%
+jump,crypto_spot,PERPUSDT,2023-09-05,that,+62.7%; futures Binance cùng ngày +62.7%
+jump,crypto_spot,PHAUSDT,2022-10-14,that,"+116.0%; nến 1h Binance: 24/24 giờ có giao dịch, 264,537 lệnh, giờ biến động mạnh nhất 38% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,PHAUSDT,2022-10-15,that,"+104.5%; nến 1h Binance: 24/24 giờ có giao dịch, 803,413 lệnh, giờ biến động mạnh nhất 37% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,PHAUSDT,2022-11-06,that,"+50.7%; nến 1h Binance: 24/24 giờ có giao dịch, 270,745 lệnh, giờ biến động mạnh nhất 22% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,PHAUSDT,2024-12-24,that,"+58.1%; nến 1h Binance: 24/24 giờ có giao dịch, 678,691 lệnh, giờ biến động mạnh nhất 36% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,PHAUSDT,2024-12-27,that,"+104.8%; nến 1h Binance: 24/24 giờ có giao dịch, 1,339,262 lệnh, giờ biến động mạnh nhất 14% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,PHAUSDT,2026-09-25,that,+70.0%; futures Binance cùng ngày +70.6%
+jump,crypto_spot,PNUTUSDT,2024-11-13,that,+282.9%; futures Binance cùng ngày +282.1%
+jump,crypto_spot,PNUTUSDT,2025-02-22,that,+52.2%; futures Binance cùng ngày +52.2%
+jump,crypto_spot,PNUTUSDT,2025-05-09,that,+74.5%; futures Binance cùng ngày +74.5%
+jump,crypto_spot,PROMUSDT,2024-02-14,that,"+67.8%; nến 1h Binance: 24/24 giờ có giao dịch, 976,323 lệnh, giờ biến động mạnh nhất 28% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,PROMUSDT,2024-10-25,that,"+60.6%; nến 1h Binance: 24/24 giờ có giao dịch, 411,617 lệnh, giờ biến động mạnh nhất 23% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,PYTHUSDT,2025-08-28,that,+99.4%; futures Binance cùng ngày +99.2%
+jump,crypto_spot,QNTUSDT,2026-09-26,that,+53.6%; futures Binance cùng ngày +53.6%
+jump,crypto_spot,QNTUSDT,2026-09-27,that,+88.9%; futures Binance cùng ngày +89.2%
+jump,crypto_spot,RADUSDT,2022-05-25,that,+61.7%; Coinbase (sàn độc lập) cùng ngày +62.0%
+jump,crypto_spot,RADUSDT,2023-05-02,that,+51.5%; Coinbase (sàn độc lập) cùng ngày +50.8%
+jump,crypto_spot,RAREUSDT,2022-03-20,that,"+57.6%; nến 1h Binance: 24/24 giờ có giao dịch, 987,717 lệnh, giờ biến động mạnh nhất 33% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,RAREUSDT,2026-04-17,that,+50.3%; futures Binance cùng ngày +51.2%
+jump,crypto_spot,RENUSDT,2020-03-12,that,"-52.1%; nến 1h Binance: 24/24 giờ có giao dịch, 8,469 lệnh, giờ biến động mạnh nhất 21% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,RENUSDT,2023-11-03,that,+63.3%; futures Binance cùng ngày +63.1%
+jump,crypto_spot,RVNUSDT,2020-03-12,that,"-50.4%; nến 1h Binance: 24/24 giờ có giao dịch, 21,918 lệnh, giờ biến động mạnh nhất 25% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,RVNUSDT,2021-01-29,that,"+63.4%; nến 1h Binance: 24/24 giờ có giao dịch, 148,939 lệnh, giờ biến động mạnh nhất 19% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,RVNUSDT,2021-02-20,that,"+55.1%; nến 1h Binance: 24/24 giờ có giao dịch, 864,504 lệnh, giờ biến động mạnh nhất 17% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,RVNUSDT,2022-09-09,that,+53.1%; futures Binance cùng ngày +53.2%
+jump,crypto_spot,SANDUSDT,2021-01-21,that,"+101.4%; nến 1h Binance: 24/24 giờ có giao dịch, 261,171 lệnh, giờ biến động mạnh nhất 99% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,SANDUSDT,2021-05-22,that,+51.0%; futures Binance cùng ngày +51.5%
+jump,crypto_spot,SANDUSDT,2021-10-30,that,+54.7%; futures Binance cùng ngày +54.7%
+jump,crypto_spot,SANDUSDT,2024-11-24,that,+76.4%; futures Binance cùng ngày +76.4%
+jump,crypto_spot,SANDUSDT,2026-10-02,that,+53.5%; futures Binance cùng ngày +52.6%
+jump,crypto_spot,SANTOSUSDT,2022-03-11,that,"+78.0%; nến 1h Binance: 24/24 giờ có giao dịch, 423,569 lệnh, giờ biến động mạnh nhất 40% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,SANTOSUSDT,2022-05-17,that,"+81.7%; nến 1h Binance: 24/24 giờ có giao dịch, 166,847 lệnh, giờ biến động mạnh nhất 113% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,SANTOSUSDT,2022-05-20,that,"+50.9%; nến 1h Binance: 24/24 giờ có giao dịch, 204,455 lệnh, giờ biến động mạnh nhất 19% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,SANTOSUSDT,2022-08-18,that,"+122.2%; nến 1h Binance: 24/24 giờ có giao dịch, 646,151 lệnh, giờ biến động mạnh nhất 42% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,SANTOSUSDT,2024-10-07,that,"+55.3%; nến 1h Binance: 24/24 giờ có giao dịch, 357,552 lệnh, giờ biến động mạnh nhất 28% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,SANTOSUSDT,2024-10-28,that,"+57.1%; nến 1h Binance: 24/24 giờ có giao dịch, 1,189,830 lệnh, giờ biến động mạnh nhất 128% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,SFPUSDT,2021-02-09,that,"+168.5%; nến 1h Binance: 24/24 giờ có giao dịch, 1,652,151 lệnh, giờ biến động mạnh nhất 26% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,SFPUSDT,2021-10-13,that,+176.5%; futures Binance cùng ngày +175.2%
+jump,crypto_spot,SFPUSDT,2022-11-13,that,+59.6%; futures Binance cùng ngày +59.5%
+jump,crypto_spot,SHIBUSDT,2021-10-04,that,+57.8%; futures Binance cùng ngày +57.9%
+jump,crypto_spot,SHIBUSDT,2021-10-06,that,+60.9%; futures Binance cùng ngày +60.0%
+jump,crypto_spot,SHIBUSDT,2021-10-27,that,+64.8%; futures Binance cùng ngày +64.8%
+jump,crypto_spot,SHIBUSDT,2024-03-04,that,+59.5%; futures Binance cùng ngày +59.3%
+jump,crypto_spot,SLPUSDT,2021-05-01,that,"+68.0%; nến 1h Binance: 24/24 giờ có giao dịch, 1,485,393 lệnh, giờ biến động mạnh nhất 16% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,SLPUSDT,2021-05-26,that,"+53.8%; nến 1h Binance: 24/24 giờ có giao dịch, 93,323 lệnh, giờ biến động mạnh nhất 35% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,SLPUSDT,2022-02-09,that,"+51.6%; nến 1h Binance: 24/24 giờ có giao dịch, 1,227,478 lệnh, giờ biến động mạnh nhất 14% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,SNXUSDT,2022-06-20,that,+56.0%; futures Binance cùng ngày +56.3%
+jump,crypto_spot,SNXUSDT,2025-10-12,that,+80.9%; futures Binance cùng ngày +81.0%
+jump,crypto_spot,SPKUSDT,2025-07-21,that,+66.7%; futures Binance cùng ngày +66.5%
+jump,crypto_spot,SPKUSDT,2025-07-23,that,+96.4%; futures Binance cùng ngày +94.7%
+jump,crypto_spot,STMXUSDT,2021-02-02,that,"+65.0%; nến 1h Binance: 24/24 giờ có giao dịch, 236,549 lệnh, giờ biến động mạnh nhất 19% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,STMXUSDT,2021-02-03,that,"+103.9%; nến 1h Binance: 24/24 giờ có giao dịch, 1,027,601 lệnh, giờ biến động mạnh nhất 45% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,STMXUSDT,2021-03-19,that,"+75.2%; nến 1h Binance: 24/24 giờ có giao dịch, 540,207 lệnh, giờ biến động mạnh nhất 25% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,STMXUSDT,2021-09-04,that,+55.4%; futures Binance cùng ngày +55.2%
+jump,crypto_spot,STORJUSDT,2021-03-23,that,+93.5%; futures Binance cùng ngày +93.6%
+jump,crypto_spot,STORJUSDT,2021-03-27,that,+101.0%; futures Binance cùng ngày +99.9%
+jump,crypto_spot,STORJUSDT,2021-10-31,that,+53.5%; futures Binance cùng ngày +53.7%
+jump,crypto_spot,STORJUSDT,2022-06-23,that,+52.5%; futures Binance cùng ngày +52.6%
+jump,crypto_spot,STORJUSDT,2023-11-08,that,+50.5%; futures Binance cùng ngày +50.7%
+jump,crypto_spot,STOUSDT,2026-01-17,that,+73.2%; futures Binance cùng ngày +71.5%
+jump,crypto_spot,STOUSDT,2026-04-01,that,+124.3%; futures Binance cùng ngày +125.1%
+jump,crypto_spot,STRAXUSDT,2021-02-14,that,"+66.7%; nến 1h Binance: 24/24 giờ có giao dịch, 127,213 lệnh, giờ biến động mạnh nhất 18% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,STRAXUSDT,2022-06-27,that,"+76.8%; nến 1h Binance: 24/24 giờ có giao dịch, 173,592 lệnh, giờ biến động mạnh nhất 41% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,STRAXUSDT,2023-10-06,that,"+59.7%; nến 1h Binance: 24/24 giờ có giao dịch, 69,619 lệnh, giờ biến động mạnh nhất 17% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,STRAXUSDT,2025-04-16,that,"+90.8%; nến 1h Binance: 24/24 giờ có giao dịch, 304,845 lệnh, giờ biến động mạnh nhất 19% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,STRAXUSDT,2026-06-10,that,"+61.3%; nến 1h Binance: 24/24 giờ có giao dịch, 223,262 lệnh, giờ biến động mạnh nhất 23% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,STRKUSDT,2026-09-18,that,+52.6%; futures Binance cùng ngày +52.8%
+jump,crypto_spot,STRKUSDT,2026-12-05,that,+97.8%; futures Binance cùng ngày +97.9%
+jump,crypto_spot,STXUSDT,2021-04-05,that,"+121.4%; nến 1h Binance: 24/24 giờ có giao dịch, 602,241 lệnh, giờ biến động mạnh nhất 60% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,STXUSDT,2023-02-19,that,+71.6%; Coinbase (sàn độc lập) cùng ngày +62.6%
+jump,crypto_spot,SUNUSDT,2024-12-03,that,+64.0%; futures Binance cùng ngày +63.9%
+jump,crypto_spot,SUSHIUSDT,2020-09-05,that,-58.7%; futures Binance cùng ngày -58.6%
+jump,crypto_spot,SUSHIUSDT,2020-09-06,that,+68.3%; futures Binance cùng ngày +68.3%
+jump,crypto_spot,SXPUSDT,2023-03-29,that,+70.9%; futures Binance cùng ngày +70.2%
+jump,crypto_spot,SXPUSDT,2024-09-19,that,+51.9%; futures Binance cùng ngày +49.8%
+jump,crypto_spot,SYNUSDT,2024-08-16,that,+58.7%; Coinbase (sàn độc lập) cùng ngày +58.2%
+jump,crypto_spot,SYNUSDT,2026-01-30,that,+60.8%; futures Binance cùng ngày +59.4%
+jump,crypto_spot,SYNUSDT,2026-06-17,that,+61.0%; futures Binance cùng ngày +61.5%
+jump,crypto_spot,SYNUSDT,2026-06-18,that,+65.5%; futures Binance cùng ngày +65.2%
+jump,crypto_spot,SYNUSDT,2026-06-22,that,+62.8%; futures Binance cùng ngày +61.8%
+jump,crypto_spot,SYNUSDT,2026-08-05,that,+50.6%; futures Binance cùng ngày +50.7%
+jump,crypto_spot,SYNUSDT,2026-09-16,that,+77.2%; futures Binance cùng ngày +77.2%
+jump,crypto_spot,TFUELUSDT,2020-05-21,that,"+95.7%; nến 1h Binance: 24/24 giờ có giao dịch, 106,592 lệnh, giờ biến động mạnh nhất 34% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,TFUELUSDT,2020-05-24,that,"+98.3%; nến 1h Binance: 24/24 giờ có giao dịch, 175,461 lệnh, giờ biến động mạnh nhất 27% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,TFUELUSDT,2020-06-12,that,"+65.4%; nến 1h Binance: 24/24 giờ có giao dịch, 67,815 lệnh, giờ biến động mạnh nhất 24% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,TNSRUSDT,2025-11-19,that,+129.7%; futures Binance cùng ngày +156.1%
+jump,crypto_spot,TNSRUSDT,2025-11-20,that,+221.2%; futures Binance cùng ngày +221.5%
+jump,crypto_spot,TNSRUSDT,2025-11-23,that,+65.0%; futures Binance cùng ngày +64.6%
+jump,crypto_spot,TRBUSDT,2023-09-07,that,+51.7%; futures Binance cùng ngày +47.8%
+jump,crypto_spot,TRBUSDT,2024-05-02,that,+57.4%; futures Binance cùng ngày +57.5%
+jump,crypto_spot,TRBUSDT,2024-11-10,that,+50.2%; futures Binance cùng ngày +50.2%
+jump,crypto_spot,TRBUSDT,2025-05-27,that,+51.5%; futures Binance cùng ngày +51.5%
+jump,crypto_spot,TRUUSDT,2021-08-05,that,"+244.4%; nến 1h Binance: 24/24 giờ có giao dịch, 1,465,370 lệnh, giờ biến động mạnh nhất 66% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,TRUUSDT,2021-12-18,that,+65.3%; Coinbase (sàn độc lập) cùng ngày +64.9%
+jump,crypto_spot,TRUUSDT,2023-02-16,that,+96.0%; Coinbase (sàn độc lập) cùng ngày +97.3%
+jump,crypto_spot,TRXUSDT,2024-12-03,that,+96.1%; futures Binance cùng ngày +95.8%
+jump,crypto_spot,TUTUSDT,2025-09-19,that,+76.5%; futures Binance cùng ngày +76.4%
+jump,crypto_spot,TUTUSDT,2025-10-10,that,-57.7%; futures Binance cùng ngày -57.8%
+jump,crypto_spot,TUTUSDT,2026-08-07,that,+59.1%; futures Binance cùng ngày +59.0%
+jump,crypto_spot,TUTUSDT,2026-08-08,that,+179.7%; futures Binance cùng ngày +180.0%
+jump,crypto_spot,TUTUSDT,2026-08-09,that,+84.7%; futures Binance cùng ngày +85.1%
+jump,crypto_spot,UMAUSDT,2020-10-09,that,+52.7%; Coinbase (sàn độc lập) cùng ngày +52.2%
+jump,crypto_spot,UMAUSDT,2021-02-03,that,+67.4%; Coinbase (sàn độc lập) cùng ngày +68.5%
+jump,crypto_spot,UMAUSDT,2022-02-28,that,+51.0%; Coinbase (sàn độc lập) cùng ngày +51.2%
+jump,crypto_spot,UMAUSDT,2024-01-19,that,+106.3%; futures Binance cùng ngày +102.7%
+jump,crypto_spot,UNFIUSDT,2021-02-24,that,+52.3%; futures Binance cùng ngày +52.8%
+jump,crypto_spot,UNFIUSDT,2022-05-29,that,+57.0%; futures Binance cùng ngày +57.1%
+jump,crypto_spot,UNFIUSDT,2022-06-07,that,+452.1%; futures Binance cùng ngày +450.0%
+jump,crypto_spot,UNFIUSDT,2022-06-08,that,-57.2%; futures Binance cùng ngày -57.0%
+jump,crypto_spot,UNFIUSDT,2022-07-29,that,+62.8%; futures Binance cùng ngày +62.8%
+jump,crypto_spot,UNIUSDT,2020-09-18,that,"+99.3%; nến 1h Binance: 24/24 giờ có giao dịch, 1,486,593 lệnh, giờ biến động mạnh nhất 14% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,UNIUSDT,2024-02-23,that,+54.9%; futures Binance cùng ngày +54.9%
+jump,crypto_spot,USTCUSDT,2023-11-26,that,"+153.1%; nến 1h Binance: 24/24 giờ có giao dịch, 1,323,193 lệnh, giờ biến động mạnh nhất 60% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,USTCUSDT,2025-12-06,that,+70.5%; futures Binance cùng ngày +70.9%
+jump,crypto_spot,VGXUSDT,2022-07-12,that,+120.3%; Coinbase (sàn độc lập) cùng ngày +122.4%
+jump,crypto_spot,VGXUSDT,2022-07-13,that,+73.0%; Coinbase (sàn độc lập) cùng ngày +72.8%
+jump,crypto_spot,VGXUSDT,2022-08-26,that,+95.8%; Coinbase (sàn độc lập) cùng ngày +98.0%
+jump,crypto_spot,VGXUSDT,2022-11-17,that,+50.2%; Coinbase (sàn độc lập) cùng ngày +50.8%
+jump,crypto_spot,VGXUSDT,2023-01-30,that,+60.4%; Coinbase (sàn độc lập) cùng ngày +60.2%
+jump,crypto_spot,WAVESUSDT,2020-08-13,that,+53.3%; futures Binance cùng ngày +54.1%
+jump,crypto_spot,WAVESUSDT,2022-05-30,that,+70.4%; futures Binance cùng ngày +70.7%
+jump,crypto_spot,WAVESUSDT,2023-06-24,that,+57.4%; futures Binance cùng ngày +57.3%
+jump,crypto_spot,WINGUSDT,2022-07-28,that,"+200.5%; nến 1h Binance: 24/24 giờ có giao dịch, 906,158 lệnh, giờ biến động mạnh nhất 81% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,WINGUSDT,2022-07-29,that,"+125.5%; nến 1h Binance: 24/24 giờ có giao dịch, 1,309,863 lệnh, giờ biến động mạnh nhất 83% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,WINGUSDT,2022-07-30,that,"-61.1%; nến 1h Binance: 24/24 giờ có giao dịch, 527,433 lệnh, giờ biến động mạnh nhất 22% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,WINGUSDT,2025-04-18,that,"+52.4%; nến 1h Binance: 24/24 giờ có giao dịch, 150,445 lệnh, giờ biến động mạnh nhất 67% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,WINGUSDT,2025-04-26,that,"+63.5%; nến 1h Binance: 24/24 giờ có giao dịch, 203,772 lệnh, giờ biến động mạnh nhất 42% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,WINGUSDT,2025-05-01,that,"-56.5%; nến 1h Binance: 24/24 giờ có giao dịch, 46,190 lệnh, giờ biến động mạnh nhất 18% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,WINUSDT,2021-03-31,that,"+66.3%; nến 1h Binance: 24/24 giờ có giao dịch, 829,106 lệnh, giờ biến động mạnh nhất 14% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,WINUSDT,2021-04-03,that,"+79.0%; nến 1h Binance: 24/24 giờ có giao dịch, 2,368,908 lệnh, giờ biến động mạnh nhất 22% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,WINUSDT,2021-04-04,that,"+99.2%; nến 1h Binance: 24/24 giờ có giao dịch, 3,993,367 lệnh, giờ biến động mạnh nhất 25% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,WINUSDT,2024-12-03,that,"+63.4%; nến 1h Binance: 24/24 giờ có giao dịch, 574,677 lệnh, giờ biến động mạnh nhất 14% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,WINUSDT,2025-12-06,that,"+62.8%; nến 1h Binance: 24/24 giờ có giao dịch, 252,521 lệnh, giờ biến động mạnh nhất 51% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,WLDUSDT,2023-12-16,that,+54.6%; futures Binance cùng ngày +54.6%
+jump,crypto_spot,WLDUSDT,2024-03-09,that,+55.4%; futures Binance cùng ngày +55.2%
+jump,crypto_spot,WLDUSDT,2025-09-08,that,+52.4%; futures Binance cùng ngày +52.1%
+jump,crypto_spot,XLMUSDT,2021-01-06,that,+75.9%; futures Binance cùng ngày +77.5%
+jump,crypto_spot,XLMUSDT,2023-07-13,that,+61.5%; futures Binance cùng ngày +61.4%
+jump,crypto_spot,XLMUSDT,2024-11-16,that,+51.5%; futures Binance cùng ngày +51.5%
+jump,crypto_spot,XLMUSDT,2024-11-23,that,+53.5%; futures Binance cùng ngày +53.5%
+jump,crypto_spot,XRPUSDT,2021-01-30,that,+56.8%; futures Binance cùng ngày +56.9%
+jump,crypto_spot,XRPUSDT,2023-07-13,that,+73.1%; futures Binance cùng ngày +73.2%
+jump,crypto_spot,XVGUSDT,2023-06-28,that,"+63.3%; nến 1h Binance: 24/24 giờ có giao dịch, 356,629 lệnh, giờ biến động mạnh nhất 32% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,XVGUSDT,2023-07-02,that,"+60.2%; nến 1h Binance: 24/24 giờ có giao dịch, 265,402 lệnh, giờ biến động mạnh nhất 30% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,XVGUSDT,2023-07-03,that,"+93.0%; nến 1h Binance: 24/24 giờ có giao dịch, 1,297,558 lệnh, giờ biến động mạnh nhất 23% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,XVGUSDT,2024-02-25,that,+54.6%; futures Binance cùng ngày +54.5%
+jump,crypto_spot,XVGUSDT,2024-11-15,that,+52.6%; futures Binance cùng ngày +52.6%
+jump,crypto_spot,XVGUSDT,2024-12-03,that,+80.5%; futures Binance cùng ngày +80.1%
+jump,crypto_spot,YFIIUSDT,2022-06-24,that,+69.7%; Coinbase (sàn độc lập) cùng ngày +71.4%
+jump,crypto_spot,YGGUSDT,2022-05-21,that,"+52.2%; nến 1h Binance: 24/24 giờ có giao dịch, 112,946 lệnh, giờ biến động mạnh nhất 49% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,YGGUSDT,2023-08-05,that,"+68.1%; nến 1h Binance: 24/24 giờ có giao dịch, 1,046,403 lệnh, giờ biến động mạnh nhất 23% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,ZECUSDT,2025-10-01,that,+62.5%; futures Binance cùng ngày +62.9%
+jump,crypto_spot,ZENUSDT,2020-11-23,that,"+53.3%; nến 1h Binance: 24/24 giờ có giao dịch, 42,978 lệnh, giờ biến động mạnh nhất 15% (cùng sàn, không phải nguồn độc lập)"
+jump,crypto_spot,ZENUSDT,2024-12-20,that,+64.9%; futures Binance cùng ngày +65.0%
+jump,crypto_spot,ZILUSDT,2022-03-26,that,+99.7%; futures Binance cùng ngày +88.6%
+jump,crypto_spot,ZILUSDT,2022-03-30,that,+75.2%; futures Binance cùng ngày +74.8%
+jump,crypto_spot,ZRXUSDT,2021-02-05,that,+54.0%; futures Binance cùng ngày +54.0%
+jump,crypto_spot,ZRXUSDT,2022-04-20,that,+50.5%; futures Binance cùng ngày +48.8%
+jump,crypto_spot,ZRXUSDT,2023-11-11,that,+60.3%; futures Binance cùng ngày +60.4%
+shares,fundamentals,SW,2024-06-06,loi,"hồ sơ nộp 07/06/2024 ghi đúng 100.000.000 cổ (số tạm của pháp nhân mới trước sáp nhập WestRock), trong khi các kỳ trước 257 triệu và sau 519 triệu"
+jump,stocks_prices,AAP,2025-05-22,that,"khối lượng 13 lần trung vị 60 phiên; close và adj_close cùng biến động, không có split; 10-Q và 8-K (9.01) nộp SEC cùng ngày"
+jump,stocks_prices,AMD,2016-04-22,that,"khối lượng 14 lần trung vị 60 phiên; close và adj_close cùng biến động, không có split; 8-K mục 2.02 (kết quả quý) 21/04/2016"
+jump,stocks_prices,APA,2020-03-09,that,"khối lượng 6 lần trung vị 60 phiên; close và adj_close cùng biến động, không có split; cú sập dầu 09/03/2020 (Reuters qua ca.investing.com/news/stock-market-news/oil-plunge-sends-us-energy-sector-to-near-16year-low-2085273)"
+jump,stocks_prices,BE,2024-11-15,that,"khối lượng 14 lần trung vị 60 phiên; close và adj_close cùng biến động, không có split; thỏa thuận pin nhiên liệu với AEP (axios.com/pro/climate-deals/2024/11/15/bloom-1gw-aep-data-centers)"
+jump,stocks_prices,BLDR,2015-04-13,that,"khối lượng 108 lần trung vị 60 phiên; close và adj_close cùng biến động, không có split; 8-K mục 1.01 và DEFA14A cùng ngày (thương vụ mua lại)"
+jump,stocks_prices,CPRI,2023-08-10,that,"khối lượng 23 lần trung vị 60 phiên; close và adj_close cùng biến động, không có split; 8-K mục 1.01 và DEFA14A cùng ngày (thỏa thuận sáp nhập)"
+jump,stocks_prices,CVNA,2023-06-08,that,"khối lượng 13 lần trung vị 60 phiên; close và adj_close cùng biến động, không có split; 8-K mục 7.01 cùng ngày"
+jump,stocks_prices,DHR,2016-07-05,sua_adj,"Yahoo vừa ghi split 1.319 vừa ghi cổ tức 24.56 cho đợt tách Fortive: tính hai lần (close +3.6%, adj_close +61%); đưa lợi nhuận adj về bằng close"
+jump,stocks_prices,ECHO,2025-08-26,that,"khối lượng 17 lần trung vị 60 phiên; close và adj_close cùng biến động, không có split; 8-K mục 1.01, 8.01 cùng ngày"
+jump,stocks_prices,FLR,2020-03-19,that,"khối lượng 4 lần trung vị 60 phiên; close và adj_close cùng biến động, không có split; 8-K mục 3.01 cùng ngày; chỉ kiểm nội bộ nguyên nhân"
+jump,stocks_prices,FOSL,2018-02-14,that,"khối lượng 23 lần trung vị 60 phiên; close và adj_close cùng biến động, không có split; 8-K mục 2.02 (kết quả quý) 13/02/2018"
+jump,stocks_prices,FOSL,2020-06-08,that,"khối lượng 8 lần trung vị 60 phiên; close và adj_close cùng biến động, không có split; 8-K mục 1.01 05/06/2020; giá đảo chiều hôm sau, chỉ kiểm nội bộ"
+jump,stocks_prices,FOSL,2021-01-27,that,"khối lượng 18 lần trung vị 60 phiên; close và adj_close cùng biến động, không có split; cùng đợt cổ phiếu meme 01/2021; chỉ kiểm nội bộ, không có hồ sơ SEC quanh ngày"
+jump,stocks_prices,FOSL,2024-12-02,that,"khối lượng 108 lần trung vị 60 phiên; close và adj_close cùng biến động, không có split; CEO mới mua vào (seekingalpha.com/article/4742058)"
+jump,stocks_prices,GL,2024-04-11,that,"khối lượng 60 lần trung vị 60 phiên; close và adj_close cùng biến động, không có split; báo cáo bán khống Fuzzy Panda (cnbc.com/2024/04/11/globe-life-shares-plummet-50percent-after-short-seller-accuses-company-of-insurance-fraud.html)"
+jump,stocks_prices,GME,2021-01-13,that,"khối lượng 19 lần trung vị 60 phiên; close và adj_close cùng biến động, không có split; đợt cổ phiếu meme đầu 2021; chuỗi nhiều phiên nhất quán, chỉ kiểm nội bộ"
+jump,stocks_prices,GME,2021-01-22,that,"khối lượng 24 lần trung vị 60 phiên; close và adj_close cùng biến động, không có split; đợt cổ phiếu meme đầu 2021; chuỗi nhiều phiên nhất quán, chỉ kiểm nội bộ"
+jump,stocks_prices,GME,2021-01-26,that,"khối lượng 22 lần trung vị 60 phiên; close và adj_close cùng biến động, không có split; đợt cổ phiếu meme đầu 2021; chuỗi nhiều phiên nhất quán, chỉ kiểm nội bộ"
+jump,stocks_prices,GME,2021-01-27,that,"khối lượng 11 lần trung vị 60 phiên; close và adj_close cùng biến động, không có split; đợt cổ phiếu meme đầu 2021; chuỗi nhiều phiên nhất quán, chỉ kiểm nội bộ"
+jump,stocks_prices,GME,2021-01-29,that,"khối lượng 6 lần trung vị 60 phiên; close và adj_close cùng biến động, không có split; đợt cổ phiếu meme đầu 2021; chuỗi nhiều phiên nhất quán, chỉ kiểm nội bộ"
+jump,stocks_prices,GME,2021-02-02,that,"khối lượng 9 lần trung vị 60 phiên; close và adj_close cùng biến động, không có split; đợt cổ phiếu meme đầu 2021; chuỗi nhiều phiên nhất quán, chỉ kiểm nội bộ"
+jump,stocks_prices,GME,2021-02-24,that,"khối lượng 6 lần trung vị 60 phiên; close và adj_close cùng biến động, không có split; đợt cổ phiếu meme đầu 2021; chuỗi nhiều phiên nhất quán, chỉ kiểm nội bộ"
+jump,stocks_prices,GME,2021-03-25,that,"khối lượng 2 lần trung vị 60 phiên; close và adj_close cùng biến động, không có split; đợt cổ phiếu meme đầu 2021; chuỗi nhiều phiên nhất quán, chỉ kiểm nội bộ"
+jump,stocks_prices,GME,2024-05-13,that,"khối lượng 49 lần trung vị 60 phiên; close và adj_close cùng biến động, không có split; đợt cổ phiếu meme 05/2024; chuỗi nhiều phiên nhất quán, chỉ kiểm nội bộ"
+jump,stocks_prices,GME,2024-05-14,that,"khối lượng 54 lần trung vị 60 phiên; close và adj_close cùng biến động, không có split; đợt cổ phiếu meme 05/2024; chuỗi nhiều phiên nhất quán, chỉ kiểm nội bộ"
+jump,stocks_prices,HOOD,2021-08-04,that,"khối lượng 3 lần trung vị 60 phiên; close và adj_close cùng biến động, không có split; 8-K mục 5.03 02/08/2021; ngay sau IPO, chỉ kiểm nội bộ"
+jump,stocks_prices,LUMN,2024-08-06,that,"khối lượng 33 lần trung vị 60 phiên; close và adj_close cùng biến động, không có split; 8-K mục 2.02, 7.01 cùng ngày"
+jump,stocks_prices,MRNA,2026-08-19,that,"khối lượng 34 lần trung vị 60 phiên; close và adj_close cùng biến động, không có split; kết quả pha 3 vaccine ung thư (abcnews.com/Health/wireStory/moderna-shares-surge-after-experimental-mrna-cancer-treatment-135776280)"
+jump,stocks_prices,NKTR,2022-03-14,that,"khối lượng 13 lần trung vị 60 phiên; close và adj_close cùng biến động, không có split; 8-K mục 8.01 cùng ngày"
+jump,stocks_prices,NKTR,2023-08-07,that,"khối lượng 64 lần trung vị 60 phiên; close và adj_close cùng biến động, không có split; 8-K mục 7.01, 8.01 cùng ngày"
+jump,stocks_prices,NKTR,2025-06-24,that,"khối lượng 241 lần trung vị 60 phiên; close và adj_close cùng biến động, không có split; 8-K mục 7.01, 8.01 cùng ngày"
+jump,stocks_prices,NKTR,2026-02-10,that,"khối lượng 13 lần trung vị 60 phiên; close và adj_close cùng biến động, không có split; 8-K mục 7.01, 8.01 cùng ngày"
+jump,stocks_prices,OXY,2020-03-09,that,"khối lượng 10 lần trung vị 60 phiên; close và adj_close cùng biến động, không có split; cú sập dầu 09/03/2020, cùng nguồn với APA"
+jump,stocks_prices,PBI,2021-01-26,that,"khối lượng 24 lần trung vị 60 phiên; close và adj_close cùng biến động, không có split; đợt cổ phiếu meme 01/2021; chỉ kiểm nội bộ"
+jump,stocks_prices,PCG,2019-01-14,that,"khối lượng 16 lần trung vị 60 phiên; close và adj_close cùng biến động, không có split; 8-K mục 1.03 (phá sản) cùng ngày"
+jump,stocks_prices,PCG,2019-01-24,that,"khối lượng 8 lần trung vị 60 phiên; close và adj_close cùng biến động, không có split; 8-K mục 7.01 23/01/2019"
+jump,stocks_prices,RIG,2020-06-05,that,"khối lượng 3 lần trung vị 60 phiên; close và adj_close cùng biến động, không có split; cổ phiếu giá thấp (2,5 USD), ngành dầu; chỉ kiểm nội bộ"
+jump,stocks_prices,RKT,2021-03-02,that,"khối lượng 43 lần trung vị 60 phiên; close và adj_close cùng biến động, không có split; đợt cổ phiếu meme; chỉ kiểm nội bộ"
+jump,stocks_prices,TRGP,2020-03-09,that,"khối lượng 8 lần trung vị 60 phiên; close và adj_close cùng biến động, không có split; cùng ngày sập dầu với APA, OXY; chỉ kiểm nội bộ, không có nguồn riêng cho TRGP"
+jump,stocks_prices,XRX,2017-01-03,sua_adj,"Yahoo vừa ghi split 1.518 vừa ghi cổ tức 2.98 cho đợt tách Conduent: tính hai lần (close +19.8%, adj_close +37.6%); đưa lợi nhuận adj về bằng close"
+jump,crypto_spot,ANKRUSDT,2020-03-12,that,"-50.4%; cú sập toàn thị trường 12/03/2020: BTCUSDT cùng ngày -39.5%, khối lượng 3 lần ngày trước"
+jump,crypto_spot,CELRUSDT,2020-03-12,that,"-55.6%; cú sập toàn thị trường 12/03/2020: BTCUSDT cùng ngày -39.5%"
+jump,crypto_spot,STXUSDT,2020-03-12,that,"-52.0%; cú sập toàn thị trường 12/03/2020: BTCUSDT cùng ngày -39.5%"
+jump,crypto_spot,TFUELUSDT,2020-03-12,that,"-53.5%; cú sập toàn thị trường 12/03/2020: BTCUSDT cùng ngày -39.5%"
+jump,crypto_futures,HIFIUSDT,2025-09-28,that,"+53.3%; khối lượng futures khoảng 50 lần hai ngày trước, đỉnh trong ngày +170%; không còn nến spot để đối chiếu (chỉ kiểm nội bộ)"
+jump,crypto_futures,LEVERUSDT,2025-08-29,that,"+56.1%; khối lượng futures khoảng 30 lần ngày trước; không còn nến spot để đối chiếu (chỉ kiểm nội bộ)"
+gap,crypto_spot,BCCUSDT,2018-11-20,that,"thiếu 4 ngày từ 2018-11-16; data.binance.vision và REST đều không có nến có khối lượng; Bitcoin Cash tách chuỗi 15/11/2018, mã BCC ngừng và được thay (nguyên nhân: giả định, chưa đối chiếu thông báo sàn)"
+gap,crypto_spot,BNXUSDT,2023-02-22,that,"thiếu 5 ngày từ 2023-02-17; data.binance.vision và REST đều không có nến có khối lượng; tạm ngừng để đổi mệnh giá 1:100 (nguyên nhân: giả định, chưa đối chiếu thông báo sàn)"
+gap,crypto_spot,COCOSUSDT,2021-01-23,that,"thiếu 3 ngày từ 2021-01-20; data.binance.vision và REST đều không có nến có khối lượng; tạm ngừng để đổi mệnh giá 1000:1 (nguyên nhân: giả định, chưa đối chiếu thông báo sàn)"
+gap,crypto_spot,CVCUSDT,2023-05-12,that,"thiếu 153 ngày từ 2022-12-10; data.binance.vision và REST đều không có nến có khối lượng; cặp bị gỡ rồi niêm yết lại (nguyên nhân: giả định, chưa đối chiếu thông báo sàn)"
+gap,crypto_spot,FTTUSDT,2023-09-22,that,"thiếu 310 ngày từ 2022-11-16; data.binance.vision và REST đều không có nến có khối lượng; cặp ngừng sau khi FTX sụp đổ rồi mở lại (nguyên nhân: giả định, chưa đối chiếu thông báo sàn)"
+gap,crypto_spot,STRAXUSDT,2024-03-28,that,"thiếu 7 ngày từ 2024-03-21; data.binance.vision và REST đều không có nến có khối lượng; tạm ngừng để đổi token STRAX (1:10) (nguyên nhân: giả định, chưa đối chiếu thông báo sàn)"
+gap,crypto_spot,SUNUSDT,2021-06-18,that,"thiếu 3 ngày từ 2021-06-15; data.binance.vision và REST đều không có nến có khối lượng; tạm ngừng để đổi mệnh giá 1:1000 (nguyên nhân: giả định, chưa đối chiếu thông báo sàn)"
+gap,crypto_futures,BNXUSDT,2022-08-13,that,"thiếu 3 ngày từ 2022-08-10; data.binance.vision và REST đều không có nến có khối lượng; hợp đồng tạm ngừng (nguyên nhân: giả định, chưa đối chiếu thông báo sàn)"
+gap,crypto_futures,BNXUSDT,2023-02-22,that,"thiếu 21 ngày từ 2023-02-01; data.binance.vision và REST đều không có nến có khối lượng; hợp đồng tạm ngừng (nguyên nhân: giả định, chưa đối chiếu thông báo sàn)"
+gap,crypto_futures,ICPUSDT,2022-09-27,that,"thiếu 26 ngày từ 2022-09-01; data.binance.vision và REST đều không có nến có khối lượng; hợp đồng bị gỡ rồi niêm yết lại (nguyên nhân: giả định, chưa đối chiếu thông báo sàn)"
+no_cap,fundamentals,AVGO,2016-12-31,that,chấp nhận thiếu: chuyển pháp nhân Avago/Broadcom Ltd: không có hồ sơ cho kỳ sau 27/05/2016 trong hai CIK đã tra
+no_cap,fundamentals,AVGO,2018-03-31,that,chấp nhận thiếu: quãng chuyển trụ sở về Mỹ: không có hồ sơ cho kỳ sau 25/08/2017
+no_cap,fundamentals,DXC,2017-06-30,that,"chấp nhận thiếu: công ty mới sau sáp nhập, có giá trước khi nộp hồ sơ đầu tiên"
+no_cap,fundamentals,EVRG,2018-06-30,that,"chấp nhận thiếu: công ty mới sau sáp nhập, có giá trước khi nộp hồ sơ đầu tiên"
+no_cap,fundamentals,AMCR,2019-06-30,that,"chấp nhận thiếu: niêm yết mới sau sáp nhập, chưa nộp hồ sơ nào"
+no_cap,fundamentals,CTVA,2019-06-30,that,"chấp nhận thiếu: công ty mới tách, chưa nộp hồ sơ nào"
+no_cap,fundamentals,GEN,2018-09-30,that,chấp nhận thiếu: SEC không có hồ sơ cho kỳ sau 26/01/2018 nộp trước ngày này (nộp muộn)
+no_cap,fundamentals,EXPE,2020-03-31,that,chấp nhận thiếu: không có số bìa cho kỳ sau 12/07/2019 nộp trước ngày này
+no_cap,fundamentals,XRAY,2022-09-30,that,chấp nhận thiếu: SEC không có hồ sơ cho kỳ sau 21/02/2022 nộp trước ngày này (nộp muộn)
+no_cap,fundamentals,AMTM,2024-09-30,that,"chấp nhận thiếu: công ty mới tách, chưa nộp hồ sơ nào"
+no_cap,fundamentals,TRMB,2024-09-30,that,chấp nhận thiếu: nộp muộn: hồ sơ mới nhất là kỳ 20/02/2024
+no_cap,fundamentals,TRMB,2024-12-31,that,chấp nhận thiếu: nộp muộn: hồ sơ mới nhất là kỳ 20/02/2024
+no_cap,fundamentals,SMCI,2024-12-31,that,chấp nhận thiếu: nộp muộn: hồ sơ mới nhất là kỳ 30/04/2024
+no_cap,fundamentals,FDXF,2026-06-30,that,"chấp nhận thiếu: công ty mới tách, chưa nộp hồ sơ nào"
+no_cap,fundamentals,HONA,2026-06-30,that,"chấp nhận thiếu: công ty mới tách, chưa nộp hồ sơ nào"
+lost,stocks_prices,AVB,,that,Yahoo chỉ còn 1 dòng giá sau khi hủy niêm yết (tải 24/12/2026); trước đó Yahoo báo không có dữ liệu
+lost,stocks_prices,EA,,that,Yahoo chỉ còn 1 dòng giá sau khi hủy niêm yết (tải 24/12/2026); trước đó Yahoo báo không có dữ liệu
+lost,stocks_prices,KVUE,,that,Yahoo chỉ còn 1 dòng giá sau khi hủy niêm yết (tải 24/12/2026); trước đó Yahoo báo không có dữ liệu
+lost,stocks_prices,TECH,,that,Yahoo chỉ còn 1 dòng giá sau khi hủy niêm yết (tải 24/12/2026); trước đó Yahoo báo không có dữ liệu
+lost,stocks_prices,WBD,,that,Yahoo chỉ còn 1 dòng giá sau khi hủy niêm yết (tải 24/12/2026); trước đó Yahoo báo không có dữ liệu

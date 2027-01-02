@@ -1,0 +1,32 @@
+{
+ "khoa": {
+  "loghar": "loghar_g",
+  "harlev": "lev_log_g",
+  "harvix": "vix_log_g",
+  "gjr": "gjr_all",
+  "lgb": "lgb_f_31",
+  "lstm": "lstm_f"
+ },
+ "de_cu": "lev_log_g",
+ "ti_so_tim": {
+  "gjr_1000": 0.92765,
+  "gjr_all": 0.88179,
+  "har": 1.0,
+  "lev_level": 1.0277,
+  "lev_log": 0.86255,
+  "lev_log_g": 0.80072,
+  "lgb_f_31": 0.95886,
+  "lgb_f_7": 0.9922,
+  "lgb_r_31": 0.99584,
+  "lgb_r_7": 1.01103,
+  "loghar_g": 0.80109,
+  "loghar_r": 0.88718,
+  "lstm_f": 0.92125,
+  "lstm_r": 0.96448,
+  "vix_level": 0.96616,
+  "vix_log": 0.83539,
+  "vix_log_g": 0.80115,
+  "vix_log_g_lev": 0.80449,
+  "avg": 0.82676
+ }
+}

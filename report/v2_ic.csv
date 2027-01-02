@@ -1,0 +1,13 @@
+nhom,dac_trung,ic,t,thang,do_phu
+noi_bo,ins_buyers_90,-0.0072,-0.9284,93,1.0000
+noi_bo,ins_buyers_180,0.0007,0.0750,93,1.0000
+noi_bo,ins_sellers_90,0.0071,0.4554,93,1.0000
+noi_bo,ins_sellers_180,0.0041,0.2333,93,1.0000
+noi_bo,ins_net_mcap_90,-0.0085,-0.6086,93,0.9991
+noi_bo,ins_net_mcap_180,-0.0072,-0.4648,93,0.9991
+noi_bo,ins_officer_buy_90,-0.0089,-1.3279,93,1.0000
+noi_bo,ins_officer_buy_180,-0.0075,-0.9774,93,1.0000
+bat_ngo_loi_nhuan,sue_eps,0.0061,0.4113,93,0.9637
+bat_ngo_loi_nhuan,sue_rev,0.0189,0.9385,93,0.9617
+phan_ung_cong_bo,ann_ret,0.0006,0.0892,93,0.9978
+phan_ung_cong_bo,days_since_ann,-0.0005,-0.0902,93,0.9978

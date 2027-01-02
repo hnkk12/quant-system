@@ -1,0 +1,85 @@
+nguồn,mỗi năm,biến động,t,phần rủi ro,danh_muc,window
+thị trường,0.15398,0.11826,2.90688,0.99570,50 công ty lớn,tìm
+ngành,0.00223,0.00660,0.75443,0.00622,50 công ty lớn,tìm
+beta,-0.00188,0.00424,-0.99183,-0.01452,50 công ty lớn,tìm
+size,0.00765,0.01720,0.99260,0.00821,50 công ty lớn,tìm
+nonlinear_size,0.00021,0.00567,0.08139,0.00462,50 công ty lớn,tìm
+momentum,-0.00095,0.00269,-0.78673,-0.00156,50 công ty lớn,tìm
+residual_vol,0.00020,0.00119,0.38103,0.00134,50 công ty lớn,tìm
+book_to_price,0.00037,0.00145,0.57004,-0.00068,50 công ty lớn,tìm
+earnings_yield,0.00055,0.00165,0.74356,-0.00024,50 công ty lớn,tìm
+growth,-0.00074,0.00080,-2.07697,-0.00040,50 công ty lớn,tìm
+leverage,0.00012,0.00108,0.24260,-0.00003,50 công ty lớn,tìm
+liquidity,-0.00936,0.00920,-2.27232,-0.00166,50 công ty lớn,tìm
+dividend_yield,-0.00027,0.00161,-0.37624,-0.00135,50 công ty lớn,tìm
+chọn mã,-0.00112,0.00737,-0.33935,0.00435,50 công ty lớn,tìm
+thị trường,0.00092,0.00176,1.16392,0.00014,50 công ty lớn trừ cả rổ,tìm
+ngành,0.00222,0.00660,0.74913,0.08867,50 công ty lớn trừ cả rổ,tìm
+beta,-0.00193,0.00424,-1.01703,0.05047,50 công ty lớn trừ cả rổ,tìm
+size,0.00764,0.01720,0.99084,0.62013,50 công ty lớn trừ cả rổ,tìm
+nonlinear_size,0.00021,0.00567,0.08448,0.08282,50 công ty lớn trừ cả rổ,tìm
+momentum,-0.00108,0.00274,-0.88364,0.03701,50 công ty lớn trừ cả rổ,tìm
+residual_vol,0.00024,0.00119,0.45665,-0.00298,50 công ty lớn trừ cả rổ,tìm
+book_to_price,0.00034,0.00146,0.52101,0.01439,50 công ty lớn trừ cả rổ,tìm
+earnings_yield,0.00051,0.00164,0.68913,-0.00114,50 công ty lớn trừ cả rổ,tìm
+growth,-0.00077,0.00081,-2.12574,0.00704,50 công ty lớn trừ cả rổ,tìm
+leverage,0.00010,0.00108,0.21390,0.00640,50 công ty lớn trừ cả rổ,tìm
+liquidity,-0.00938,0.00920,-2.27501,-0.02343,50 công ty lớn trừ cả rổ,tìm
+dividend_yield,-0.00034,0.00160,-0.47199,0.00217,50 công ty lớn trừ cả rổ,tìm
+chọn mã,-0.00300,0.00602,-1.11180,0.11830,50 công ty lớn trừ cả rổ,tìm
+thị trường,0.00028,0.00053,1.17425,-0.00079,mua/bán khống,tìm
+ngành,-0.00108,0.00423,-0.56851,0.00629,mua/bán khống,tìm
+beta,0.00009,0.00076,0.26382,-0.00068,mua/bán khống,tìm
+size,0.00049,0.00146,0.75090,0.00092,mua/bán khống,tìm
+nonlinear_size,-0.00010,0.00221,-0.09681,0.00282,mua/bán khống,tìm
+momentum,0.00343,0.00805,0.95269,0.02208,mua/bán khống,tìm
+residual_vol,0.00285,0.00645,0.98667,0.01825,mua/bán khống,tìm
+book_to_price,0.00021,0.00423,0.11178,0.01096,mua/bán khống,tìm
+earnings_yield,0.00081,0.00499,0.36018,0.01727,mua/bán khống,tìm
+growth,-0.00032,0.00340,-0.21009,0.01217,mua/bán khống,tìm
+leverage,-0.00060,0.00244,-0.54686,0.00621,mua/bán khống,tìm
+liquidity,-0.00532,0.00472,-2.51412,0.00154,mua/bán khống,tìm
+dividend_yield,-0.00026,0.00262,-0.22126,0.00281,mua/bán khống,tìm
+chọn mã,0.00144,0.04367,0.07356,0.90016,mua/bán khống,tìm
+thị trường,0.15125,0.19890,2.00446,0.93457,50 công ty lớn,kiểm
+ngành,0.00519,0.01092,1.25369,0.00560,50 công ty lớn,kiểm
+beta,-0.00604,0.01113,-1.43144,0.02319,50 công ty lớn,kiểm
+size,0.01807,0.02453,1.94153,0.02034,50 công ty lớn,kiểm
+nonlinear_size,0.00346,0.00823,1.10973,0.00341,50 công ty lớn,kiểm
+momentum,0.00240,0.01131,0.55920,0.00584,50 công ty lớn,kiểm
+residual_vol,-0.00012,0.00156,-0.20243,0.00032,50 công ty lớn,kiểm
+book_to_price,0.00258,0.00475,1.43032,0.00051,50 công ty lớn,kiểm
+earnings_yield,-0.00024,0.00157,-0.40424,0.00014,50 công ty lớn,kiểm
+growth,0.00046,0.00439,0.27845,0.00206,50 công ty lớn,kiểm
+leverage,-0.00054,0.00178,-0.80298,0.00083,50 công ty lớn,kiểm
+liquidity,-0.00824,0.00853,-2.54656,-0.00562,50 công ty lớn,kiểm
+dividend_yield,0.00041,0.00278,0.39124,0.00171,50 công ty lớn,kiểm
+chọn mã,0.00482,0.01407,0.90273,0.00710,50 công ty lớn,kiểm
+thị trường,0.00001,0.00010,0.34497,-0.00001,50 công ty lớn trừ cả rổ,kiểm
+ngành,0.00523,0.01092,1.26213,0.12973,50 công ty lớn trừ cả rổ,kiểm
+beta,-0.00584,0.01107,-1.38955,0.07576,50 công ty lớn trừ cả rổ,kiểm
+size,0.01808,0.02452,1.94318,0.45572,50 công ty lớn trừ cả rổ,kiểm
+nonlinear_size,0.00345,0.00822,1.10472,0.03934,50 công ty lớn trừ cả rổ,kiểm
+momentum,0.00236,0.01122,0.55478,0.12592,50 công ty lớn trừ cả rổ,kiểm
+residual_vol,-0.00016,0.00157,-0.26118,-0.00233,50 công ty lớn trừ cả rổ,kiểm
+book_to_price,0.00261,0.00475,1.44744,0.05150,50 công ty lớn trừ cả rổ,kiểm
+earnings_yield,-0.00023,0.00157,-0.38143,0.00940,50 công ty lớn trừ cả rổ,kiểm
+growth,0.00052,0.00438,0.31367,0.04203,50 công ty lớn trừ cả rổ,kiểm
+leverage,-0.00053,0.00178,-0.78778,0.01468,50 công ty lớn trừ cả rổ,kiểm
+liquidity,-0.00816,0.00855,-2.51567,-0.04534,50 công ty lớn trừ cả rổ,kiểm
+dividend_yield,0.00037,0.00279,0.35186,0.01805,50 công ty lớn trừ cả rổ,kiểm
+chọn mã,0.00263,0.00960,0.72100,0.08555,50 công ty lớn trừ cả rổ,kiểm
+thị trường,0.00070,0.00192,0.95948,-0.00023,mua/bán khống,kiểm
+ngành,0.00040,0.00570,0.18474,0.00670,mua/bán khống,kiểm
+beta,0.00033,0.00194,0.44926,0.00066,mua/bán khống,kiểm
+size,-0.00124,0.00259,-1.26642,0.00344,mua/bán khống,kiểm
+nonlinear_size,-0.00014,0.00321,-0.11509,-0.00197,mua/bán khống,kiểm
+momentum,-0.00099,0.01245,-0.20980,0.01849,mua/bán khống,kiểm
+residual_vol,0.00267,0.00741,0.94902,0.01835,mua/bán khống,kiểm
+book_to_price,0.00651,0.00615,2.79162,0.01244,mua/bán khống,kiểm
+earnings_yield,0.00070,0.00699,0.26478,0.02675,mua/bán khống,kiểm
+growth,0.00150,0.00608,0.65027,0.02036,mua/bán khống,kiểm
+leverage,-0.00183,0.00440,-1.09552,0.00447,mua/bán khống,kiểm
+liquidity,-0.00333,0.00667,-1.31634,-0.00307,mua/bán khống,kiểm
+dividend_yield,0.00081,0.00382,0.56224,0.00823,mua/bán khống,kiểm
+chọn mã,0.02029,0.06351,0.84215,0.88538,mua/bán khống,kiểm

@@ -1,0 +1,4 @@
+name,code,sharpe,cagr,max_drawdown,excess,excess_low,excess_high,excess_cost2x,excess_delay1,liquidations,sharpe_6040,sharpe_6040_them10,tren_san_tb,tren_san_max,ky_quy_tb,nam_bu_mat_ky_quy,nam_bu_mat_tren_san,k1,k2,k3,k4,k5,passed,verdict
+H1-7566a46963,H1,1.9591,0.1365,0.0918,0.1270,0.0071,0.2248,0.1096,0.1271,1,1.0561,1.1671,0.9989,1.0021,0.3322,3.1546,inf,True,True,True,True,True,5,qua
+H2-41a9081683,H2,1.9008,0.1323,0.0910,0.1233,0.0038,0.2217,0.1011,0.1225,1,1.0561,1.1635,0.9066,1.0021,0.3016,2.8890,inf,True,True,True,True,True,5,qua
+H3-c4d9e19c29,H3,2.6581,0.1301,0.0503,0.1202,0.0478,0.1976,0.0676,0.1152,5,1.0561,1.1543,0.9375,1.0062,0.3122,3.0610,inf,True,True,True,True,True,5,qua

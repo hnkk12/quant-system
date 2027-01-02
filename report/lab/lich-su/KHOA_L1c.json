@@ -1,0 +1,8 @@
+{
+ "chosen": {
+  "mlp": "mlp_32_16",
+  "momentum": "dt_12",
+  "ridge": "ridge_10000"
+ },
+ "rule": "(viết trước khi chạy): mỗi họ lấy cấu hình có Sharpe sau phí của nhóm 1/3 điểm cao nhất lớn nhất trong TÌM, vũ trụ `cong_bo`."
+}

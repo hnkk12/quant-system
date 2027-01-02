@@ -1,0 +1,17 @@
+window,set,model,bias,qlike,vol
+kiểm,50 công ty lớn,Ledoit-Wolf,1.1409,-6.0714,0.1887
+kiểm,50 công ty lớn,nhân tố,1.0762,-6.2567,0.1887
+kiểm,mua ngẫu nhiên,Ledoit-Wolf,1.2522,-5.9418,0.2150
+kiểm,mua ngẫu nhiên,nhân tố,1.0649,-6.2110,0.2150
+kiểm,mua/bán khống ngẫu nhiên,Ledoit-Wolf,1.0131,-8.8034,0.0545
+kiểm,mua/bán khống ngẫu nhiên,nhân tố,0.9993,-8.8384,0.0545
+kiểm,phương sai nhỏ nhất,Ledoit-Wolf,4.4201,8.9811,0.1542
+kiểm,phương sai nhỏ nhất,nhân tố,1.2044,-6.7292,0.1449
+tìm,50 công ty lớn,Ledoit-Wolf,0.9514,-7.4040,0.1100
+tìm,50 công ty lớn,nhân tố,0.9114,-7.3197,0.1100
+tìm,mua ngẫu nhiên,Ledoit-Wolf,0.9373,-7.2365,0.1204
+tìm,mua ngẫu nhiên,nhân tố,0.8693,-7.1763,0.1204
+tìm,mua/bán khống ngẫu nhiên,Ledoit-Wolf,1.0024,-9.2818,0.0426
+tìm,mua/bán khống ngẫu nhiên,nhân tố,1.0189,-9.2827,0.0426
+tìm,phương sai nhỏ nhất,Ledoit-Wolf,3.3741,0.4642,0.1045
+tìm,phương sai nhỏ nhất,nhân tố,1.1071,-7.8575,0.0856

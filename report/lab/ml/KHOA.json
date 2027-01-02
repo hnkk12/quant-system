@@ -1,0 +1,18 @@
+{
+ "can_hoc": [
+  "ridgeB",
+  "lgbmA"
+ ],
+ "k": 0.6931471805599453,
+ "tran": 0.1,
+ "ban_khoa": [
+  {
+   "name": "lgbmA",
+   "horizon": 1
+  },
+  {
+   "name": "trung_binh",
+   "horizon": 3
+  }
+ ]
+}

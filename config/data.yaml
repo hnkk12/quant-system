@@ -1,0 +1,80 @@
+start:
+  factors: 2014-01-01       # trước ngày đầu của backtest cổ phiếu (03/2015) để phân rã đủ cả đoạn
+  stocks: 2016-01-01        # PLAN: khoảng 10 năm (giả định mốc cụ thể)
+  fundamentals: 2014-01-01  # giả định: dư ra để đủ 4 quý và tăng trưởng doanh thu
+  crypto_spot: 2017-08-01   # giả định: Binance spot mở khoảng tháng 8/2017
+  crypto_futures: 2019-09-01  # giả định
+holdout:
+  start: 2024-12-24         # cố định; ngày >= mốc này là holdout
+  months: 24
+universe:
+  stocks:
+    index: SP500
+    min_price_usd: 5
+    adv_window_days: 60
+    min_adv_usd: 20000000   # giả định
+  crypto:
+    quote: USDT
+    top_n: 20
+    volume_window_days: 30
+    min_listing_days: 200
+    exclude_stablecoins: [USDC, BUSD, TUSD, FDUSD, DAI, USDP, PAX, UST, USDS, USDD, PYUSD, USDE, USD1, XUSD, BFUSD, RLUSD, USDQ, EURQ, USDEB, USDSB, EUR, AEUR, EURI, GBP, AUD, SUSD]  # giả định: danh sách tự lập
+    # Cổ phiếu/ETF token hóa trên Binance (exchangeInfo): nhóm quyền giao dịch giống AAPLB, mã đuôi B niêm yết
+    # từ 07/2026 không phải coin (giả định: rà tay), và token cổ phiếu 2021. Không lọc theo đuôi B vì BNB, ARB, SHIB là coin.
+    exclude_tokenized_stocks: [AAOIB, AAPL, AAPLB, ADBEB, AGPUB, ALABB, AMATB, AMCB, AMDB, AMZNB, ANTB, APPB, ARMB, ARTYB, ASMLB, ASTSB, AVGOB, AXTIB, BABAB, BBB, BEB, BMNRB, BNCB, BOTB, BRKBB, BSPB, BYDB, CBRSB, COHRB, COIN, COINB, COSTB, CRCLB, CRDOB, CRMB, CRWDB, CRWVB, CYPHB, DELLB, DJTB, DRAMB, EWJB, EWTB, EWYB, EWZB, EWZSB, FLNCB, FRHCB, FWDIB, GEVB, GIGADEVB, GLWB, GMEB, GOOGLB, GPROB, GSB, HIMSB, HOODB, HPEB, IBITB, IBMB, IGVB, INTCB, INTWB, IRENB, IWMB, JPMB, KORUB, KSTRB, KUAISHOUB, LITEB, LLYB, MDBB, MEITUANB, MELIB, METAB, MINIMAXB, MRNAB, MRVLB, MSFT, MSFTB, MSTR, MSTRB, MUB, MUUB, MVLLB, NBISB, NFLXB, NOKB, NUB, NVDAB, NVDLB, ORCLB, PDDB, PENGB, PLTRB, POPMARTB, PYPLB, QCOMB, QNTB, QQQB, RDDTB, RKLBB, SECZB, SHAZB, SKDDB, SKHYB, SKUUB, SMCIB, SMHB, SNDKB, SNXXB, SOXLB, SOXSB, SOXXB, SPCXB, SPYB, SQQQB, STXB, TENCENTB, TMFB, TQQQB, TSLA, TSLAB, TSMB, TTWOB, USARB, UVXYB, VSTB, WDCB, WENB, XIAOMIB, ZHIPUB, ZHONGJIB, ZMB]
+    leveraged_suffixes: [UP, DOWN, BULL, BEAR]  # chú ý loại nhầm mã thường (vd. JUP)
+quality:
+  max_daily_jump: 0.50
+  min_fundamental_coverage: 0.80
+  market_cap_usd: [5.0e+8, 1.5e+13]  # giả định: ngoài khoảng này với thành viên S&P 500 là nghi lỗi số cổ phiếu
+  max_share_step: 4.0  # giả định: số cổ phiếu đã quy split đổi hơn 4 lần giữa hai quý là nghi lỗi
+  small_cap_margin: 0.9  # giả định: thiếu số cổ phiếu mới chỉ là cảnh báo nếu vốn hóa theo số cũ dưới 90% công ty thứ 50
+  max_gap_days: {stocks: 5, crypto: 1}  # giả định
+sec:
+  max_requests_per_second: 8  # giả định: SEC công bố trần 10/giây, chừa dư
+# Đổi mã mà sp500_changes.csv không ghi là rename (giả định, tự lập): khoảng thành viên của `ticker`
+# trước mốc `before` thuộc công ty nay giao dịch dưới mã `symbol`.
+ticker_overrides:
+  - {ticker: IR,   before: 2020-03-03, symbol: TT}     # Ingersoll-Rand cũ đổi tên Trane; mã IR chuyển cho Gardner Denver
+  - {ticker: FOXA, before: 2019-03-19, symbol: TFCFA}  # 21st Century Fox, không phải Fox Corp
+  - {ticker: FOX,  before: 2019-03-19, symbol: TFCF}
+  - {ticker: WLTW, before: 2022-01-11, symbol: WTW}
+  - {ticker: PX,   before: 2018-11-01, symbol: LIN}    # Praxair thành Linde plc
+  - {ticker: GPS,  before: 2024-12-01, symbol: GAP}
+  - {ticker: ADS,  before: 2022-04-05, symbol: BFH}
+  - {ticker: HFC,  before: 2022-03-15, symbol: DINO}
+  - {ticker: WYN,  before: 2018-06-02, symbol: TNL}
+sector_overrides:  # mã không có trong các bản Wikipedia đã lấy (giả định: gán tay)
+  AMTM: Industrials
+  MBC: Industrials
+  FTR: Communication Services
+  TFCF: Consumer Discretionary
+  TFCFA: Consumer Discretionary
+# Binance giữ nguyên mã khi đổi mệnh giá coin: 1 đơn vị cũ = `ratio` đơn vị mới, từ ngày `date`.
+# Giá trước ngày đó chia ratio, khối lượng nhân ratio. Tỷ số suy từ open sau tạm ngừng / close trước đó (giả định).
+crypto_redenominations:
+  - {symbol: COCOSUSDT, date: 2021-01-23, ratio: 0.001}
+  - {symbol: SUNUSDT,   date: 2021-06-18, ratio: 1000}
+  - {symbol: BNXUSDT,   date: 2023-02-22, ratio: 100}
+  - {symbol: STRAXUSDT, date: 2024-03-28, ratio: 10}
+# Cùng mã nhưng là token khác: từ `date` đổi sang mã mới.
+crypto_new_token:
+  - {symbol: LUNAUSDT, date: 2022-05-31, new_symbol: LUNA2USDT}
+# Hai hạng cổ phiếu khác mệnh giá: SEC chỉ có số bình quân quy đổi hạng A, giá trong bảng là hạng B.
+# Công ty nhiều hạng cổ phiếu (G1-04): số cổ phiếu đọc từ file XBRL từng hồ sơ, quy về hạng có giá
+shares_by_class:
+  V: {method: weighted, members: {CommonClassAMember: 1}}       # đã gồm hạng B, C quy đổi sang A
+  STZ: {method: cover}       # A, B đổi 1:1; số pha loãng hạng A bỏ hạng B ở quý lỗ
+  ERIE: {method: weighted, members: {CommonClassAMember: 1}}
+  BRK-B: {method: cover, members: {CommonClassAMember: 1500}}   # quy về cổ B, 1 A = 1500 B
+  LEN: {method: cover}       # A và B cùng quyền lợi kinh tế
+  UA: {method: cover}        # A, B, C cùng quyền lợi kinh tế
+  UAA: {method: cover}
+  AVGO: {method: cover, ciks: [1649338]}   # thêm CIK Broadcom Ltd 2016-2018
+  TSN: {method: cover}       # A và B đổi 1:1
+  ARES: {method: cover}      # A, không biểu quyết và C (đi kèm đơn vị hợp danh) đổi 1:1
+  CVNA: {method: cover, members: {CommonClassBMember: 0.8}}   # B đi kèm đơn vị LLC, đổi 0,8 A
+  C: {method: cover}         # một hạng; companyfacts thiếu số bìa năm 2026
+  HSY: {method: cover}       # Common và Class B đổi 1:1
+  BKR: {method: cover}       # A và B (đơn vị của GE) đổi 1:1
+shares_equivalent: {}   # còn để trống: BRK-B đã chuyển sang shares_by_class

@@ -1,0 +1,253 @@
+muc,so_bao_cao,so_tinh_lai,lech,khop
+L1a cagr,0.099551,0.099551,0.0,có
+L1a max_drawdown,0.820418,0.820418,-0.0,có
+L1a mkt_cagr,0.102887,0.102887,0.0,có
+L1a mkt_max_drawdown,0.836522,0.836522,0.0,có
+L1a mkt_sharpe,0.449646,0.449646,-0.0,có
+L1a sharpe,0.447451,0.447451,0.0,có
+"L1a thua 1 năm, bootstrap",0.53,0.53895,0.00895,có
+"L1a thua 1 năm, rời nhau",0.55102,0.55102,0.0,có
+"L1a thua 1 năm, trượt",0.541026,0.541026,-0.0,có
+"L1a thua 10 năm, bootstrap",0.61525,0.60375,-0.0115,có
+"L1a thua 10 năm, rời nhau",0.555556,0.555556,-0.0,có
+"L1a thua 10 năm, trượt",0.667608,0.667608,0.0,có
+"L1a thua 3 năm, bootstrap",0.54925,0.55415,0.0049,có
+"L1a thua 3 năm, rời nhau",0.53125,0.53125,0.0,có
+"L1a thua 3 năm, trượt",0.513089,0.513089,0.0,có
+"L1a thua 5 năm, bootstrap",0.57125,0.5672,-0.00405,có
+"L1a thua 5 năm, rời nhau",0.473684,0.473684,0.0,có
+"L1a thua 5 năm, trượt",0.549911,0.549911,-0.0,có
+L1a thập kỷ 1920s nhóm lớn,0.197278,0.197278,0.0,có
+L1a thập kỷ 1920s thị trường,0.167849,0.167849,0.0,có
+L1a thập kỷ 1930s nhóm lớn,-0.001237,-0.001237,0.0,có
+L1a thập kỷ 1930s thị trường,-0.00262,-0.00262,0.0,có
+L1a thập kỷ 1940s nhóm lớn,0.079605,0.079605,-0.0,có
+L1a thập kỷ 1940s thị trường,0.094899,0.094899,0.0,có
+L1a thập kỷ 1950s nhóm lớn,0.184059,0.184059,0.0,có
+L1a thập kỷ 1950s thị trường,0.183437,0.183437,0.0,có
+L1a thập kỷ 1960s nhóm lớn,0.069248,0.069248,0.0,có
+L1a thập kỷ 1960s thị trường,0.082583,0.082583,-0.0,có
+L1a thập kỷ 1970s nhóm lớn,0.046977,0.046977,0.0,có
+L1a thập kỷ 1970s thị trường,0.060573,0.060573,0.0,có
+L1a thập kỷ 1980s nhóm lớn,0.171745,0.171745,0.0,có
+L1a thập kỷ 1980s thị trường,0.1687,0.1687,-0.0,có
+L1a thập kỷ 1990s nhóm lớn,0.191846,0.191846,-0.0,có
+L1a thập kỷ 1990s thị trường,0.179923,0.179923,0.0,có
+L1a thập kỷ 2000s nhóm lớn,-0.023236,-0.023236,-0.0,có
+L1a thập kỷ 2000s thị trường,-0.0038,-0.0038,-0.0,có
+L1a thập kỷ 2010s nhóm lớn,0.136426,0.136426,-0.0,có
+L1a thập kỷ 2010s thị trường,0.136051,0.136051,-0.0,có
+L1a thập kỷ 2020s nhóm lớn,0.165823,0.165823,-0.0,có
+L1a thập kỷ 2020s thị trường,0.152513,0.152513,0.0,có
+L1b ca_bon Asia_Pacific_ex_Japan phí x1 CAGR,0.100343,0.100343,-0.0,có
+L1b ca_bon Asia_Pacific_ex_Japan phí x1 CAGR thị trường,0.087505,0.087505,0.0,có
+L1b ca_bon Asia_Pacific_ex_Japan phí x1 Sharpe,0.461193,0.461193,-0.0,có
+L1b ca_bon Asia_Pacific_ex_Japan phí x1 chênh Sharpe,0.063315,0.063315,-0.0,có
+L1b ca_bon Asia_Pacific_ex_Japan phí x1 p,0.0238,0.0228,-0.001,có
+L1b ca_bon Asia_Pacific_ex_Japan phí x1 p Holm,0.238,0.228,-0.01,có
+L1b ca_bon Asia_Pacific_ex_Japan phí x2 CAGR,0.093371,0.093371,0.0,có
+L1b ca_bon Asia_Pacific_ex_Japan phí x2 CAGR thị trường,0.087505,0.087505,0.0,có
+L1b ca_bon Asia_Pacific_ex_Japan phí x2 Sharpe,0.428452,0.428452,-0.0,có
+L1b ca_bon Asia_Pacific_ex_Japan phí x2 chênh Sharpe,0.030574,0.030574,-0.0,có
+L1b ca_bon Asia_Pacific_ex_Japan phí x2 p,0.1773,0.1786,0.0013,có
+L1b ca_bon Asia_Pacific_ex_Japan phí x2 p Holm,1.0,1.0,0.0,có
+L1b ca_bon Developed_ex_US phí x1 CAGR,0.062343,0.062343,-0.0,có
+L1b ca_bon Developed_ex_US phí x1 CAGR thị trường,0.058731,0.058731,-0.0,có
+L1b ca_bon Developed_ex_US phí x1 Sharpe,0.303316,0.303316,-0.0,có
+L1b ca_bon Developed_ex_US phí x1 chênh Sharpe,0.022638,0.022638,-0.0,có
+L1b ca_bon Developed_ex_US phí x1 p,0.206,0.2045,-0.0015,có
+L1b ca_bon Developed_ex_US phí x1 p Holm,1.0,1.0,0.0,có
+L1b ca_bon Developed_ex_US phí x2 CAGR,0.055719,0.055719,-0.0,có
+L1b ca_bon Developed_ex_US phí x2 CAGR thị trường,0.058731,0.058731,-0.0,có
+L1b ca_bon Developed_ex_US phí x2 Sharpe,0.263835,0.263835,0.0,có
+L1b ca_bon Developed_ex_US phí x2 chênh Sharpe,-0.016843,-0.016843,0.0,có
+L1b ca_bon Developed_ex_US phí x2 p,0.7679,0.7605,-0.0074,có
+L1b ca_bon Developed_ex_US phí x2 p Holm,1.0,1.0,0.0,có
+L1b ca_bon Europe phí x1 CAGR,0.078432,0.078432,-0.0,có
+L1b ca_bon Europe phí x1 CAGR thị trường,0.074457,0.074457,-0.0,có
+L1b ca_bon Europe phí x1 Sharpe,0.38614,0.38614,-0.0,có
+L1b ca_bon Europe phí x1 chênh Sharpe,0.024279,0.024279,0.0,có
+L1b ca_bon Europe phí x1 p,0.1943,0.1981,0.0038,có
+L1b ca_bon Europe phí x1 p Holm,1.0,1.0,0.0,có
+L1b ca_bon Europe phí x2 CAGR,0.071681,0.071681,-0.0,có
+L1b ca_bon Europe phí x2 CAGR thị trường,0.074457,0.074457,-0.0,có
+L1b ca_bon Europe phí x2 Sharpe,0.348592,0.348592,0.0,có
+L1b ca_bon Europe phí x2 chênh Sharpe,-0.013268,-0.013268,-0.0,có
+L1b ca_bon Europe phí x2 p,0.7143,0.717,0.0027,có
+L1b ca_bon Europe phí x2 p Holm,1.0,1.0,0.0,có
+L1b ca_bon Japan phí x1 CAGR,0.02782,0.02782,-0.0,có
+L1b ca_bon Japan phí x1 CAGR thị trường,0.024545,0.024545,-0.0,có
+L1b ca_bon Japan phí x1 Sharpe,0.101715,0.101715,-0.0,có
+L1b ca_bon Japan phí x1 chênh Sharpe,0.01633,0.01633,-0.0,có
+L1b ca_bon Japan phí x1 p,0.2925,0.2951,0.0026,có
+L1b ca_bon Japan phí x1 p Holm,1.0,1.0,0.0,có
+L1b ca_bon Japan phí x2 CAGR,0.021311,0.021311,-0.0,có
+L1b ca_bon Japan phí x2 CAGR thị trường,0.024545,0.024545,-0.0,có
+L1b ca_bon Japan phí x2 Sharpe,0.06644,0.06644,-0.0,có
+L1b ca_bon Japan phí x2 chênh Sharpe,-0.018945,-0.018945,-0.0,có
+L1b ca_bon Japan phí x2 p,0.7746,0.7663,-0.0083,có
+L1b ca_bon Japan phí x2 p Holm,1.0,1.0,0.0,có
+L1b ca_bon US phí x1 CAGR,0.108783,0.108783,-0.0,có
+L1b ca_bon US phí x1 CAGR thị trường,0.107126,0.107126,0.0,có
+L1b ca_bon US phí x1 Sharpe,0.647123,0.647123,-0.0,có
+L1b ca_bon US phí x1 chênh Sharpe,0.008409,0.008409,-0.0,có
+L1b ca_bon US phí x1 p,0.4583,0.4531,-0.0052,có
+L1b ca_bon US phí x1 p Holm,1.0,1.0,0.0,có
+L1b ca_bon US phí x2 CAGR,0.105273,0.105273,-0.0,có
+L1b ca_bon US phí x2 CAGR thị trường,0.107126,0.107126,0.0,có
+L1b ca_bon US phí x2 Sharpe,0.626554,0.626554,-0.0,có
+L1b ca_bon US phí x2 chênh Sharpe,-0.01216,-0.01216,0.0,có
+L1b ca_bon US phí x2 p,0.6123,0.6172,0.0049,có
+L1b ca_bon US phí x2 p Holm,1.0,1.0,0.0,có
+L1b gia_tri Asia_Pacific_ex_Japan phí x1 CAGR,0.106384,0.106384,0.0,có
+L1b gia_tri Asia_Pacific_ex_Japan phí x1 CAGR thị trường,0.087505,0.087505,0.0,có
+L1b gia_tri Asia_Pacific_ex_Japan phí x1 Sharpe,0.441786,0.441786,0.0,có
+L1b gia_tri Asia_Pacific_ex_Japan phí x1 chênh Sharpe,0.043908,0.043908,-0.0,có
+L1b gia_tri Asia_Pacific_ex_Japan phí x1 p,0.2304,0.2426,0.0122,có
+L1b gia_tri Asia_Pacific_ex_Japan phí x1 p Holm,1.0,1.0,0.0,có
+L1b gia_tri Developed_ex_US phí x1 CAGR,0.065907,0.065907,-0.0,có
+L1b gia_tri Developed_ex_US phí x1 CAGR thị trường,0.058731,0.058731,-0.0,có
+L1b gia_tri Developed_ex_US phí x1 Sharpe,0.305292,0.305292,-0.0,có
+L1b gia_tri Developed_ex_US phí x1 chênh Sharpe,0.024614,0.024614,-0.0,có
+L1b gia_tri Developed_ex_US phí x1 p,0.364,0.3824,0.0184,có
+L1b gia_tri Developed_ex_US phí x1 p Holm,1.0,1.0,0.0,có
+L1b gia_tri Europe phí x1 CAGR,0.07307,0.07307,-0.0,có
+L1b gia_tri Europe phí x1 CAGR thị trường,0.074457,0.074457,-0.0,có
+L1b gia_tri Europe phí x1 Sharpe,0.327237,0.327237,-0.0,có
+L1b gia_tri Europe phí x1 chênh Sharpe,-0.034624,-0.034624,0.0,có
+L1b gia_tri Europe phí x1 p,0.72,0.7306,0.0106,có
+L1b gia_tri Europe phí x1 p Holm,1.0,1.0,0.0,có
+L1b gia_tri Japan phí x1 CAGR,0.045353,0.045353,-0.0,có
+L1b gia_tri Japan phí x1 CAGR thị trường,0.024545,0.024545,-0.0,có
+L1b gia_tri Japan phí x1 Sharpe,0.194481,0.194481,-0.0,có
+L1b gia_tri Japan phí x1 chênh Sharpe,0.109096,0.109096,-0.0,có
+L1b gia_tri Japan phí x1 p,0.0898,0.0936,0.0038,có
+L1b gia_tri Japan phí x1 p Holm,0.8082,0.8424,0.0342,có
+L1b gia_tri US phí x1 CAGR,0.090341,0.090341,-0.0,có
+L1b gia_tri US phí x1 CAGR thị trường,0.107126,0.107126,0.0,có
+L1b gia_tri US phí x1 Sharpe,0.452113,0.452113,-0.0,có
+L1b gia_tri US phí x1 chênh Sharpe,-0.186601,-0.186601,0.0,có
+L1b gia_tri US phí x1 p,0.9248,0.9305,0.0057,có
+L1b gia_tri US phí x1 p Holm,1.0,1.0,0.0,có
+L3a KIỂM QLIKE HAR,0.434132,0.434132,0.0,có
+L3a KIỂM QLIKE bản đề cử,0.641954,0.641954,-0.0,có
+L3a KIỂM p Diebold-Mariano,0.227477,0.227312,-0.000165,có
+L3a KIỂM số ngày,1734.0,1734.0,0.0,có
+L3a QLIKE 02/2020 HAR,15.5,15.487807,-0.012193,có
+L3a QLIKE 02/2020 bản đề cử,30.0,30.044562,0.044562,có
+L3a TÌM QLIKE HAR,0.341606,0.341606,0.0,có
+L3a TÌM QLIKE bản đề cử,0.280614,0.280614,0.0,có
+L3b french_1931 lãi 10% bao phủ 50,0.5567,0.556701,1e-06,có
+L3b french_1931 lãi 10% bao phủ 80,0.80412,0.804124,4e-06,có
+L3b french_1931 lãi 10% bao phủ 95,0.93814,0.938144,4e-06,có
+L3b french_1931 lãi 10% tỷ lệ điểm bắt đầu đạt,0.91667,0.916667,-3e-06,có
+L3b french_1931 lãi 10% đạt Holm,1.0,1.0,0.0,có
+L3b french_1931 lãi 6% bao phủ 50,0.48454,0.484536,-4e-06,có
+L3b french_1931 lãi 6% bao phủ 80,0.76289,0.762887,-3e-06,có
+L3b french_1931 lãi 6% bao phủ 95,0.93814,0.938144,4e-06,có
+L3b french_1931 lãi 6% tỷ lệ điểm bắt đầu đạt,0.0,0.0,0.0,có
+L3b french_1931 lãi 6% đạt Holm,0.0,0.0,0.0,có
+L3b french_1931 lãi 8% bao phủ 50,0.50515,0.515464,0.010314,có
+L3b french_1931 lãi 8% bao phủ 80,0.80412,0.804124,4e-06,có
+L3b french_1931 lãi 8% bao phủ 95,0.93814,0.938144,4e-06,có
+L3b french_1931 lãi 8% lỗ>10% dự báo,0.15608,0.156159,7.9e-05,có
+L3b french_1931 lãi 8% lỗ>10% thực tế,0.13402,0.134021,1e-06,có
+L3b french_1931 lãi 8% lỗ>20% dự báo,0.0614,0.061257,-0.000143,có
+L3b french_1931 lãi 8% lỗ>20% thực tế,0.03093,0.030928,-2e-06,có
+L3b french_1931 lãi 8% lỗ>30% dự báo,0.02169,0.021686,-4e-06,có
+L3b french_1931 lãi 8% lỗ>30% thực tế,0.01031,0.010309,-1e-06,có
+L3b french_1931 lãi 8% tỷ lệ điểm bắt đầu đạt,0.33333,0.333333,3e-06,có
+L3b french_1931 lãi 8% đạt Holm,1.0,1.0,0.0,có
+L3b french_1931 lãi lich_su Kupiec 50 p,0.26353,0.263531,1e-06,có
+L3b french_1931 lãi lich_su Kupiec 80 p,0.6876,0.687603,3e-06,có
+L3b french_1931 lãi lich_su Kupiec 95 p,0.60482,0.346129,-0.258691,KHÔNG
+L3b french_1931 lãi lich_su bao phủ 50,0.5567,0.556701,1e-06,có
+L3b french_1931 lãi lich_su bao phủ 80,0.78351,0.783505,-5e-06,có
+L3b french_1931 lãi lich_su bao phủ 95,0.93814,0.927835,-0.010305,có
+L3b french_1931 lãi lich_su lỗ>10% dự báo,0.14448,0.144564,8.4e-05,có
+L3b french_1931 lãi lich_su lỗ>10% thực tế,0.13402,0.134021,1e-06,có
+L3b french_1931 lãi lich_su lỗ>20% dự báo,0.05959,0.05963,4e-05,có
+L3b french_1931 lãi lich_su lỗ>20% thực tế,0.03093,0.030928,-2e-06,có
+L3b french_1931 lãi lich_su lỗ>30% dự báo,0.02265,0.022579,-7.1e-05,có
+L3b french_1931 lãi lich_su lỗ>30% thực tế,0.01031,0.010309,-1e-06,có
+L3b french_1931 lãi lich_su tỷ lệ điểm bắt đầu đạt,0.75,0.75,0.0,có
+L3b french_1931 lãi lich_su đạt Holm,1.0,1.0,0.0,có
+L3b french_2005 lãi 10% bao phủ 50,0.52632,0.526316,-4e-06,có
+L3b french_2005 lãi 10% bao phủ 80,0.89474,0.894737,-3e-06,có
+L3b french_2005 lãi 10% bao phủ 95,0.94737,0.947368,-2e-06,có
+L3b french_2005 lãi 10% tỷ lệ điểm bắt đầu đạt,1.0,1.0,0.0,có
+L3b french_2005 lãi 10% đạt Holm,1.0,1.0,0.0,có
+L3b french_2005 lãi 6% bao phủ 50,0.36842,0.368421,1e-06,có
+L3b french_2005 lãi 6% bao phủ 80,0.84211,0.842105,-5e-06,có
+L3b french_2005 lãi 6% bao phủ 95,0.94737,0.947368,-2e-06,có
+L3b french_2005 lãi 6% tỷ lệ điểm bắt đầu đạt,1.0,1.0,0.0,có
+L3b french_2005 lãi 6% đạt Holm,1.0,1.0,0.0,có
+L3b french_2005 lãi 8% bao phủ 50,0.47368,0.473684,4e-06,có
+L3b french_2005 lãi 8% bao phủ 80,0.89474,0.894737,-3e-06,có
+L3b french_2005 lãi 8% bao phủ 95,0.94737,0.947368,-2e-06,có
+L3b french_2005 lãi 8% lỗ>10% dự báo,0.15455,0.154963,0.000413,có
+L3b french_2005 lãi 8% lỗ>10% thực tế,0.05263,0.052632,2e-06,có
+L3b french_2005 lãi 8% lỗ>20% dự báo,0.05492,0.056195,0.001275,có
+L3b french_2005 lãi 8% lỗ>20% thực tế,0.05263,0.052632,2e-06,có
+L3b french_2005 lãi 8% lỗ>30% dự báo,0.01487,0.014889,1.9e-05,có
+L3b french_2005 lãi 8% lỗ>30% thực tế,0.05263,0.052632,2e-06,có
+L3b french_2005 lãi 8% tỷ lệ điểm bắt đầu đạt,1.0,1.0,0.0,có
+L3b french_2005 lãi 8% đạt Holm,1.0,1.0,0.0,có
+L3b french_2005 lãi lich_su Kupiec 50 p,0.8185,0.818505,5e-06,có
+L3b french_2005 lãi lich_su Kupiec 80 p,0.2659,0.265897,-3e-06,có
+L3b french_2005 lãi lich_su Kupiec 95 p,0.95837,0.958366,-4e-06,có
+L3b french_2005 lãi lich_su bao phủ 50,0.52632,0.526316,-4e-06,có
+L3b french_2005 lãi lich_su bao phủ 80,0.89474,0.894737,-3e-06,có
+L3b french_2005 lãi lich_su bao phủ 95,0.94737,0.947368,-2e-06,có
+L3b french_2005 lãi lich_su lỗ>10% dự báo,0.12463,0.125079,0.000449,có
+L3b french_2005 lãi lich_su lỗ>10% thực tế,0.05263,0.052632,2e-06,có
+L3b french_2005 lãi lich_su lỗ>20% dự báo,0.0431,0.043705,0.000605,có
+L3b french_2005 lãi lich_su lỗ>20% thực tế,0.05263,0.052632,2e-06,có
+L3b french_2005 lãi lich_su lỗ>30% dự báo,0.01134,0.011453,0.000113,có
+L3b french_2005 lãi lich_su lỗ>30% thực tế,0.05263,0.052632,2e-06,có
+L3b french_2005 lãi lich_su tỷ lệ điểm bắt đầu đạt,0.91667,0.916667,-3e-06,có
+L3b french_2005 lãi lich_su đạt Holm,1.0,1.0,0.0,có
+L3b loi50 lãi 10% bao phủ 50,0.69231,0.692308,-2e-06,có
+L3b loi50 lãi 10% bao phủ 80,0.84615,0.846154,4e-06,có
+L3b loi50 lãi 10% bao phủ 95,0.92308,0.923077,-3e-06,có
+L3b loi50 lãi 10% tỷ lệ điểm bắt đầu đạt,1.0,1.0,0.0,có
+L3b loi50 lãi 10% đạt Holm,1.0,1.0,0.0,có
+L3b loi50 lãi 6% bao phủ 50,0.69231,0.615385,-0.076925,có
+L3b loi50 lãi 6% bao phủ 80,0.84615,0.846154,4e-06,có
+L3b loi50 lãi 6% bao phủ 95,0.92308,0.923077,-3e-06,có
+L3b loi50 lãi 6% tỷ lệ điểm bắt đầu đạt,0.58333,0.583333,3e-06,có
+L3b loi50 lãi 6% đạt Holm,1.0,1.0,0.0,có
+L3b loi50 lãi 8% bao phủ 50,0.76923,0.769231,1e-06,có
+L3b loi50 lãi 8% bao phủ 80,0.84615,0.846154,4e-06,có
+L3b loi50 lãi 8% bao phủ 95,0.92308,0.923077,-3e-06,có
+L3b loi50 lãi 8% lỗ>10% dự báo,0.14118,0.142638,0.001458,có
+L3b loi50 lãi 8% lỗ>10% thực tế,0.0,0.0,0.0,có
+L3b loi50 lãi 8% lỗ>20% dự báo,0.0462,0.047069,0.000869,có
+L3b loi50 lãi 8% lỗ>20% thực tế,0.0,0.0,0.0,có
+L3b loi50 lãi 8% lỗ>30% dự báo,0.01025,0.010785,0.000535,có
+L3b loi50 lãi 8% lỗ>30% thực tế,0.0,0.0,0.0,có
+L3b loi50 lãi 8% tỷ lệ điểm bắt đầu đạt,1.0,1.0,0.0,có
+L3b loi50 lãi 8% đạt Holm,1.0,1.0,0.0,có
+L3b loi50 lãi lich_su Kupiec 50 p,0.16007,0.160073,3e-06,có
+L3b loi50 lãi lich_su Kupiec 80 p,0.66752,0.78533,0.11781,có
+L3b loi50 lãi lich_su Kupiec 95 p,0.67871,0.678711,1e-06,có
+L3b loi50 lãi lich_su bao phủ 50,0.69231,0.692308,-2e-06,có
+L3b loi50 lãi lich_su bao phủ 80,0.84615,0.769231,-0.076919,có
+L3b loi50 lãi lich_su bao phủ 95,0.92308,0.923077,-3e-06,có
+L3b loi50 lãi lich_su lỗ>10% dự báo,0.11026,0.112554,0.002294,có
+L3b loi50 lãi lich_su lỗ>10% thực tế,0.0,0.0,0.0,có
+L3b loi50 lãi lich_su lỗ>20% dự báo,0.03528,0.035669,0.000389,có
+L3b loi50 lãi lich_su lỗ>20% thực tế,0.0,0.0,0.0,có
+L3b loi50 lãi lich_su lỗ>30% dự báo,0.00749,0.007831,0.000341,có
+L3b loi50 lãi lich_su lỗ>30% thực tế,0.0,0.0,0.0,có
+L3b loi50 lãi lich_su tỷ lệ điểm bắt đầu đạt,1.0,1.0,0.0,có
+L3b loi50 lãi lich_su đạt Holm,1.0,1.0,0.0,có
+outlook hôm nay lo0,0.3612,0.3659,0.0047,có
+outlook hôm nay lo10,0.197,0.19778,0.00078,có
+outlook hôm nay lo20,0.0826,0.08409,0.00149,có
+outlook hôm nay lo30,0.0266,0.02696,0.00036,có
+outlook hôm nay q05,-0.24542520152329608,-0.248469,-0.003044,có
+outlook hôm nay q25,-0.06762799001258163,-0.066135,0.001493,có
+outlook hôm nay q50,0.07270878463863428,0.069025,-0.003683,có
+outlook hôm nay q75,0.2151454690394577,0.212456,-0.002689,có
+outlook hôm nay q95,0.4371761212484382,0.446083,0.008907,có

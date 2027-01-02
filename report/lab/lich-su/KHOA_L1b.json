@@ -1,0 +1,26 @@
+{
+ "variants": {
+  "gia_tri": {
+   "value": 1.0
+  },
+  "ca_bon": {
+   "momentum": 0.25,
+   "profit": 0.25,
+   "value": 0.25,
+   "invest": 0.25
+  }
+ },
+ "rule": "Sharpe cao nhất sau phí 10 bps, hơn thị trường cả Sharpe và CAGR, TÌM 1963-07..2004-12",
+ "turnover": {
+  "momentum": 3.0,
+  "profit": 1.0,
+  "value": 1.0,
+  "invest": 1.0,
+  "market": 0.0
+ },
+ "bps": {
+  "US": 10,
+  "khac": 20
+ },
+ "rebalance_months": 1
+}

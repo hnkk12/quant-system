@@ -1,0 +1,31 @@
+# Đơn vị: bps = 0,01%. Số ghi "giả định" chưa kiểm lại với nguồn gốc.
+initial_capital_usd: 10000    # PLAN mục 9
+fractional_shares: true       # PLAN mục 9
+max_adv_participation: 0.05   # PLAN mục 9
+adv_window_days: 20           # giả định
+delist_haircut: 0             # giả định: mã hết giá thu đủ giá cuối; kịch bản xấu dùng 0.3
+stress_multiplier: 2.0        # PLAN mục 9: kịch bản chi phí gấp đôi
+stocks:
+  commission_bps: 0           # giả định: môi giới Mỹ không thu hoa hồng
+  sec_fee_sell_bps: 0.206     # 20,60 USD/1 triệu từ 04/04/2026: https://www.sec.gov/rules-regulations/fee-rate-advisories/2026-2 ; giả định: áp một mức cho cả lịch sử
+  taf_sell_per_share_usd: 0.000195  # giả định: phí FINRA TAF; chỉ thấy qua kết quả tìm kiếm, không mở được finra.org
+  taf_max_per_trade_usd: 9.79 # giả định: trần TAF mỗi lệnh, cùng nguồn chưa mở được
+  half_spread_bps: 3          # giả định: S&P 500, thanh khoản cao
+  impact_coef: 0.1            # giả định: impact = coef * sigma_ngày * sqrt(khối lượng lệnh / ADV)
+  settlement_days: 1          # PLAN mục 9: T+1
+  tax_bps: 0                  # giả định: không mô hình thuế thu nhập/cổ tức
+  buy_with_unsettled: true    # được mua bằng tiền bán chưa thanh toán (cân lại hàng quý, không bán lại trước T+1)
+crypto_spot:
+  commission_bps: 10          # 0,100% maker/taker, người dùng thường, không giảm BNB: https://www.binance.com/en/fee/schedule ; giả định: áp cho cả lịch sử
+  half_spread_bps: 5          # giả định
+  impact_coef: 0.1            # giả định
+  tax_bps: 0                  # giả định
+crypto_futures:
+  commission_bps: 5           # giả định: taker 0,05% lấy từ ví dụ trong https://www.binance.com/en/support/faq/detail/360033544231, bảng phí hiện hành không đọc được
+  half_spread_bps: 5          # giả định
+  impact_coef: 0.1            # giả định
+  maintenance_margin: 0.01    # giả định: một mức chung, thực tế tùy mã và bậc vốn
+  liquidation_fee_bps: 50     # giả định
+  leverage: [1, 2]            # PLAN mục 10
+  max_short_gross: 0.50       # PLAN mục 10
+  tax_bps: 0                  # giả định
